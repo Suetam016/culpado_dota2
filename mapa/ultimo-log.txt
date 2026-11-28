@@ -5321,3 +5321,26 @@ OK 9108476766
   1260 usos de skill/item de 2231 no combat log
 OK 9108448434
 3 mapas novos
+Fila: [9109485824, 9109334464, 9109235232]
+  replay http://replay202.valve.net/570/9109485824_1275166957.dem.bz2 -> HTTP 200 application/octet-stream 34328186 inicio=b'(\xb5/\xfd\x00`,\x1d\x0f^\x1e\x1e'
+  9109485824: 114541 eventos; tipos [('actions', 47787), ('interval', 20300), ('DOTA_COMBATLOG_DAMAGE', 19812), ('DOTA_COMBATLOG_MODIFIER_ADD', 5494), ('DOTA_COMBATLOG_MODIFIER_REMOVE', 5463), ('DOTA_COMBATLOG_HEAL', 4265), ('DOTA_COMBATLOG_XP', 2723), ('DOTA_COMBATLOG_DEATH', 2301)]
+  exemplo de interval: {"time": -89, "type": "interval", "unit": "CDOTA_Unit_Hero_DeathProphet", "slot": 0, "gold": 0, "tower_damage": 0, "lh": 0, "xp": 0, "x": 72.5, "y": 80.4375, "stuns": 0.0, "hero_id": 43, "variant": 0, "facet_hero_id": 43, "life_state": 0, "level": 0, "kills": 0, "deaths": 0, "assists": 0, "denies": 0, "obs_placed": 0, "sen_placed": 0, "creeps_stacked": 0, "camps_stacked": 0, "rune_pickups": 0, "ra
+  exemplo de habilidade: {"time": -57, "type": "DOTA_COMBATLOG_ITEM", "value": 0, "attackername": "npc_dota_hero_juggernaut", "targetname": "dota_unknown", "sourcename": "dota_unknown", "targetsourcename": "dota_unknown", "attackerhero": true, "targethero": false, "attackerillusion": false, "targetillusion": false, "inflictor": "item_ward_observer"}
+  2161 registros de dano herói->herói
+  1424 usos de skill/item de 2197 no combat log
+OK 9109485824
+  replay http://replay201.valve.net/570/9109334464_79226023.dem.bz2 -> HTTP 200 application/octet-stream 80795215 inicio=b'(\xb5/\xfd\x00`D<\x0f^s\x9e'
+  9109334464: 272774 eventos; tipos [('actions', 109986), ('DOTA_COMBATLOG_DAMAGE', 44167), ('interval', 40710), ('DOTA_COMBATLOG_MODIFIER_ADD', 18713), ('DOTA_COMBATLOG_MODIFIER_REMOVE', 18618), ('DOTA_COMBATLOG_HEAL', 14580), ('DOTA_COMBATLOG_DEATH', 6698), ('DOTA_COMBATLOG_XP', 6572)]
+  exemplo de interval: {"time": -90, "type": "interval", "unit": "CDOTA_Unit_Hero_Sven", "slot": 0, "gold": 0, "tower_damage": 0, "lh": 0, "xp": 0, "x": 72.5, "y": 80.4375, "stuns": 0.0, "hero_id": 18, "variant": 0, "facet_hero_id": 18, "life_state": 0, "level": 0, "kills": 0, "deaths": 0, "assists": 0, "denies": 0, "obs_placed": 0, "sen_placed": 0, "creeps_stacked": 0, "camps_stacked": 0, "rune_pickups": 0, "randomed":
+  exemplo de habilidade: {"time": -74, "type": "DOTA_COMBATLOG_ITEM", "value": 0, "attackername": "npc_dota_hero_sven", "targetname": "dota_unknown", "sourcename": "dota_unknown", "targetsourcename": "dota_unknown", "attackerhero": true, "targethero": false, "attackerillusion": false, "targetillusion": false, "inflictor": "item_quelling_blade"}
+  5412 registros de dano herói->herói
+  3265 usos de skill/item de 4840 no combat log
+OK 9109334464
+  replay http://replay202.valve.net/570/9109235232_1189702135.dem.bz2 -> HTTP 200 application/octet-stream 51491615 inicio=b'(\xb5/\xfd\x00`4I\x0f\xce\xb3^'
+  9109235232: 206892 eventos; tipos [('actions', 87530), ('DOTA_COMBATLOG_DAMAGE', 30646), ('interval', 29200), ('DOTA_COMBATLOG_MODIFIER_ADD', 19445), ('DOTA_COMBATLOG_MODIFIER_REMOVE', 19393), ('DOTA_COMBATLOG_HEAL', 4821), ('DOTA_COMBATLOG_XP', 3716), ('DOTA_COMBATLOG_DEATH', 3590)]
+  exemplo de interval: {"time": -89, "type": "interval", "unit": "CDOTA_Unit_Hero_Slardar", "slot": 0, "gold": 0, "tower_damage": 0, "lh": 0, "xp": 0, "x": 72.5, "y": 80.4375, "stuns": 0.0, "hero_id": 28, "variant": 0, "facet_hero_id": 28, "life_state": 0, "level": 1, "kills": 0, "deaths": 0, "assists": 0, "denies": 0, "obs_placed": 0, "sen_placed": 0, "creeps_stacked": 0, "camps_stacked": 0, "rune_pickups": 0, "randome
+  exemplo de habilidade: {"time": -75, "type": "DOTA_COMBATLOG_ITEM", "value": 0, "attackername": "npc_dota_hero_phantom_assassin", "targetname": "dota_unknown", "sourcename": "dota_unknown", "targetsourcename": "dota_unknown", "attackerhero": true, "targethero": false, "attackerillusion": false, "targetillusion": false, "inflictor": "item_quelling_blade"}
+  2590 registros de dano herói->herói
+  2078 usos de skill/item de 3251 no combat log
+OK 9109235232
+3 mapas novos
