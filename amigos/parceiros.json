@@ -1,18 +1,18 @@
 {
- "atualizadoEm": "2026-11-28T18:05:14Z",
+ "atualizadoEm": "2026-11-28T18:42:16Z",
  "desde": "2025-12-21",
- "partidasLidas": 1577,
+ "partidasLidas": 1578,
  "jogadores": {
   "1254464470": {
    "nome": "Conhecido do Baia",
-   "jogos": 147,
-   "vitorias": 66,
+   "jogos": 148,
+   "vitorias": 67,
    "winRate": 45
   },
   "81918076": {
    "nome": "Suéter",
-   "jogos": 276,
-   "vitorias": 137,
+   "jogos": 277,
+   "vitorias": 138,
    "winRate": 50
   },
   "26668150": {
@@ -53,9 +53,9 @@
   },
   "83300280": {
    "nome": "ptn",
-   "jogos": 62,
-   "vitorias": 33,
-   "winRate": 53
+   "jogos": 63,
+   "vitorias": 34,
+   "winRate": 54
   }
  },
  "pares": [
@@ -554,9 +554,9 @@
    "b": "83300280",
    "nomeA": "Suéter",
    "nomeB": "ptn",
-   "jogos": 46,
-   "vitorias": 28,
-   "winRate": 61,
+   "jogos": 47,
+   "vitorias": 29,
+   "winRate": 62,
    "rotas": [
     {
      "posA": 2,
@@ -620,16 +620,16 @@
     },
     {
      "heroiA": 107,
-     "heroiB": 2,
-     "jogos": 8,
-     "vitorias": 6,
-     "winRate": 75
+     "heroiB": 29,
+     "jogos": 5,
+     "vitorias": 4,
+     "winRate": 80
     },
     {
      "heroiA": 107,
-     "heroiB": 29,
-     "jogos": 4,
-     "vitorias": 3,
+     "heroiB": 2,
+     "jogos": 8,
+     "vitorias": 6,
      "winRate": 75
     },
     {
@@ -657,6 +657,15 @@
     }
    ],
    "partidas": [
+    {
+     "matchId": 9109334464,
+     "inicio": 1795884934,
+     "venceu": true,
+     "heroiA": 107,
+     "heroiB": 29,
+     "posA": null,
+     "posB": null
+    },
     {
      "matchId": 9108515098,
      "inicio": 1795844208,
@@ -717,15 +726,6 @@
      "venceu": true,
      "heroiA": 107,
      "heroiB": 12,
-     "posA": 2,
-     "posB": 1
-    },
-    {
-     "matchId": 9081169561,
-     "inicio": 1794119211,
-     "venceu": false,
-     "heroiA": 107,
-     "heroiB": 8,
      "posA": 2,
      "posB": 1
     }
@@ -1036,9 +1036,9 @@
    "b": "1254464470",
    "nomeA": "ptn",
    "nomeB": "Conhecido do Baia",
-   "jogos": 23,
-   "vitorias": 13,
-   "winRate": 57,
+   "jogos": 24,
+   "vitorias": 14,
+   "winRate": 58,
    "rotas": [
     {
      "posA": 3,
@@ -1097,12 +1097,21 @@
     {
      "heroiA": 29,
      "heroiB": 123,
-     "jogos": 2,
-     "vitorias": 0,
-     "winRate": 0
+     "jogos": 3,
+     "vitorias": 1,
+     "winRate": 33
     }
    ],
    "partidas": [
+    {
+     "matchId": 9109334464,
+     "inicio": 1795884934,
+     "venceu": true,
+     "heroiA": 29,
+     "heroiB": 123,
+     "posA": null,
+     "posB": null
+    },
     {
      "matchId": 9092089814,
      "inicio": 1794775606,
@@ -1165,15 +1174,6 @@
      "heroiB": 123,
      "posA": 3,
      "posB": 4
-    },
-    {
-     "matchId": 9070513422,
-     "inicio": 1793472051,
-     "venceu": true,
-     "heroiA": 2,
-     "heroiB": 30,
-     "posA": 3,
-     "posB": 5
     }
    ]
   },
@@ -1349,9 +1349,9 @@
     {
      "posA": 4,
      "posB": 3,
-     "jogos": 8,
-     "vitorias": 6,
-     "winRate": 75
+     "jogos": 9,
+     "vitorias": 7,
+     "winRate": 78
     },
     {
      "posA": 2,
@@ -1465,8 +1465,8 @@
      "venceu": true,
      "heroiA": 107,
      "heroiB": 28,
-     "posA": null,
-     "posB": null
+     "posA": 4,
+     "posB": 3
     },
     {
      "matchId": 9108476766,
@@ -3118,8 +3118,8 @@
    "b": "1254464470",
    "nomeA": "Suéter",
    "nomeB": "Conhecido do Baia",
-   "jogos": 112,
-   "vitorias": 48,
+   "jogos": 113,
+   "vitorias": 49,
    "winRate": 43,
    "rotas": [
     {
@@ -3229,6 +3229,15 @@
    ],
    "partidas": [
     {
+     "matchId": 9109334464,
+     "inicio": 1795884934,
+     "venceu": true,
+     "heroiA": 107,
+     "heroiB": 123,
+     "posA": null,
+     "posB": null
+    },
+    {
      "matchId": 9103277110,
      "inicio": 1795487184,
      "venceu": false,
@@ -3285,15 +3294,6 @@
     {
      "matchId": 9092205660,
      "inicio": 1794784206,
-     "venceu": false,
-     "heroiA": 107,
-     "heroiB": 64,
-     "posA": 2,
-     "posB": 5
-    },
-    {
-     "matchId": 9092089814,
-     "inicio": 1794775606,
      "venceu": false,
      "heroiA": 107,
      "heroiB": 64,
@@ -5446,8 +5446,8 @@
     "81918076": [
      {
       "heroi": 107,
-      "jogos": 3,
-      "vitorias": 3,
+      "jogos": 4,
+      "vitorias": 4,
       "winRate": 100
      },
      {
@@ -5469,19 +5469,25 @@
       "jogos": 1,
       "vitorias": 1,
       "winRate": 100
+     },
+     {
+      "heroi": 29,
+      "jogos": 1,
+      "vitorias": 1,
+      "winRate": 100
      }
     ],
     "1254464470": [
      {
-      "heroi": 45,
+      "heroi": 123,
       "jogos": 2,
       "vitorias": 2,
       "winRate": 100
      },
      {
-      "heroi": 123,
-      "jogos": 1,
-      "vitorias": 1,
+      "heroi": 45,
+      "jogos": 2,
+      "vitorias": 2,
       "winRate": 100
      },
      {
@@ -5492,8 +5498,8 @@
      }
     ]
    },
-   "jogos": 4,
-   "vitorias": 4,
+   "jogos": 5,
+   "vitorias": 5,
    "winRate": 100,
    "formacoes": [
     {
@@ -5508,6 +5514,25 @@
     }
    ],
    "partidas": [
+    {
+     "matchId": 9109334464,
+     "inicio": 1795884934,
+     "venceu": true,
+     "herois": {
+      "81918076": {
+       "heroi": 107,
+       "pos": null
+      },
+      "83300280": {
+       "heroi": 29,
+       "pos": null
+      },
+      "1254464470": {
+       "heroi": 123,
+       "pos": null
+      }
+     }
+    },
     {
      "matchId": 9072694802,
      "inicio": 1793599345,
@@ -16591,6 +16616,12 @@
     "vitorias": 1
    },
    {
+    "heroi": 123,
+    "pos": 0,
+    "jogos": 1,
+    "vitorias": 1
+   },
+   {
     "heroi": 16,
     "pos": 5,
     "jogos": 1,
@@ -16673,8 +16704,8 @@
    {
     "heroi": 107,
     "pos": 4,
-    "jogos": 19,
-    "vitorias": 12
+    "jogos": 20,
+    "vitorias": 13
    },
    {
     "heroi": 86,
@@ -19191,16 +19222,16 @@
     "vitorias": 4
    },
    {
+    "heroi": 28,
+    "pos": 3,
+    "jogos": 5,
+    "vitorias": 4
+   },
+   {
     "heroi": 44,
     "pos": 1,
     "jogos": 5,
     "vitorias": 1
-   },
-   {
-    "heroi": 28,
-    "pos": 3,
-    "jogos": 4,
-    "vitorias": 3
    },
    {
     "heroi": 131,
@@ -19249,12 +19280,6 @@
     "pos": 1,
     "jogos": 2,
     "vitorias": 0
-   },
-   {
-    "heroi": 28,
-    "pos": 0,
-    "jogos": 1,
-    "vitorias": 1
    },
    {
     "heroi": 70,
@@ -19375,6 +19400,12 @@
    {
     "heroi": 96,
     "pos": 4,
+    "jogos": 1,
+    "vitorias": 1
+   },
+   {
+    "heroi": 29,
+    "pos": 0,
     "jogos": 1,
     "vitorias": 1
    },
@@ -38095,6 +38126,28 @@
     [
      "96286191",
      28,
+     3,
+     3,
+     -1
+    ],
+    [
+     "81918076",
+     107,
+     4,
+     3,
+     -1
+    ]
+   ]
+  },
+  {
+   "id": 9109334464,
+   "t": 1795884934,
+   "v": 1,
+   "r": 1,
+   "j": [
+    [
+     "83300280",
+     29,
      0,
      null,
      null
@@ -38102,6 +38155,13 @@
     [
      "81918076",
      107,
+     0,
+     null,
+     null
+    ],
+    [
+     "1254464470",
+     123,
      0,
      null,
      null
