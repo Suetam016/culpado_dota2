@@ -1,7 +1,7 @@
 {
- "atualizadoEm": "2026-11-28T14:33:42Z",
+ "atualizadoEm": "2026-11-28T18:05:14Z",
  "desde": "2025-12-21",
- "partidasLidas": 1573,
+ "partidasLidas": 1577,
  "jogadores": {
   "1254464470": {
    "nome": "Conhecido do Baia",
@@ -11,9 +11,9 @@
   },
   "81918076": {
    "nome": "Suéter",
-   "jogos": 275,
-   "vitorias": 136,
-   "winRate": 49
+   "jogos": 276,
+   "vitorias": 137,
+   "winRate": 50
   },
   "26668150": {
    "nome": "3rvinha",
@@ -47,8 +47,8 @@
   },
   "96286191": {
    "nome": "charlinho",
-   "jogos": 104,
-   "vitorias": 54,
+   "jogos": 105,
+   "vitorias": 55,
    "winRate": 52
   },
   "83300280": {
@@ -1335,9 +1335,9 @@
    "b": "96286191",
    "nomeA": "Suéter",
    "nomeB": "charlinho",
-   "jogos": 88,
-   "vitorias": 45,
-   "winRate": 51,
+   "jogos": 89,
+   "vitorias": 46,
+   "winRate": 52,
    "rotas": [
     {
      "posA": 1,
@@ -1407,15 +1407,15 @@
      "winRate": 100
     },
     {
-     "heroiA": 108,
-     "heroiB": 5,
-     "jogos": 2,
-     "vitorias": 2,
+     "heroiA": 107,
+     "heroiB": 28,
+     "jogos": 3,
+     "vitorias": 3,
      "winRate": 100
     },
     {
-     "heroiA": 107,
-     "heroiB": 28,
+     "heroiA": 108,
+     "heroiB": 5,
      "jogos": 2,
      "vitorias": 2,
      "winRate": 100
@@ -1459,6 +1459,15 @@
     }
    ],
    "partidas": [
+    {
+     "matchId": 9109235232,
+     "inicio": 1795881108,
+     "venceu": true,
+     "heroiA": 107,
+     "heroiB": 28,
+     "posA": null,
+     "posB": null
+    },
     {
      "matchId": 9108476766,
      "inicio": 1795840733,
@@ -1521,15 +1530,6 @@
      "heroiB": 28,
      "posA": 4,
      "posB": 3
-    },
-    {
-     "matchId": 9093625612,
-     "inicio": 1794886009,
-     "venceu": false,
-     "heroiA": 86,
-     "heroiB": 54,
-     "posA": 5,
-     "posB": 1
     }
    ]
   },
@@ -16809,6 +16809,12 @@
     "vitorias": 1
    },
    {
+    "heroi": 107,
+    "pos": 0,
+    "jogos": 1,
+    "vitorias": 1
+   },
+   {
     "heroi": 94,
     "pos": 1,
     "jogos": 1,
@@ -19243,6 +19249,12 @@
     "pos": 1,
     "jogos": 2,
     "vitorias": 0
+   },
+   {
+    "heroi": 28,
+    "pos": 0,
+    "jogos": 1,
+    "vitorias": 1
    },
    {
     "heroi": 70,
@@ -38071,6 +38083,28 @@
      5,
      3,
      1
+    ]
+   ]
+  },
+  {
+   "id": 9109235232,
+   "t": 1795881108,
+   "v": 1,
+   "r": 1,
+   "j": [
+    [
+     "96286191",
+     28,
+     0,
+     null,
+     null
+    ],
+    [
+     "81918076",
+     107,
+     0,
+     null,
+     null
     ]
    ]
   }
