@@ -4,10 +4,10 @@
    "X-Rate-Limit-Remaining-Day": "2999",
    "X-Rate-Limit-Remaining-Minute": "59"
   },
-  "quando": "2026-11-29T20:41:30Z",
+  "quando": "2026-11-29T20:55:11Z",
   "restante": {
-   "dia": 2977,
-   "minuto": 37
+   "dia": 2999,
+   "minuto": 59
   }
  },
  "desistencias": {
@@ -262,9 +262,8 @@
    "partidas": {}
   },
   "81918076": {
-   "em": "2026-11-29T20:41:16Z",
+   "em": "2026-11-29T20:55:11Z",
    "partidas": {
-    "9090487282": 1794689527,
     "9090575632": 1794694192,
     "9091844695": 1794764321,
     "9091928113": 1794767783,
@@ -1945,22 +1944,6 @@
  "rodadas": [
   {
    "basicas": 0,
-   "chamadas": 16,
-   "descartadas": [],
-   "faltam": 2,
-   "fim": "fila vazia",
-   "inicio": "2026-11-27T12:01:18Z",
-   "novas": 0,
-   "pedidos": 2,
-   "pendentes": 2,
-   "restante": {
-    "dia": 2966,
-    "minuto": 26
-   },
-   "sobra_do_dia": 2702
-  },
-  {
-   "basicas": 0,
    "chamadas": 3,
    "descartadas": [],
    "faltam": 0,
@@ -2710,6 +2693,22 @@
     "minuto": 37
    },
    "sobra_do_dia": 2645
+  },
+  {
+   "basicas": 0,
+   "chamadas": 1,
+   "descartadas": [],
+   "faltam": 1,
+   "fim": "fila vazia",
+   "inicio": "2026-11-29T20:55:11Z",
+   "novas": 0,
+   "pedidos": 0,
+   "pendentes": 1,
+   "restante": {
+    "dia": 2999,
+    "minuto": 59
+   },
+   "sobra_do_dia": 2644
   }
  ],
  "uso": {
@@ -2726,6 +2725,6 @@
   "2026-11-26": 216,
   "2026-11-27": 182,
   "2026-11-28": 158,
-  "2026-11-29": 155
+  "2026-11-29": 156
  }
 }
