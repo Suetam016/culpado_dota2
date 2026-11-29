@@ -1,13 +1,13 @@
 {
  "cota": {
   "cabecalhos_primeira_resposta": {
-   "X-Rate-Limit-Remaining-Day": "2998",
+   "X-Rate-Limit-Remaining-Day": "2999",
    "X-Rate-Limit-Remaining-Minute": "59"
   },
-  "quando": "2026-11-29T07:41:36Z",
+  "quando": "2026-11-29T08:21:19Z",
   "restante": {
-   "dia": 2953,
-   "minuto": 14
+   "dia": 2996,
+   "minuto": 56
   }
  },
  "desistencias": {
@@ -264,7 +264,7 @@
    "partidas": {}
   },
   "81918076": {
-   "em": "2026-11-29T07:41:16Z",
+   "em": "2026-11-29T08:21:16Z",
    "partidas": {
     "9090487282": 1794689527,
     "9090575632": 1794694192,
@@ -1936,46 +1936,8 @@
   "997735338": "Pedr.nha",
   "99803497": "CORREDOR OBESO"
  },
- "pendentes": {
-  "9110025049": {
-   "inicio": 1795928093,
-   "pedido_em": "2026-11-29T07:41:30Z",
-   "primeira_vez": "2026-11-29T07:41:29Z",
-   "proxima": "2026-11-29T08:11:29Z",
-   "tentativas": 0
-  },
-  "9110058387": {
-   "inicio": 1795930903,
-   "pedido_em": "2026-11-29T07:41:32Z",
-   "primeira_vez": "2026-11-29T07:41:31Z",
-   "proxima": "2026-11-29T08:11:31Z",
-   "tentativas": 0
-  },
-  "9110094866": {
-   "inicio": 1795933753,
-   "pedido_em": "2026-11-29T07:41:35Z",
-   "primeira_vez": "2026-11-29T07:41:33Z",
-   "proxima": "2026-11-29T08:11:33Z",
-   "tentativas": 0
-  }
- },
+ "pendentes": {},
  "rodadas": [
-  {
-   "basicas": 0,
-   "chamadas": 5,
-   "descartadas": [],
-   "faltam": 1,
-   "fim": "fila vazia",
-   "inicio": "2026-11-27T01:41:15Z",
-   "novas": 2,
-   "pedidos": 0,
-   "pendentes": 1,
-   "restante": {
-    "dia": 2995,
-    "minuto": 55
-   },
-   "sobra_do_dia": 2776
-  },
   {
    "basicas": 0,
    "chamadas": 4,
@@ -2727,6 +2689,22 @@
     "minuto": 14
    },
    "sobra_do_dia": 2734
+  },
+  {
+   "basicas": 0,
+   "chamadas": 4,
+   "descartadas": [],
+   "faltam": 0,
+   "fim": "fila vazia",
+   "inicio": "2026-11-29T08:21:16Z",
+   "novas": 3,
+   "pedidos": 0,
+   "pendentes": 0,
+   "restante": {
+    "dia": 2996,
+    "minuto": 56
+   },
+   "sobra_do_dia": 2730
   }
  ],
  "uso": {
@@ -2743,6 +2721,6 @@
   "2026-11-26": 216,
   "2026-11-27": 182,
   "2026-11-28": 158,
-  "2026-11-29": 66
+  "2026-11-29": 70
  }
 }
