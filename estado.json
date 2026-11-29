@@ -4,10 +4,10 @@
    "X-Rate-Limit-Remaining-Day": "2999",
    "X-Rate-Limit-Remaining-Minute": "59"
   },
-  "quando": "2026-11-29T11:01:34Z",
+  "quando": "2026-11-29T11:41:19Z",
   "restante": {
-   "dia": 2965,
-   "minuto": 25
+   "dia": 2997,
+   "minuto": 57
   }
  },
  "desistencias": {
@@ -264,7 +264,7 @@
    "partidas": {}
   },
   "81918076": {
-   "em": "2026-11-29T11:01:16Z",
+   "em": "2026-11-29T11:41:18Z",
    "partidas": {
     "9090487282": 1794689527,
     "9090575632": 1794694192,
@@ -1936,39 +1936,8 @@
   "997735338": "Pedr.nha",
   "99803497": "CORREDOR OBESO"
  },
- "pendentes": {
-  "9110126964": {
-   "inicio": 1795936063,
-   "pedido_em": "2026-11-29T11:01:29Z",
-   "primeira_vez": "2026-11-29T11:01:28Z",
-   "proxima": "2026-11-29T11:31:28Z",
-   "tentativas": 0
-  },
-  "9110249237": {
-   "inicio": 1795943644,
-   "pedido_em": "2026-11-29T11:01:32Z",
-   "primeira_vez": "2026-11-29T11:01:30Z",
-   "proxima": "2026-11-29T11:31:30Z",
-   "tentativas": 0
-  }
- },
+ "pendentes": {},
  "rodadas": [
-  {
-   "basicas": 0,
-   "chamadas": 5,
-   "descartadas": [],
-   "faltam": 2,
-   "fim": "fila vazia",
-   "inicio": "2026-11-27T03:41:16Z",
-   "novas": 0,
-   "pedidos": 1,
-   "pendentes": 2,
-   "restante": {
-    "dia": 2986,
-    "minuto": 46
-   },
-   "sobra_do_dia": 2757
-  },
   {
    "basicas": 0,
    "chamadas": 5,
@@ -2720,6 +2689,22 @@
     "minuto": 25
    },
    "sobra_do_dia": 2712
+  },
+  {
+   "basicas": 0,
+   "chamadas": 3,
+   "descartadas": [],
+   "faltam": 0,
+   "fim": "fila vazia",
+   "inicio": "2026-11-29T11:41:16Z",
+   "novas": 2,
+   "pedidos": 0,
+   "pendentes": 0,
+   "restante": {
+    "dia": 2997,
+    "minuto": 57
+   },
+   "sobra_do_dia": 2709
   }
  ],
  "uso": {
@@ -2736,6 +2721,6 @@
   "2026-11-26": 216,
   "2026-11-27": 182,
   "2026-11-28": 158,
-  "2026-11-29": 88
+  "2026-11-29": 91
  }
 }
