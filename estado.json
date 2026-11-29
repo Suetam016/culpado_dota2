@@ -4,10 +4,10 @@
    "X-Rate-Limit-Remaining-Day": "2999",
    "X-Rate-Limit-Remaining-Minute": "59"
   },
-  "quando": "2026-11-29T17:52:10Z",
+  "quando": "2026-11-29T18:21:23Z",
   "restante": {
-   "dia": 2999,
-   "minuto": 59
+   "dia": 2993,
+   "minuto": 53
   }
  },
  "desistencias": {
@@ -58,15 +58,15 @@
  "historico": {
   "1000265186": {
    "analisadas": {},
-   "em": "2026-11-28T18:02:42Z"
+   "em": "2026-11-29T18:21:22Z"
   },
   "111257540": {
    "analisadas": {},
-   "em": "2026-11-28T18:01:39Z"
+   "em": "2026-11-29T18:21:20Z"
   },
   "1254464470": {
    "analisadas": {},
-   "em": "2026-11-28T18:02:43Z"
+   "em": "2026-11-29T18:21:23Z"
   },
   "200957620": {
    "analisadas": {},
@@ -74,7 +74,7 @@
   },
   "241782761": {
    "analisadas": {},
-   "em": "2026-11-28T18:01:40Z"
+   "em": "2026-11-29T18:21:21Z"
   },
   "26668150": {
    "analisadas": {},
@@ -263,7 +263,7 @@
    "partidas": {}
   },
   "81918076": {
-   "em": "2026-11-29T17:52:10Z",
+   "em": "2026-11-29T18:21:16Z",
    "partidas": {
     "9090487282": 1794689527,
     "9090575632": 1794694192,
@@ -1934,39 +1934,8 @@
   "997735338": "Pedr.nha",
   "99803497": "CORREDOR OBESO"
  },
- "pendentes": {
-  "9110666753": {
-   "inicio": 1795962079,
-   "pedido_em": "2026-11-29T17:41:31Z",
-   "primeira_vez": "2026-11-29T17:41:30Z",
-   "proxima": "2026-11-29T18:11:30Z",
-   "tentativas": 0
-  },
-  "9110746233": {
-   "inicio": 1795964974,
-   "pedido_em": "2026-11-29T17:41:33Z",
-   "primeira_vez": "2026-11-29T17:41:32Z",
-   "proxima": "2026-11-29T18:11:32Z",
-   "tentativas": 0
-  }
- },
+ "pendentes": {},
  "rodadas": [
-  {
-   "basicas": 0,
-   "chamadas": 13,
-   "descartadas": [],
-   "faltam": 0,
-   "fim": "fila vazia",
-   "inicio": "2026-11-27T08:41:18Z",
-   "novas": 0,
-   "pedidos": 0,
-   "pendentes": 0,
-   "restante": {
-    "dia": 2986,
-    "minuto": 47
-   },
-   "sobra_do_dia": 2719
-  },
   {
    "basicas": 0,
    "chamadas": 1,
@@ -2718,6 +2687,22 @@
     "minuto": 59
    },
    "sobra_do_dia": 2666
+  },
+  {
+   "basicas": 0,
+   "chamadas": 7,
+   "descartadas": [],
+   "faltam": 0,
+   "fim": "fila vazia",
+   "inicio": "2026-11-29T18:21:16Z",
+   "novas": 2,
+   "pedidos": 0,
+   "pendentes": 0,
+   "restante": {
+    "dia": 2993,
+    "minuto": 53
+   },
+   "sobra_do_dia": 2659
   }
  ],
  "uso": {
@@ -2734,6 +2719,6 @@
   "2026-11-26": 216,
   "2026-11-27": 182,
   "2026-11-28": 158,
-  "2026-11-29": 134
+  "2026-11-29": 141
  }
 }
