@@ -4,10 +4,10 @@
    "X-Rate-Limit-Remaining-Day": "2999",
    "X-Rate-Limit-Remaining-Minute": "59"
   },
-  "quando": "2026-12-01T03:01:23Z",
+  "quando": "2026-12-01T03:41:21Z",
   "restante": {
-   "dia": 2997,
-   "minuto": 57
+   "dia": 2998,
+   "minuto": 58
   }
  },
  "desistencias": {
@@ -258,7 +258,7 @@
    "partidas": {}
   },
   "81918076": {
-   "em": "2026-12-01T03:01:21Z",
+   "em": "2026-12-01T03:41:20Z",
    "partidas": {
     "9092760937": 1794833916,
     "9092986912": 1794843406,
@@ -480,15 +480,6 @@
   }
  },
  "lo": {
-  "9070988193": {
-   "companheiros": [
-    115028064,
-    241782761,
-    483724352,
-    1254464470
-   ],
-   "inicio": 1793502344
-  },
   "9071026181": {
    "companheiros": [
     96286191,
@@ -1638,7 +1629,6 @@
   "111257540": "O Kulpado",
   "1129897628": "『ᴬˢ』•",
   "114943955": "Billy Russo",
-  "115028064": "MINISTERIO ETROM",
   "115132384": "dvd",
   "115300728": "xrafariax",
   "115357158": "RicoSuave",
@@ -1812,7 +1802,6 @@
   "457363077": "Lfzz",
   "468404617": "AdalidB",
   "470699725": "Skye",
-  "483724352": "SHIFULL´-`",
   "485985346": "IDzzz",
   "490465630": "Davicho",
   "490631128": "想做你的Lover Boy",
@@ -1874,27 +1863,11 @@
    "inicio": 1796086386,
    "pedido_em": "2026-12-01T01:41:23Z",
    "primeira_vez": "2026-12-01T01:41:21Z",
-   "proxima": "2026-12-01T03:16:21Z",
-   "tentativas": 2
+   "proxima": "2026-12-01T03:56:21Z",
+   "tentativas": 3
   }
  },
  "rodadas": [
-  {
-   "basicas": 0,
-   "chamadas": 2,
-   "descartadas": [],
-   "faltam": 0,
-   "fim": "fila vazia",
-   "inicio": "2026-11-28T15:41:18Z",
-   "novas": 1,
-   "pedidos": 0,
-   "pendentes": 0,
-   "restante": {
-    "dia": 2998,
-    "minuto": 58
-   },
-   "sobra_do_dia": 2699
-  },
   {
    "basicas": 0,
    "chamadas": 24,
@@ -2646,6 +2619,22 @@
     "minuto": 57
    },
    "sobra_do_dia": 2775
+  },
+  {
+   "basicas": 0,
+   "chamadas": 2,
+   "descartadas": [],
+   "faltam": 1,
+   "fim": "fila vazia",
+   "inicio": "2026-12-01T03:41:19Z",
+   "novas": 0,
+   "pedidos": 0,
+   "pendentes": 1,
+   "restante": {
+    "dia": 2998,
+    "minuto": 58
+   },
+   "sobra_do_dia": 2773
   }
  ],
  "uso": {
@@ -2662,6 +2651,6 @@
   "2026-11-28": 158,
   "2026-11-29": 174,
   "2026-11-30": 159,
-  "2026-12-01": 25
+  "2026-12-01": 27
  }
 }
