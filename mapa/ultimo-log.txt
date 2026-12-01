@@ -5369,3 +5369,19 @@ OK 9112628706
   1270 usos de skill/item de 1978 no combat log
 OK 9112593362
 2 mapas novos
+Fila: [9112726003, 9112697209]
+  replay http://replay202.valve.net/570/9112726003_611423790.dem.bz2 -> HTTP 200 application/octet-stream 81511339 inicio=b'(\xb5/\xfd\x00`T;\x0f>\x8f\x1e'
+  9112726003: 258777 eventos; tipos [('actions', 125522), ('interval', 38610), ('DOTA_COMBATLOG_DAMAGE', 26545), ('DOTA_COMBATLOG_MODIFIER_ADD', 16402), ('DOTA_COMBATLOG_MODIFIER_REMOVE', 16289), ('DOTA_COMBATLOG_HEAL', 12283), ('DOTA_COMBATLOG_XP', 5702), ('DOTA_COMBATLOG_DEATH', 5226)]
+  exemplo de interval: {"time": -89, "type": "interval", "unit": "CDOTA_Unit_Hero_DoomBringer", "slot": 0, "gold": 0, "tower_damage": 0, "lh": 0, "xp": 0, "x": 72.5, "y": 80.4375, "stuns": 0.0, "hero_id": 69, "variant": 0, "facet_hero_id": 69, "life_state": 0, "level": 1, "kills": 0, "deaths": 0, "assists": 0, "denies": 0, "obs_placed": 0, "sen_placed": 0, "creeps_stacked": 0, "camps_stacked": 0, "rune_pickups": 0, "ran
+  exemplo de habilidade: {"time": -88, "type": "DOTA_COMBATLOG_ABILITY", "value": 0, "attackername": "npc_dota_hero_monkey_king", "targetname": "dota_unknown", "sourcename": "dota_unknown", "targetsourcename": "dota_unknown", "attackerhero": true, "targethero": false, "attackerillusion": false, "targetillusion": false, "inflictor": "monkey_king_mischief"}
+  4455 registros de dano herói->herói
+  3269 usos de skill/item de 4760 no combat log
+OK 9112726003
+  replay http://replay202.valve.net/570/9112697209_896541380.dem.bz2 -> HTTP 200 application/octet-stream 46616371 inicio=b'(\xb5/\xfd\x00`L5\x0fnh^'
+  9112697209: 164662 eventos; tipos [('actions', 73990), ('interval', 26160), ('DOTA_COMBATLOG_DAMAGE', 20186), ('DOTA_COMBATLOG_MODIFIER_ADD', 10822), ('DOTA_COMBATLOG_MODIFIER_REMOVE', 10784), ('DOTA_COMBATLOG_HEAL', 6407), ('DOTA_COMBATLOG_XP', 3620), ('DOTA_COMBATLOG_ABILITY', 3449)]
+  exemplo de interval: {"time": -89, "type": "interval", "unit": "CDOTA_Unit_Hero_EarthSpirit", "slot": 0, "gold": 0, "tower_damage": 0, "lh": 0, "xp": 0, "x": 72.5, "y": 80.4375, "stuns": 0.0, "hero_id": 107, "variant": 0, "facet_hero_id": 107, "life_state": 0, "level": 1, "kills": 0, "deaths": 0, "assists": 0, "denies": 0, "obs_placed": 0, "sen_placed": 0, "creeps_stacked": 0, "camps_stacked": 0, "rune_pickups": 0, "r
+  exemplo de habilidade: {"time": -79, "type": "DOTA_COMBATLOG_ABILITY", "value": 0, "attackername": "npc_dota_hero_windrunner", "targetname": "dota_unknown", "sourcename": "dota_unknown", "targetsourcename": "dota_unknown", "attackerhero": true, "targethero": false, "attackerillusion": false, "targetillusion": false, "inflictor": "windrunner_powershot"}
+  2441 registros de dano herói->herói
+  3453 usos de skill/item de 4467 no combat log
+OK 9112697209
+2 mapas novos
