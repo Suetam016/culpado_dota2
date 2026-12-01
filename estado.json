@@ -1,13 +1,13 @@
 {
  "cota": {
   "cabecalhos_primeira_resposta": {
-   "X-Rate-Limit-Remaining-Day": "2997",
+   "X-Rate-Limit-Remaining-Day": "2999",
    "X-Rate-Limit-Remaining-Minute": "59"
   },
-  "quando": "2026-12-01T11:01:26Z",
+  "quando": "2026-12-01T11:41:18Z",
   "restante": {
-   "dia": 2995,
-   "minuto": 57
+   "dia": 2998,
+   "minuto": 58
   }
  },
  "desistencias": {
@@ -228,7 +228,7 @@
    }
   },
   "241782761": {
-   "em": "2026-12-01T09:01:25Z",
+   "em": "2026-12-01T11:41:18Z",
    "partidas": {
     "9102666805": 1795447268,
     "9102757353": 1795451238,
@@ -260,7 +260,7 @@
    "partidas": {}
   },
   "81918076": {
-   "em": "2026-12-01T11:01:24Z",
+   "em": "2026-12-01T11:41:18Z",
    "partidas": {
     "9092760937": 1794833916,
     "9092986912": 1794843406,
@@ -483,15 +483,6 @@
   }
  },
  "lo": {
-  "9071436430": {
-   "companheiros": [
-    49180617,
-    49353273,
-    241782761,
-    900189898
-   ],
-   "inicio": 1793531486
-  },
   "9071513346": {
    "companheiros": [
     91591310,
@@ -1748,8 +1739,6 @@
   "485985346": "IDzzz",
   "490465630": "Davicho",
   "490631128": "想做你的Lover Boy",
-  "49180617": "Loky",
-  "49353273": "Morodo",
   "51945162": "Nights",
   "53524148": "SilverTape",
   "56965232": "kaiomm",
@@ -1786,7 +1775,6 @@
   "88227562": "SkullOfHell",
   "887627645": "BIZ 110 NOVINHAAA",
   "89695494": "SnapyS",
-  "900189898": "KaIpIrA",
   "905562883": "D",
   "9056463": "tomatokun",
   "91200909": "poor man's shield",
@@ -1810,22 +1798,6 @@
   }
  },
  "rodadas": [
-  {
-   "basicas": 0,
-   "chamadas": 19,
-   "descartadas": [],
-   "faltam": 3,
-   "fim": "fila vazia",
-   "inicio": "2026-11-29T07:41:16Z",
-   "novas": 0,
-   "pedidos": 3,
-   "pendentes": 3,
-   "restante": {
-    "dia": 2953,
-    "minuto": 14
-   },
-   "sobra_do_dia": 2734
-  },
   {
    "basicas": 0,
    "chamadas": 4,
@@ -2577,6 +2549,22 @@
     "minuto": 57
    },
    "sobra_do_dia": 2712
+  },
+  {
+   "basicas": 0,
+   "chamadas": 2,
+   "descartadas": [],
+   "faltam": 1,
+   "fim": "fila vazia",
+   "inicio": "2026-12-01T11:41:17Z",
+   "novas": 0,
+   "pedidos": 0,
+   "pendentes": 1,
+   "restante": {
+    "dia": 2998,
+    "minuto": 58
+   },
+   "sobra_do_dia": 2710
   }
  ],
  "uso": {
@@ -2593,6 +2581,6 @@
   "2026-11-28": 158,
   "2026-11-29": 174,
   "2026-11-30": 159,
-  "2026-12-01": 88
+  "2026-12-01": 90
  }
 }
