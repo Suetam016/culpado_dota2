@@ -1,17 +1,17 @@
 {
- "atualizadoEm": "2026-12-01T22:02:41Z",
+ "atualizadoEm": "2026-12-01T23:22:37Z",
  "desde": "2026-03-31",
- "partidasLidas": 1620,
+ "partidasLidas": 1622,
  "jogadores": {
   "85686824": {
    "nome": "Rannis",
-   "jogos": 22,
+   "jogos": 23,
    "vitorias": 7,
-   "winRate": 32
+   "winRate": 30
   },
   "86736516": {
    "nome": "Madruga",
-   "jogos": 93,
+   "jogos": 94,
    "vitorias": 41,
    "winRate": 44
   },
@@ -224,9 +224,9 @@
    "b": "86736516",
    "nomeA": "Rannis",
    "nomeB": "Madruga",
-   "jogos": 20,
+   "jogos": 21,
    "vitorias": 7,
-   "winRate": 35,
+   "winRate": 33,
    "rotas": [
     {
      "posA": 1,
@@ -299,6 +299,15 @@
    ],
    "partidas": [
     {
+     "matchId": 9113758584,
+     "inicio": 1796159542,
+     "venceu": false,
+     "heroiA": 67,
+     "heroiB": 60,
+     "posA": null,
+     "posB": null
+    },
+    {
      "matchId": 9113709305,
      "inicio": 1796156416,
      "venceu": true,
@@ -358,15 +367,6 @@
      "venceu": true,
      "heroiA": 26,
      "heroiB": 43,
-     "posA": 5,
-     "posB": 2
-    },
-    {
-     "matchId": 9063653451,
-     "inicio": 1793061002,
-     "venceu": false,
-     "heroiA": 5,
-     "heroiB": 74,
      "posA": 5,
      "posB": 2
     }
@@ -879,6 +879,12 @@
     "vitorias": 1
    },
    {
+    "heroi": 60,
+    "pos": 0,
+    "jogos": 3,
+    "vitorias": 1
+   },
+   {
     "heroi": 19,
     "pos": 3,
     "jogos": 3,
@@ -928,12 +934,6 @@
    },
    {
     "heroi": 32,
-    "pos": 0,
-    "jogos": 2,
-    "vitorias": 1
-   },
-   {
-    "heroi": 60,
     "pos": 0,
     "jogos": 2,
     "vitorias": 1
@@ -1001,6 +1001,12 @@
    {
     "heroi": 97,
     "pos": 5,
+    "jogos": 1,
+    "vitorias": 1
+   },
+   {
+    "heroi": 43,
+    "pos": 0,
     "jogos": 1,
     "vitorias": 1
    },
@@ -1467,6 +1473,12 @@
    {
     "heroi": 44,
     "pos": 1,
+    "jogos": 1,
+    "vitorias": 0
+   },
+   {
+    "heroi": 67,
+    "pos": 0,
     "jogos": 1,
     "vitorias": 0
    }
@@ -13399,6 +13411,43 @@
      2,
      2,
      1
+    ]
+   ]
+  },
+  {
+   "id": 9113758584,
+   "t": 1796159542,
+   "v": 0,
+   "r": 1,
+   "j": [
+    [
+     "85686824",
+     67,
+     0,
+     null,
+     null
+    ],
+    [
+     "86736516",
+     60,
+     0,
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "id": 9113794104,
+   "t": 1796162272,
+   "v": 1,
+   "r": 1,
+   "j": [
+    [
+     "86736516",
+     43,
+     0,
+     null,
+     null
     ]
    ]
   }
