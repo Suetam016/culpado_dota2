@@ -1,13 +1,13 @@
 {
  "cota": {
   "cabecalhos_primeira_resposta": {
-   "X-Rate-Limit-Remaining-Day": "2999",
+   "X-Rate-Limit-Remaining-Day": "2993",
    "X-Rate-Limit-Remaining-Minute": "59"
   },
-  "quando": "2026-12-01T04:21:34Z",
+  "quando": "2026-12-01T05:01:25Z",
   "restante": {
-   "dia": 2976,
-   "minuto": 36
+   "dia": 2991,
+   "minuto": 57
   }
  },
  "desistencias": {
@@ -259,7 +259,7 @@
    "partidas": {}
   },
   "81918076": {
-   "em": "2026-12-01T04:21:19Z",
+   "em": "2026-12-01T05:01:23Z",
    "partidas": {
     "9092760937": 1794833916,
     "9092986912": 1794843406,
@@ -482,15 +482,6 @@
   }
  },
  "lo": {
-  "9071056572": {
-   "companheiros": [
-    96286191,
-    119559567,
-    241782761,
-    1254464470
-   ],
-   "inicio": 1793508739
-  },
   "9071102222": {
    "companheiros": [
     96286191,
@@ -1642,7 +1633,6 @@
   "118142942": "El ToRo FuErTe",
   "118600299": "Chib's",
   "1192098289": "武家]ᴳᴼᴰ Jบňįøř[",
-  "119559567": "Vraules",
   "119606119": "M[U]CHA",
   "119838604": "ThyNooB",
   "120391656": "Mwins",
@@ -1867,34 +1857,11 @@
    "inicio": 1796086386,
    "pedido_em": "2026-12-01T01:41:23Z",
    "primeira_vez": "2026-12-01T01:41:21Z",
-   "proxima": "2026-12-01T04:36:19Z",
-   "tentativas": 4
-  },
-  "9112697209": {
-   "inicio": 1796094311,
-   "pedido_em": "2026-12-01T04:21:22Z",
-   "primeira_vez": "2026-12-01T04:21:21Z",
-   "proxima": "2026-12-01T04:51:21Z",
-   "tentativas": 0
+   "proxima": "2026-12-01T05:16:24Z",
+   "tentativas": 5
   }
  },
  "rodadas": [
-  {
-   "basicas": 0,
-   "chamadas": 7,
-   "descartadas": [],
-   "faltam": 1,
-   "fim": "fila vazia",
-   "inicio": "2026-11-28T18:41:20Z",
-   "novas": 4,
-   "pedidos": 1,
-   "pendentes": 1,
-   "restante": {
-    "dia": 2984,
-    "minuto": 44
-   },
-   "sobra_do_dia": 2668
-  },
   {
    "basicas": 0,
    "chamadas": 4,
@@ -2646,6 +2613,22 @@
     "minuto": 36
    },
    "sobra_do_dia": 2758
+  },
+  {
+   "basicas": 0,
+   "chamadas": 3,
+   "descartadas": [],
+   "faltam": 1,
+   "fim": "fila vazia",
+   "inicio": "2026-12-01T05:01:22Z",
+   "novas": 1,
+   "pedidos": 0,
+   "pendentes": 1,
+   "restante": {
+    "dia": 2991,
+    "minuto": 57
+   },
+   "sobra_do_dia": 2755
   }
  ],
  "uso": {
@@ -2662,6 +2645,6 @@
   "2026-11-28": 158,
   "2026-11-29": 174,
   "2026-11-30": 159,
-  "2026-12-01": 42
+  "2026-12-01": 45
  }
 }
