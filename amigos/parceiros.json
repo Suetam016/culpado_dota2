@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-01T04:22:19Z",
+ "atualizadoEm": "2026-12-01T05:02:10Z",
  "desde": "2025-12-21",
  "partidasLidas": 1610,
  "jogadores": {
@@ -1368,11 +1368,11 @@
      "winRate": 60
     },
     {
-     "posA": 4,
-     "posB": 5,
-     "jogos": 8,
-     "vitorias": 4,
-     "winRate": 50
+     "posA": 2,
+     "posB": 1,
+     "jogos": 20,
+     "vitorias": 9,
+     "winRate": 45
     }
    ],
    "rotasPiores": [
@@ -1465,8 +1465,8 @@
      "venceu": false,
      "heroiA": 107,
      "heroiB": 131,
-     "posA": null,
-     "posB": null
+     "posA": 4,
+     "posB": 5
     },
     {
      "matchId": 9112668887,
@@ -1915,9 +1915,9 @@
     {
      "posA": 5,
      "posB": 1,
-     "jogos": 14,
+     "jogos": 15,
      "vitorias": 7,
-     "winRate": 50
+     "winRate": 47
     },
     {
      "posA": 5,
@@ -1934,6 +1934,13 @@
      "jogos": 9,
      "vitorias": 4,
      "winRate": 44
+    },
+    {
+     "posA": 5,
+     "posB": 1,
+     "jogos": 15,
+     "vitorias": 7,
+     "winRate": 47
     }
    ],
    "herois": [
@@ -1953,8 +1960,8 @@
      "venceu": false,
      "heroiA": 131,
      "heroiB": 46,
-     "posA": null,
-     "posB": null
+     "posA": 5,
+     "posB": 1
     },
     {
      "matchId": 9097567311,
@@ -3162,7 +3169,7 @@
     {
      "posA": 4,
      "posB": 1,
-     "jogos": 3,
+     "jogos": 4,
      "vitorias": 0,
      "winRate": 0
     },
@@ -3234,8 +3241,8 @@
      "venceu": false,
      "heroiA": 107,
      "heroiB": 46,
-     "posA": null,
-     "posB": null
+     "posA": 4,
+     "posB": 1
     },
     {
      "matchId": 9107056163,
@@ -7666,15 +7673,15 @@
      "herois": {
       "81918076": {
        "heroi": 107,
-       "pos": null
+       "pos": 4
       },
       "96286191": {
        "heroi": 131,
-       "pos": null
+       "pos": 5
       },
       "1000265186": {
        "heroi": 46,
-       "pos": null
+       "pos": 1
       }
      }
     },
@@ -16758,7 +16765,7 @@
    {
     "heroi": 107,
     "pos": 4,
-    "jogos": 22,
+    "jogos": 23,
     "vitorias": 15
    },
    {
@@ -16842,12 +16849,6 @@
    {
     "heroi": 9,
     "pos": 5,
-    "jogos": 2,
-    "vitorias": 0
-   },
-   {
-    "heroi": 107,
-    "pos": 0,
     "jogos": 2,
     "vitorias": 0
    },
@@ -16962,6 +16963,12 @@
    {
     "heroi": 72,
     "pos": 5,
+    "jogos": 1,
+    "vitorias": 0
+   },
+   {
+    "heroi": 107,
+    "pos": 0,
     "jogos": 1,
     "vitorias": 0
    }
@@ -17946,7 +17953,7 @@
    {
     "heroi": 46,
     "pos": 1,
-    "jogos": 6,
+    "jogos": 7,
     "vitorias": 4
    },
    {
@@ -18564,12 +18571,6 @@
    {
     "heroi": 90,
     "pos": 5,
-    "jogos": 1,
-    "vitorias": 0
-   },
-   {
-    "heroi": 46,
-    "pos": 0,
     "jogos": 1,
     "vitorias": 0
    }
@@ -19270,16 +19271,16 @@
     "vitorias": 4
    },
    {
+    "heroi": 131,
+    "pos": 5,
+    "jogos": 7,
+    "vitorias": 4
+   },
+   {
     "heroi": 2,
     "pos": 3,
     "jogos": 6,
     "vitorias": 5
-   },
-   {
-    "heroi": 131,
-    "pos": 5,
-    "jogos": 6,
-    "vitorias": 4
    },
    {
     "heroi": 28,
@@ -19350,12 +19351,6 @@
    {
     "heroi": 41,
     "pos": 1,
-    "jogos": 1,
-    "vitorias": 0
-   },
-   {
-    "heroi": 131,
-    "pos": 0,
     "jogos": 1,
     "vitorias": 0
    }
@@ -38339,23 +38334,23 @@
     [
      "81918076",
      107,
-     0,
-     null,
-     null
+     4,
+     3,
+     -1
     ],
     [
      "1000265186",
      46,
-     0,
-     null,
-     null
+     1,
+     1,
+     -1
     ],
     [
      "96286191",
      131,
-     0,
-     null,
-     null
+     5,
+     1,
+     -1
     ]
    ]
   }
