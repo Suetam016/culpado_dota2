@@ -1,7 +1,7 @@
 {
- "atualizadoEm": "2026-12-02T11:42:20Z",
+ "atualizadoEm": "2026-12-02T12:22:35Z",
  "desde": "2026-03-31",
- "partidasLidas": 1631,
+ "partidasLidas": 1632,
  "jogadores": {
   "85686824": {
    "nome": "Rannis",
@@ -735,6 +735,12 @@
     "vitorias": 7
    },
    {
+    "heroi": 14,
+    "pos": 4,
+    "jogos": 9,
+    "vitorias": 5
+   },
+   {
     "heroi": 119,
     "pos": 4,
     "jogos": 9,
@@ -743,12 +749,6 @@
    {
     "heroi": 14,
     "pos": 2,
-    "jogos": 8,
-    "vitorias": 5
-   },
-   {
-    "heroi": 14,
-    "pos": 4,
     "jogos": 8,
     "vitorias": 5
    },
@@ -1117,12 +1117,6 @@
     "pos": 4,
     "jogos": 1,
     "vitorias": 0
-   },
-   {
-    "heroi": 14,
-    "pos": 0,
-    "jogos": 1,
-    "vitorias": 0
    }
   ],
   "200957620": [
@@ -1393,6 +1387,12 @@
    {
     "heroi": 9,
     "pos": 1,
+    "jogos": 1,
+    "vitorias": 0
+   },
+   {
+    "heroi": 41,
+    "pos": 0,
     "jogos": 1,
     "vitorias": 0
    }
@@ -13521,6 +13521,21 @@
    ]
   },
   {
+   "id": 9114216902,
+   "t": 1796205625,
+   "v": 0,
+   "r": 1,
+   "j": [
+    [
+     "200957620",
+     41,
+     0,
+     null,
+     null
+    ]
+   ]
+  },
+  {
    "id": 9114220006,
    "t": 1796205855,
    "v": 0,
@@ -13529,9 +13544,9 @@
     [
      "86736516",
      14,
-     0,
-     null,
-     null
+     4,
+     1,
+     -1
     ]
    ]
   }

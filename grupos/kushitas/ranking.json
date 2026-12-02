@@ -1,11 +1,11 @@
 {
-  "atualizadoEm": "2026-12-02T11:42:12.155Z",
+  "atualizadoEm": "2026-12-02T12:22:27.315Z",
   "semAnalise": 6,
   "ranking": [
     {
       "accountId": "86736516",
       "nome": "Madruga",
-      "culpados": 125,
+      "culpados": 126,
       "craques": 67,
       "partidas": 531,
       "vitorias": 256,
@@ -19,12 +19,12 @@
       "nome": "Danylera",
       "culpados": 45,
       "craques": 56,
-      "partidas": 269,
+      "partidas": 270,
       "vitorias": 127,
       "winRate": 47,
       "streak": null,
       "mmrGanho": 3075,
-      "mmrPerdido": 3475
+      "mmrPerdido": 3500
     },
     {
       "accountId": "85686824",
@@ -6262,14 +6262,13 @@
       {
         "matchId": 9114220006,
         "lado": "dire",
-        "tipo": "derrota",
+        "tipo": "culpado",
         "inicio": 1796205855,
         "comStack": false,
         "ranqueada": true,
         "heroi": 14,
-        "culpa": null,
-        "merito": null,
-        "provisoria": true
+        "culpa": 0.263,
+        "merito": 0.355
       }
     ],
     "200957620": [
@@ -9231,6 +9230,18 @@
         "heroi": 114,
         "culpa": 0.114,
         "merito": 0.196
+      },
+      {
+        "matchId": 9114216902,
+        "lado": "dire",
+        "tipo": "derrota",
+        "inicio": 1796205625,
+        "comStack": false,
+        "ranqueada": true,
+        "heroi": 41,
+        "culpa": null,
+        "merito": null,
+        "provisoria": true
       }
     ]
   },
