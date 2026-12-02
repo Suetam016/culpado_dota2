@@ -1,16 +1,16 @@
 {
-  "atualizadoEm": "2026-12-02T20:24:00.101Z",
-  "semAnalise": 7,
+  "atualizadoEm": "2026-12-02T21:02:24.231Z",
+  "semAnalise": 5,
   "ranking": [
     {
       "accountId": "1000265186",
       "nome": "gustavoDotinhaPro",
-      "culpados": 70,
+      "culpados": 71,
       "craques": 83,
       "partidas": 316,
       "vitorias": 155,
       "winRate": 49,
-      "streak": null,
+      "streak": "culpado",
       "mmrGanho": 3800,
       "mmrPerdido": 4000
     },
@@ -89,14 +89,14 @@
     {
       "accountId": "1254464470",
       "nome": "Conhecido do Baia",
-      "culpados": 9,
+      "culpados": 10,
       "craques": 8,
-      "partidas": 152,
+      "partidas": 153,
       "vitorias": 70,
       "winRate": 46,
       "streak": null,
       "mmrGanho": 1550,
-      "mmrPerdido": 2000
+      "mmrPerdido": 2025
     },
     {
       "accountId": "96286191",
@@ -9097,9 +9097,8 @@
         "comStack": true,
         "ranqueada": true,
         "heroi": 94,
-        "culpa": null,
-        "merito": null,
-        "provisoria": true
+        "culpa": 0.168,
+        "merito": 0.035
       }
     ],
     "241782761": [
@@ -16703,21 +16702,19 @@
         "comStack": true,
         "ranqueada": true,
         "heroi": 91,
-        "culpa": null,
-        "merito": null,
-        "provisoria": true
+        "culpa": 0.288,
+        "merito": 0.179
       },
       {
         "matchId": 9114794173,
         "lado": "dire",
-        "tipo": "derrota",
+        "tipo": "culpado",
         "inicio": 1796233807,
         "comStack": true,
         "ranqueada": true,
         "heroi": 91,
-        "culpa": null,
-        "merito": null,
-        "provisoria": true
+        "culpa": 0.321,
+        "merito": 0.142
       }
     ],
     "1254464470": [
@@ -18391,9 +18388,19 @@
         "comStack": true,
         "ranqueada": true,
         "heroi": 123,
-        "culpa": null,
-        "merito": null,
-        "provisoria": true
+        "culpa": 0.205,
+        "merito": 0.194
+      },
+      {
+        "matchId": 9114794173,
+        "lado": "dire",
+        "tipo": "culpado",
+        "inicio": 1796233807,
+        "comStack": true,
+        "ranqueada": true,
+        "heroi": 123,
+        "culpa": 0.337,
+        "merito": 0.17
       }
     ]
   },
