@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-03T06:02:26.515Z",
-  "semAnalise": 8,
+  "atualizadoEm": "2026-12-03T06:42:06.126Z",
+  "semAnalise": 5,
   "ranking": [
     {
       "accountId": "86736516",
@@ -17,12 +17,12 @@
     {
       "accountId": "200957620",
       "nome": "Danylera",
-      "culpados": 45,
+      "culpados": 46,
       "craques": 56,
       "partidas": 273,
       "vitorias": 129,
       "winRate": 47,
-      "streak": null,
+      "streak": "culpado",
       "mmrGanho": 3075,
       "mmrPerdido": 3500
     },
@@ -9283,21 +9283,19 @@
         "comStack": false,
         "ranqueada": false,
         "heroi": 25,
-        "culpa": null,
-        "merito": null,
-        "provisoria": true
+        "culpa": 0.152,
+        "merito": 0.232
       },
       {
         "matchId": 9115349612,
         "lado": "radiant",
-        "tipo": "derrota",
+        "tipo": "culpado",
         "inicio": 1796271316,
         "comStack": false,
         "ranqueada": false,
         "heroi": 126,
-        "culpa": null,
-        "merito": null,
-        "provisoria": true
+        "culpa": 0.634,
+        "merito": 0.055
       },
       {
         "matchId": 9115394663,
@@ -9307,9 +9305,8 @@
         "comStack": false,
         "ranqueada": false,
         "heroi": 123,
-        "culpa": null,
-        "merito": null,
-        "provisoria": true
+        "culpa": 0.283,
+        "merito": 0.095
       }
     ]
   },
