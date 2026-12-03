@@ -4,10 +4,10 @@
    "X-Rate-Limit-Remaining-Day": "2999",
    "X-Rate-Limit-Remaining-Minute": "59"
   },
-  "quando": "2026-12-03T19:41:38Z",
+  "quando": "2026-12-03T20:21:25Z",
   "restante": {
-   "dia": 2948,
-   "minuto": 8
+   "dia": 2995,
+   "minuto": 55
   }
  },
  "desistencias": {
@@ -268,7 +268,7 @@
    "partidas": {}
   },
   "81918076": {
-   "em": "2026-12-03T19:41:22Z",
+   "em": "2026-12-03T20:21:21Z",
    "partidas": {
     "9096170127": 1795057903,
     "9097396982": 1795132989,
@@ -1469,53 +1469,9 @@
    "primeira_vez": "2026-12-02T09:01:36Z",
    "proxima": "2026-12-04T04:01:29Z",
    "tentativas": 12
-  },
-  "9116692191": {
-   "inicio": 1796316747,
-   "pedido_em": "2026-12-03T19:41:31Z",
-   "primeira_vez": "2026-12-03T19:41:30Z",
-   "proxima": "2026-12-03T20:11:30Z",
-   "tentativas": 0
-  },
-  "9116806323": {
-   "inicio": 1796319728,
-   "pedido_em": "2026-12-03T19:41:33Z",
-   "primeira_vez": "2026-12-03T19:41:32Z",
-   "proxima": "2026-12-03T20:11:32Z",
-   "tentativas": 0
-  },
-  "9116902553": {
-   "inicio": 1796322362,
-   "pedido_em": "2026-12-03T19:41:36Z",
-   "primeira_vez": "2026-12-03T19:41:35Z",
-   "proxima": "2026-12-03T20:11:35Z",
-   "tentativas": 0
-  },
-  "9116940607": {
-   "inicio": 1796323426,
-   "pedido_em": "2026-12-03T19:41:38Z",
-   "primeira_vez": "2026-12-03T19:41:37Z",
-   "proxima": "2026-12-03T20:11:37Z",
-   "tentativas": 0
   }
  },
  "rodadas": [
-  {
-   "basicas": 0,
-   "chamadas": 9,
-   "descartadas": [],
-   "faltam": 3,
-   "fim": "fila vazia",
-   "inicio": "2026-12-02T13:41:21Z",
-   "novas": 0,
-   "pedidos": 1,
-   "pendentes": 3,
-   "restante": {
-    "dia": 2982,
-    "minuto": 42
-   },
-   "sobra_do_dia": 2672
-  },
   {
    "basicas": 0,
    "chamadas": 2,
@@ -2267,6 +2223,22 @@
     "minuto": 8
    },
    "sobra_do_dia": 2625
+  },
+  {
+   "basicas": 0,
+   "chamadas": 5,
+   "descartadas": [],
+   "faltam": 2,
+   "fim": "fila vazia",
+   "inicio": "2026-12-03T20:21:21Z",
+   "novas": 4,
+   "pedidos": 0,
+   "pendentes": 2,
+   "restante": {
+    "dia": 2995,
+    "minuto": 55
+   },
+   "sobra_do_dia": 2620
   }
  ],
  "uso": {
@@ -2283,6 +2255,6 @@
   "2026-11-30": 159,
   "2026-12-01": 214,
   "2026-12-02": 220,
-  "2026-12-03": 175
+  "2026-12-03": 180
  }
 }
