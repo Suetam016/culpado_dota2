@@ -1,13 +1,13 @@
 {
  "cota": {
   "cabecalhos_primeira_resposta": {
-   "X-Rate-Limit-Remaining-Day": "2999",
+   "X-Rate-Limit-Remaining-Day": "2993",
    "X-Rate-Limit-Remaining-Minute": "59"
   },
-  "quando": "2026-12-04T21:01:32Z",
+  "quando": "2026-12-04T21:41:33Z",
   "restante": {
-   "dia": 2981,
-   "minuto": 41
+   "dia": 2987,
+   "minuto": 53
   }
  },
  "desistencias": {
@@ -64,15 +64,15 @@
  "historico": {
   "1000265186": {
    "analisadas": {},
-   "em": "2026-12-03T21:41:23Z"
+   "em": "2026-12-04T21:41:32Z"
   },
   "111257540": {
    "analisadas": {},
-   "em": "2026-12-03T21:41:20Z"
+   "em": "2026-12-04T21:41:30Z"
   },
   "1254464470": {
    "analisadas": {},
-   "em": "2026-12-03T21:41:23Z"
+   "em": "2026-12-04T21:41:33Z"
   },
   "200957620": {
    "analisadas": {},
@@ -80,7 +80,7 @@
   },
   "241782761": {
    "analisadas": {},
-   "em": "2026-12-03T21:41:21Z"
+   "em": "2026-12-04T21:41:32Z"
   },
   "26668150": {
    "analisadas": {},
@@ -268,7 +268,7 @@
    "partidas": {}
   },
   "81918076": {
-   "em": "2026-12-04T21:01:22Z",
+   "em": "2026-12-04T21:41:27Z",
    "partidas": {
     "9097396982": 1795132989,
     "9098113102": 1795186810,
@@ -480,20 +480,11 @@
    }
   },
   "96286191": {
-   "em": "2026-12-04T19:21:23Z",
+   "em": "2026-12-04T21:41:28Z",
    "partidas": {}
   }
  },
  "lo": {
-  "9076561579": {
-   "companheiros": [
-    77189829,
-    77621319,
-    84356647,
-    86733694
-   ],
-   "inicio": 1793827966
-  },
   "9077962020": {
    "companheiros": [
     80989545,
@@ -1401,7 +1392,6 @@
   "63823788": "dlh-",
   "65706516": "Caffeine",
   "748007181": "NegoBrimba 3.0",
-  "77189829": "PAPAI BADÁ",
   "77621319": "Jalim",
   "80626598": "lezardfleck",
   "80989545": "Thatoso",
@@ -1411,10 +1401,8 @@
   "835388934": "Loan Peña",
   "838308714": "schneider *",
   "839785673": "꧁ＧＯＯＤＢＯＹ亗 ꧂",
-  "84356647": "Capitão Barba-Olho",
   "86002568": "Lula|13",
   "86037507": "Nostradamus",
-  "86733694": "PITIPIWPIW WIW WIW",
   "86774344": "Downardo11",
   "86885165": "Kruvik",
   "87078021": "Amigonidas",
@@ -1438,32 +1426,9 @@
    "primeira_vez": "2026-12-02T09:01:36Z",
    "proxima": "2026-12-05T04:41:30Z",
    "tentativas": 14
-  },
-  "9119349244": {
-   "inicio": 1796409792,
-   "pedido_em": "2026-12-04T21:01:32Z",
-   "primeira_vez": "2026-12-04T21:01:31Z",
-   "proxima": "2026-12-04T21:31:31Z",
-   "tentativas": 0
   }
  },
  "rodadas": [
-  {
-   "basicas": 0,
-   "chamadas": 11,
-   "descartadas": [],
-   "faltam": 2,
-   "fim": "fila vazia",
-   "inicio": "2026-12-03T16:01:22Z",
-   "novas": 0,
-   "pedidos": 0,
-   "pendentes": 2,
-   "restante": {
-    "dia": 2989,
-    "minuto": 49
-   },
-   "sobra_do_dia": 2662
-  },
   {
    "basicas": 0,
    "chamadas": 2,
@@ -2215,6 +2180,22 @@
     "minuto": 41
    },
    "sobra_do_dia": 2597
+  },
+  {
+   "basicas": 0,
+   "chamadas": 7,
+   "descartadas": [],
+   "faltam": 1,
+   "fim": "fila vazia",
+   "inicio": "2026-12-04T21:41:27Z",
+   "novas": 1,
+   "pedidos": 0,
+   "pendentes": 1,
+   "restante": {
+    "dia": 2987,
+    "minuto": 53
+   },
+   "sobra_do_dia": 2590
   }
  ],
  "uso": {
@@ -2231,6 +2212,6 @@
   "2026-12-01": 214,
   "2026-12-02": 220,
   "2026-12-03": 218,
-  "2026-12-04": 203
+  "2026-12-04": 210
  }
 }
