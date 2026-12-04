@@ -5526,3 +5526,33 @@ OK 9115812079
   343 usos de skill/item de 701 no combat log
 OK 9115708288
 9 mapas novos
+Fila: [9118709860, 9118585165, 9118443962, 9118328837]
+  replay http://replay273.valve.net/570/9118709860_349257773.dem.bz2 -> HTTP 200 application/octet-stream 2540996 inicio=b'(\xb5/\xfd\x00`\xd4\xb7\x0e~\xf6\x1c'
+  9118709860: 10355 eventos; tipos [('interval', 4940), ('actions', 2253), ('DOTA_COMBATLOG_XP', 1008), ('DOTA_COMBATLOG_DAMAGE', 912), ('DOTA_COMBATLOG_DEATH', 273), ('DOTA_COMBATLOG_MODIFIER_ADD', 270), ('DOTA_COMBATLOG_MODIFIER_REMOVE', 269), ('DOTA_COMBATLOG_HEAL', 177)]
+  exemplo de interval: {"time": 2, "type": "interval", "unit": "CDOTA_Unit_Hero_Shredder", "slot": 0, "gold": 25, "tower_damage": 0, "lh": 0, "xp": 0, "x": 69.75, "y": 15.668945, "stuns": 0.0, "hero_id": 98, "variant": 0, "facet_hero_id": 98, "life_state": 0, "level": 1, "kills": 0, "deaths": 0, "assists": 0, "denies": 0, "obs_placed": 0, "sen_placed": 0, "creeps_stacked": 0, "camps_stacked": 0, "rune_pickups": 0, "rand
+  exemplo de habilidade: {"time": 35, "type": "DOTA_COMBATLOG_ABILITY", "value": 0, "attackername": "npc_dota_hero_sniper", "targetname": "npc_dota_dark_carnival_funhouse_event_npc_door_prize", "sourcename": "dota_unknown", "targetsourcename": "dota_unknown", "attackerhero": true, "targethero": false, "attackerillusion": false, "targetillusion": false, "inflictor": "seasonal_dark_carnival_pie"}
+  0 registros de dano herói->herói
+  19 usos de skill/item de 40 no combat log
+OK 9118709860
+  replay http://replay445.valve.net/570/9118585165_1403417506.dem.bz2 -> HTTP 200 application/octet-stream 21960095 inicio=b'(\xb5/\xfd\x00`\x94\xb4\x0e\x0e\xe6\\'
+  9118585165: 161527 eventos; tipos [('actions', 42352), ('DOTA_COMBATLOG_DAMAGE', 36190), ('interval', 25190), ('DOTA_COMBATLOG_XP', 16284), ('DOTA_COMBATLOG_HEAL', 11467), ('DOTA_COMBATLOG_MODIFIER_REMOVE', 11390), ('DOTA_COMBATLOG_MODIFIER_ADD', 10744), ('DOTA_COMBATLOG_DEATH', 3695)]
+  exemplo de interval: {"time": 2, "type": "interval", "unit": "CDOTA_Unit_Hero_Shredder", "slot": 0, "gold": 0, "tower_damage": 0, "lh": 0, "xp": 0, "x": 21.75, "y": 16.525635, "stuns": 0.0, "hero_id": 98, "variant": 0, "facet_hero_id": 98, "life_state": 0, "level": 1, "kills": 0, "deaths": 0, "assists": 0, "denies": 0, "obs_placed": 0, "sen_placed": 0, "creeps_stacked": 0, "camps_stacked": 0, "rune_pickups": 0, "rando
+  exemplo de habilidade: {"time": 53, "type": "DOTA_COMBATLOG_ABILITY", "value": 1, "attackername": "npc_dota_hero_muerta", "targetname": "dota_unknown", "sourcename": "dota_unknown", "targetsourcename": "dota_unknown", "attackerhero": true, "targethero": false, "attackerillusion": false, "targetillusion": false, "inflictor": "muerta_gunslinger"}
+  0 registros de dano herói->herói
+  356 usos de skill/item de 1075 no combat log
+OK 9118585165
+  replay http://replay441.valve.net/570/9118443962_1706864109.dem.bz2 -> HTTP 200 application/octet-stream 20866026 inicio=b'(\xb5/\xfd\x00`\xf4\xaf\x0e>\xd6\\'
+  9118443962: 139486 eventos; tipos [('actions', 39708), ('interval', 29400), ('DOTA_COMBATLOG_DAMAGE', 25373), ('DOTA_COMBATLOG_XP', 18020), ('DOTA_COMBATLOG_MODIFIER_ADD', 6134), ('DOTA_COMBATLOG_MODIFIER_REMOVE', 6116), ('DOTA_COMBATLOG_HEAL', 5686), ('DOTA_COMBATLOG_DEATH', 3909)]
+  exemplo de interval: {"time": 2, "type": "interval", "unit": "CDOTA_Unit_Hero_Shredder", "slot": 0, "gold": 0, "tower_damage": 0, "lh": 0, "xp": 0, "x": 37.75, "y": 16.840332, "stuns": 0.0, "hero_id": 98, "variant": 0, "facet_hero_id": 98, "life_state": 0, "level": 1, "kills": 0, "deaths": 0, "assists": 0, "denies": 0, "obs_placed": 0, "sen_placed": 0, "creeps_stacked": 0, "camps_stacked": 0, "rune_pickups": 0, "rando
+  exemplo de habilidade: {"time": 42, "type": "DOTA_COMBATLOG_ABILITY", "value": 0, "attackername": "npc_dota_hero_axe", "targetname": "dota_unknown", "sourcename": "dota_unknown", "targetsourcename": "dota_unknown", "attackerhero": true, "targethero": false, "attackerillusion": false, "targetillusion": false, "inflictor": "axe_counter_helix_dc"}
+  0 registros de dano herói->herói
+  458 usos de skill/item de 1190 no combat log
+OK 9118443962
+  replay http://replay445.valve.net/570/9118328837_515335133.dem.bz2 -> HTTP 200 application/octet-stream 26650198 inicio=b'(\xb5/\xfd\x00`T\xa7\x0en\xa4\xdc'
+  9118328837: 149892 eventos; tipos [('actions', 37856), ('interval', 28080), ('DOTA_COMBATLOG_DAMAGE', 24343), ('DOTA_COMBATLOG_XP', 20720), ('DOTA_COMBATLOG_MODIFIER_REMOVE', 12475), ('DOTA_COMBATLOG_MODIFIER_ADD', 12469), ('DOTA_COMBATLOG_DEATH', 6273), ('DOTA_COMBATLOG_GOLD', 3283)]
+  exemplo de interval: {"time": 3, "type": "interval", "unit": "CDOTA_Unit_Hero_Shredder", "slot": 0, "gold": 0, "tower_damage": 0, "lh": 0, "xp": 0, "x": 117.75, "y": 15.316895, "stuns": 0.0, "hero_id": 98, "variant": 0, "facet_hero_id": 98, "life_state": 0, "level": 1, "kills": 0, "deaths": 0, "assists": 0, "denies": 0, "obs_placed": 0, "sen_placed": 0, "creeps_stacked": 0, "camps_stacked": 0, "rune_pickups": 0, "rand
+  exemplo de habilidade: {"time": 55, "type": "DOTA_COMBATLOG_ABILITY", "value": 0, "attackername": "npc_dota_hero_gyrocopter", "targetname": "dota_unknown", "sourcename": "dota_unknown", "targetsourcename": "dota_unknown", "attackerhero": true, "targethero": false, "attackerillusion": false, "targetillusion": false, "inflictor": "gyrocopter_flak_cannon"}
+  225 registros de dano herói->herói
+  522 usos de skill/item de 1018 no combat log
+OK 9118328837
+4 mapas novos
