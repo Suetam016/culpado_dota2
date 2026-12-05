@@ -4,10 +4,10 @@
    "X-Rate-Limit-Remaining-Day": "2999",
    "X-Rate-Limit-Remaining-Minute": "59"
   },
-  "quando": "2026-12-05T20:01:31Z",
+  "quando": "2026-12-05T20:41:22Z",
   "restante": {
-   "dia": 2981,
-   "minuto": 41
+   "dia": 2987,
+   "minuto": 47
   }
  },
  "desistencias": {
@@ -282,7 +282,7 @@
    "partidas": {}
   },
   "81918076": {
-   "em": "2026-12-05T20:01:21Z",
+   "em": "2026-12-05T20:41:19Z",
    "partidas": {
     "9099961618": 1795284532,
     "9100066232": 1795288857,
@@ -324,7 +324,8 @@
     "9121740058": 1796489596,
     "9121798341": 1796490980,
     "9121916695": 1796493859,
-    "9122016173": 1796496343
+    "9122016173": 1796496343,
+    "9122143697": 1796499569
    }
   },
   "83300280": {
@@ -1275,6 +1276,15 @@
     1000265186
    ],
    "inicio": 1796496343
+  },
+  "9122143697": {
+   "companheiros": [
+    187621581,
+    348506970,
+    1000265186,
+    1254464470
+   ],
+   "inicio": 1796499569
   }
  },
  "nomes": {
@@ -1390,6 +1400,7 @@
   "185643413": "Cristiano",
   "186723238": "♥  Bombot  ♥",
   "186837016": "Tklyma",
+  "187621581": "Bruzi tech e robos aspiradores",
   "1878849589": "$$(XACAU)$$",
   "187967536": "The Wonder",
   "189430954": "Nagatoro argenta",
@@ -1430,6 +1441,7 @@
   "335258777": "IORI",
   "340956320": "Vendetta",
   "346971196": "Palhaço Perseguidor de Héteros",
+  "348506970": "1Ronh1LL",
   "359784192": "Sagal Orions",
   "364575856": "PRIME CUIABANO",
   "36520158": "Gu4x1",
@@ -1492,31 +1504,15 @@
   "996565080": "kintaro"
  },
  "pendentes": {
-  "9122035196": {
-   "inicio": 1796496826,
-   "pedido_em": "2026-12-05T20:01:31Z",
-   "primeira_vez": "2026-12-05T20:01:30Z",
-   "proxima": "2026-12-05T20:31:30Z",
+  "9122143697": {
+   "inicio": 1796499569,
+   "pedido_em": "2026-12-05T20:41:21Z",
+   "primeira_vez": "2026-12-05T20:41:20Z",
+   "proxima": "2026-12-05T21:11:20Z",
    "tentativas": 0
   }
  },
  "rodadas": [
-  {
-   "basicas": 0,
-   "chamadas": 14,
-   "descartadas": [],
-   "faltam": 5,
-   "fim": "fila vazia",
-   "inicio": "2026-12-04T15:21:19Z",
-   "novas": 0,
-   "pedidos": 4,
-   "pendentes": 5,
-   "restante": {
-    "dia": 2950,
-    "minuto": 10
-   },
-   "sobra_do_dia": 2665
-  },
   {
    "basicas": 0,
    "chamadas": 16,
@@ -2268,6 +2264,22 @@
     "minuto": 41
    },
    "sobra_do_dia": 2609
+  },
+  {
+   "basicas": 0,
+   "chamadas": 4,
+   "descartadas": [],
+   "faltam": 1,
+   "fim": "fila vazia",
+   "inicio": "2026-12-05T20:41:18Z",
+   "novas": 1,
+   "pedidos": 1,
+   "pendentes": 1,
+   "restante": {
+    "dia": 2987,
+    "minuto": 47
+   },
+   "sobra_do_dia": 2605
   }
  ],
  "uso": {
@@ -2284,6 +2296,6 @@
   "2026-12-02": 220,
   "2026-12-03": 218,
   "2026-12-04": 238,
-  "2026-12-05": 191
+  "2026-12-05": 195
  }
 }
