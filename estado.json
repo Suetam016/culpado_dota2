@@ -1,13 +1,13 @@
 {
  "cota": {
   "cabecalhos_primeira_resposta": {
-   "X-Rate-Limit-Remaining-Day": "2974",
+   "X-Rate-Limit-Remaining-Day": "2999",
    "X-Rate-Limit-Remaining-Minute": "59"
   },
-  "quando": "2026-12-05T19:21:35Z",
+  "quando": "2026-12-05T19:30:42Z",
   "restante": {
-   "dia": 2935,
-   "minuto": 20
+   "dia": 2988,
+   "minuto": 48
   }
  },
  "desistencias": {
@@ -283,7 +283,7 @@
    "partidas": {}
   },
   "81918076": {
-   "em": "2026-12-05T19:21:22Z",
+   "em": "2026-12-05T19:30:40Z",
    "partidas": {
     "9098526229": 1795203430,
     "9099961618": 1795284532,
@@ -325,7 +325,8 @@
     "9121603200": 1796486435,
     "9121740058": 1796489596,
     "9121798341": 1796490980,
-    "9121916695": 1796493859
+    "9121916695": 1796493859,
+    "9122016173": 1796496343
    }
   },
   "83300280": {
@@ -1267,6 +1268,15 @@
     1000265186
    ],
    "inicio": 1796493859
+  },
+  "9122016173": {
+   "companheiros": [
+    111257540,
+    119819083,
+    310901076,
+    1000265186
+   ],
+   "inicio": 1796496343
   }
  },
  "nomes": {
@@ -1313,6 +1323,7 @@
   "118142942": "El ToRo FuErTe",
   "118600299": "Chib's",
   "119078720": "Papo de undaia",
+  "119819083": "!-SPARTACUS-!",
   "120604854": "ᵗʷᶦᵗᶜʰ PêagáAfonso",
   "1208195885": "DISK MILICIA",
   "121127818": "Win",
@@ -1413,6 +1424,7 @@
   "300407059": "***MaTaDoR***",
   "30352264": "Muzenza",
   "309453495": "Balax5",
+  "310901076": "Violador de Violadores",
   "311180671": "limaxdexterx",
   "312354458": "Patricio Prehistórico",
   "31730994": "ىxivA",
@@ -1502,25 +1514,16 @@
    "primeira_vez": "2026-12-05T19:21:24Z",
    "proxima": "2026-12-05T19:51:24Z",
    "tentativas": 0
+  },
+  "9122016173": {
+   "inicio": 1796496343,
+   "pedido_em": "2026-12-05T19:30:42Z",
+   "primeira_vez": "2026-12-05T19:30:41Z",
+   "proxima": "2026-12-05T20:00:41Z",
+   "tentativas": 0
   }
  },
  "rodadas": [
-  {
-   "basicas": 0,
-   "chamadas": 1,
-   "descartadas": [],
-   "faltam": 1,
-   "fim": "fila vazia",
-   "inicio": "2026-12-04T14:01:19Z",
-   "novas": 0,
-   "pedidos": 0,
-   "pendentes": 1,
-   "restante": {
-    "dia": 2999,
-    "minuto": 59
-   },
-   "sobra_do_dia": 2681
-  },
   {
    "basicas": 0,
    "chamadas": 2,
@@ -2272,6 +2275,22 @@
     "minuto": 20
    },
    "sobra_do_dia": 2622
+  },
+  {
+   "basicas": 0,
+   "chamadas": 3,
+   "descartadas": [],
+   "faltam": 4,
+   "fim": "fila vazia",
+   "inicio": "2026-12-05T19:30:40Z",
+   "novas": 0,
+   "pedidos": 1,
+   "pendentes": 4,
+   "restante": {
+    "dia": 2988,
+    "minuto": 48
+   },
+   "sobra_do_dia": 2619
   }
  ],
  "uso": {
@@ -2288,6 +2307,6 @@
   "2026-12-02": 220,
   "2026-12-03": 218,
   "2026-12-04": 238,
-  "2026-12-05": 178
+  "2026-12-05": 181
  }
 }
