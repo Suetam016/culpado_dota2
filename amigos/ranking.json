@@ -1,16 +1,16 @@
 {
-  "atualizadoEm": "2026-12-05T17:02:18.081Z",
+  "atualizadoEm": "2026-12-05T17:42:00.912Z",
   "semAnalise": 6,
   "ranking": [
     {
       "accountId": "1000265186",
       "nome": "gustavoDotinhaPro",
       "culpados": 71,
-      "craques": 84,
-      "partidas": 320,
+      "craques": 85,
+      "partidas": 321,
       "vitorias": 157,
       "winRate": 49,
-      "streak": null,
+      "streak": "craque",
       "mmrGanho": 3850,
       "mmrPerdido": 4050
     },
@@ -31,7 +31,7 @@
       "nome": "Kuscomem",
       "culpados": 23,
       "craques": 7,
-      "partidas": 192,
+      "partidas": 193,
       "vitorias": 87,
       "winRate": 45,
       "streak": null,
@@ -43,7 +43,7 @@
       "nome": "Suéter",
       "culpados": 21,
       "craques": 22,
-      "partidas": 315,
+      "partidas": 316,
       "vitorias": 160,
       "winRate": 51,
       "streak": null,
@@ -5339,6 +5339,17 @@
         "comStack": true,
         "ranqueada": true,
         "heroi": 107,
+        "culpa": 0.048,
+        "merito": 0.241
+      },
+      {
+        "matchId": 9121740058,
+        "lado": "radiant",
+        "tipo": "derrota",
+        "inicio": 1796489596,
+        "comStack": true,
+        "ranqueada": false,
+        "heroi": 55,
         "culpa": null,
         "merito": null,
         "provisoria": true
@@ -9405,6 +9416,17 @@
         "comStack": true,
         "ranqueada": true,
         "heroi": 67,
+        "culpa": 0.254,
+        "merito": 0.127
+      },
+      {
+        "matchId": 9121740058,
+        "lado": "radiant",
+        "tipo": "derrota",
+        "inicio": 1796489596,
+        "comStack": true,
+        "ranqueada": false,
+        "heroi": 98,
         "culpa": null,
         "merito": null,
         "provisoria": true
@@ -17105,11 +17127,22 @@
       {
         "matchId": 9121603200,
         "lado": "radiant",
-        "tipo": "vitoria",
+        "tipo": "craque",
         "inicio": 1796486435,
         "comStack": true,
         "ranqueada": true,
         "heroi": 91,
+        "culpa": 0.383,
+        "merito": 0.306
+      },
+      {
+        "matchId": 9121740058,
+        "lado": "radiant",
+        "tipo": "derrota",
+        "inicio": 1796489596,
+        "comStack": true,
+        "ranqueada": false,
+        "heroi": 72,
         "culpa": null,
         "merito": null,
         "provisoria": true
