@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-05T18:43:54.271Z",
+  "atualizadoEm": "2026-12-05T19:22:15.585Z",
   "semAnalise": 6,
   "ranking": [
     {
@@ -7,11 +7,11 @@
       "nome": "gustavoDotinhaPro",
       "culpados": 72,
       "craques": 85,
-      "partidas": 322,
-      "vitorias": 157,
+      "partidas": 323,
+      "vitorias": 158,
       "winRate": 49,
       "streak": null,
-      "mmrGanho": 3850,
+      "mmrGanho": 3875,
       "mmrPerdido": 4075
     },
     {
@@ -31,11 +31,11 @@
       "nome": "Kuscomem",
       "culpados": 23,
       "craques": 7,
-      "partidas": 194,
-      "vitorias": 87,
+      "partidas": 195,
+      "vitorias": 88,
       "winRate": 45,
       "streak": null,
-      "mmrGanho": 2075,
+      "mmrGanho": 2100,
       "mmrPerdido": 2325
     },
     {
@@ -43,12 +43,24 @@
       "nome": "Suéter",
       "culpados": 21,
       "craques": 22,
-      "partidas": 317,
-      "vitorias": 160,
-      "winRate": 50,
+      "partidas": 318,
+      "vitorias": 161,
+      "winRate": 51,
       "streak": null,
-      "mmrGanho": 3675,
+      "mmrGanho": 3700,
       "mmrPerdido": 3700
+    },
+    {
+      "accountId": "83300280",
+      "nome": "ptn",
+      "culpados": 14,
+      "craques": 2,
+      "partidas": 70,
+      "vitorias": 38,
+      "winRate": 54,
+      "streak": "culpado",
+      "mmrGanho": 875,
+      "mmrPerdido": 775
     },
     {
       "accountId": "77621319",
@@ -61,18 +73,6 @@
       "streak": null,
       "mmrGanho": 1400,
       "mmrPerdido": 1550
-    },
-    {
-      "accountId": "83300280",
-      "nome": "ptn",
-      "culpados": 13,
-      "craques": 2,
-      "partidas": 70,
-      "vitorias": 38,
-      "winRate": 54,
-      "streak": "culpado",
-      "mmrGanho": 875,
-      "mmrPerdido": 775
     },
     {
       "accountId": "26668150",
@@ -5361,6 +5361,17 @@
         "comStack": true,
         "ranqueada": true,
         "heroi": 107,
+        "culpa": 0.213,
+        "merito": 0.145
+      },
+      {
+        "matchId": 9121916695,
+        "lado": "dire",
+        "tipo": "vitoria",
+        "inicio": 1796493859,
+        "comStack": true,
+        "ranqueada": true,
+        "heroi": 107,
         "culpa": null,
         "merito": null,
         "provisoria": true
@@ -6129,14 +6140,13 @@
       {
         "matchId": 9121798341,
         "lado": "radiant",
-        "tipo": "derrota",
+        "tipo": "culpado",
         "inicio": 1796490980,
         "comStack": true,
         "ranqueada": true,
         "heroi": 43,
-        "culpa": null,
-        "merito": null,
-        "provisoria": true
+        "culpa": 0.291,
+        "merito": 0.143
       }
     ],
     "96286191": [
@@ -9461,6 +9471,17 @@
         "comStack": true,
         "ranqueada": true,
         "heroi": 84,
+        "culpa": 0.215,
+        "merito": 0.114
+      },
+      {
+        "matchId": 9121916695,
+        "lado": "dire",
+        "tipo": "vitoria",
+        "inicio": 1796493859,
+        "comStack": true,
+        "ranqueada": true,
+        "heroi": 37,
         "culpa": null,
         "merito": null,
         "provisoria": true
@@ -17185,6 +17206,17 @@
         "lado": "radiant",
         "tipo": "derrota",
         "inicio": 1796490980,
+        "comStack": true,
+        "ranqueada": true,
+        "heroi": 91,
+        "culpa": 0.178,
+        "merito": 0.267
+      },
+      {
+        "matchId": 9121916695,
+        "lado": "dire",
+        "tipo": "vitoria",
+        "inicio": 1796493859,
         "comStack": true,
         "ranqueada": true,
         "heroi": 91,
