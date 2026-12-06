@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-06T16:02:13.798Z",
-  "semAnalise": 7,
+  "atualizadoEm": "2026-12-06T16:42:08.395Z",
+  "semAnalise": 6,
   "ranking": [
     {
       "accountId": "1000265186",
@@ -41,12 +41,12 @@
     {
       "accountId": "81918076",
       "nome": "Suéter",
-      "culpados": 21,
+      "culpados": 22,
       "craques": 22,
       "partidas": 326,
       "vitorias": 165,
       "winRate": 51,
-      "streak": null,
+      "streak": "culpado",
       "mmrGanho": 3775,
       "mmrPerdido": 3750
     },
@@ -67,7 +67,7 @@
       "nome": "Jalim",
       "culpados": 13,
       "craques": 14,
-      "partidas": 123,
+      "partidas": 124,
       "vitorias": 59,
       "winRate": 48,
       "streak": null,
@@ -1918,6 +1918,17 @@
         "heroi": 40,
         "culpa": 0.16,
         "merito": 0.175
+      },
+      {
+        "matchId": 9124128889,
+        "lado": "radiant",
+        "tipo": "derrota",
+        "inicio": 1796568911,
+        "comStack": true,
+        "ranqueada": false,
+        "heroi": 40,
+        "culpa": 0.203,
+        "merito": 0.364
       }
     ],
     "81918076": [
@@ -5500,14 +5511,13 @@
       {
         "matchId": 9124128889,
         "lado": "radiant",
-        "tipo": "derrota",
+        "tipo": "culpado",
         "inicio": 1796568911,
         "comStack": true,
         "ranqueada": false,
         "heroi": 104,
-        "culpa": null,
-        "merito": null,
-        "provisoria": true
+        "culpa": 0.473,
+        "merito": 0.343
       }
     ],
     "83300280": [
@@ -13863,9 +13873,8 @@
         "comStack": true,
         "ranqueada": false,
         "heroi": 35,
-        "culpa": null,
-        "merito": null,
-        "provisoria": true
+        "culpa": 0.203,
+        "merito": 0.177
       }
     ],
     "1000265186": [
