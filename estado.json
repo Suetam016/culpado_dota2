@@ -4,10 +4,10 @@
    "X-Rate-Limit-Remaining-Day": "2999",
    "X-Rate-Limit-Remaining-Minute": "59"
   },
-  "quando": "2026-12-07T14:21:28Z",
+  "quando": "2026-12-07T15:01:24Z",
   "restante": {
-   "dia": 2983,
-   "minuto": 43
+   "dia": 2997,
+   "minuto": 57
   }
  },
  "desistencias": {
@@ -310,7 +310,7 @@
    "partidas": {}
   },
   "81918076": {
-   "em": "2026-12-07T14:21:21Z",
+   "em": "2026-12-07T15:01:22Z",
    "partidas": {
     "9101336013": 1795360519,
     "9101437333": 1795364264,
@@ -532,15 +532,6 @@
   }
  },
  "lo": {
-  "9080160818": {
-   "companheiros": [
-    77621319,
-    111257540,
-    209094068,
-    1077646785
-   ],
-   "inicio": 1794062628
-  },
   "9080270625": {
    "companheiros": [
     77621319,
@@ -1367,7 +1358,6 @@
   "106631131": "SAL",
   "107028318": "__TIGRE__",
   "107558490": "silverhawk",
-  "1077646785": "3",
   "107815028": "HatakeX",
   "108106447": "Igrante",
   "109471163": "Yuri Hauck",
@@ -1462,7 +1452,6 @@
   "203582963": "CARTER",
   "205615032": "✪Dante™",
   "208945866": "Bob Bob Bob",
-  "209094068": "Gandin",
   "211544581": "Sr. \"Cerdito\"",
   "218257110": "Nyckzim",
   "219816359": "la COBRA",
@@ -1567,34 +1556,11 @@
    "inicio": 1796643194,
    "pedido_em": "2026-12-07T12:21:26Z",
    "primeira_vez": "2026-12-07T12:21:25Z",
-   "proxima": "2026-12-07T14:36:26Z",
-   "tentativas": 3
-  },
-  "9125976116": {
-   "inicio": 1796646339,
-   "pedido_em": "2026-12-07T14:21:28Z",
-   "primeira_vez": "2026-12-07T14:21:27Z",
-   "proxima": "2026-12-07T14:51:27Z",
-   "tentativas": 0
+   "proxima": "2026-12-07T15:16:23Z",
+   "tentativas": 4
   }
  },
  "rodadas": [
-  {
-   "basicas": 0,
-   "chamadas": 10,
-   "descartadas": [],
-   "faltam": 2,
-   "fim": "fila vazia",
-   "inicio": "2026-12-06T09:21:19Z",
-   "novas": 1,
-   "pedidos": 1,
-   "pendentes": 2,
-   "restante": {
-    "dia": 2981,
-    "minuto": 41
-   },
-   "sobra_do_dia": 2675
-  },
   {
    "basicas": 0,
    "chamadas": 1,
@@ -2346,6 +2312,22 @@
     "minuto": 43
    },
    "sobra_do_dia": 2676
+  },
+  {
+   "basicas": 0,
+   "chamadas": 3,
+   "descartadas": [],
+   "faltam": 2,
+   "fim": "fila vazia",
+   "inicio": "2026-12-07T15:01:21Z",
+   "novas": 1,
+   "pedidos": 0,
+   "pendentes": 2,
+   "restante": {
+    "dia": 2997,
+    "minuto": 57
+   },
+   "sobra_do_dia": 2673
   }
  ],
  "uso": {
@@ -2362,6 +2344,6 @@
   "2026-12-04": 238,
   "2026-12-05": 237,
   "2026-12-06": 293,
-  "2026-12-07": 124
+  "2026-12-07": 127
  }
 }
