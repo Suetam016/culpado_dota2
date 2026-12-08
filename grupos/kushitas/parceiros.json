@@ -1,7 +1,7 @@
 {
- "atualizadoEm": "2026-12-08T12:02:38Z",
+ "atualizadoEm": "2026-12-08T12:42:43Z",
  "desde": "2026-03-31",
- "partidasLidas": 1763,
+ "partidasLidas": 1766,
  "jogadores": {
   "85686824": {
    "nome": "Rannis",
@@ -11,15 +11,15 @@
   },
   "86736516": {
    "nome": "Madruga",
-   "jogos": 110,
+   "jogos": 111,
    "vitorias": 53,
    "winRate": 48
   },
   "200957620": {
    "nome": "Danylera",
-   "jogos": 93,
+   "jogos": 94,
    "vitorias": 47,
-   "winRate": 51
+   "winRate": 50
   }
  },
  "pares": [
@@ -28,9 +28,9 @@
    "b": "200957620",
    "nomeA": "Madruga",
    "nomeB": "Danylera",
-   "jogos": 91,
+   "jogos": 92,
    "vitorias": 47,
-   "winRate": 52,
+   "winRate": 51,
    "rotas": [
     {
      "posA": 3,
@@ -139,6 +139,15 @@
    ],
    "partidas": [
     {
+     "matchId": 9127956340,
+     "inicio": 1796729894,
+     "venceu": false,
+     "heroiA": 126,
+     "heroiB": 35,
+     "posA": null,
+     "posB": null
+    },
+    {
      "matchId": 9127917587,
      "inicio": 1796728438,
      "venceu": false,
@@ -199,15 +208,6 @@
      "heroiA": 73,
      "heroiB": 102,
      "posA": 3,
-     "posB": 1
-    },
-    {
-     "matchId": 9122158814,
-     "inicio": 1796499951,
-     "venceu": true,
-     "heroiA": 14,
-     "heroiB": 114,
-     "posA": 5,
      "posB": 1
     }
    ]
@@ -1046,6 +1046,18 @@
     "vitorias": 1
    },
    {
+    "heroi": 14,
+    "pos": 0,
+    "jogos": 1,
+    "vitorias": 1
+   },
+   {
+    "heroi": 119,
+    "pos": 0,
+    "jogos": 1,
+    "vitorias": 1
+   },
+   {
     "heroi": 38,
     "pos": 3,
     "jogos": 1,
@@ -1173,6 +1185,12 @@
    },
    {
     "heroi": 105,
+    "pos": 0,
+    "jogos": 1,
+    "vitorias": 0
+   },
+   {
+    "heroi": 126,
     "pos": 0,
     "jogos": 1,
     "vitorias": 0
@@ -1330,13 +1348,13 @@
     "vitorias": 1
    },
    {
-    "heroi": 126,
+    "heroi": 35,
     "pos": 0,
-    "jogos": 2,
+    "jogos": 3,
     "vitorias": 1
    },
    {
-    "heroi": 35,
+    "heroi": 126,
     "pos": 0,
     "jogos": 2,
     "vitorias": 1
@@ -14809,6 +14827,21 @@
    ]
   },
   {
+   "id": 9127781177,
+   "t": 1796722229,
+   "v": 1,
+   "r": 1,
+   "j": [
+    [
+     "86736516",
+     14,
+     0,
+     null,
+     null
+    ]
+   ]
+  },
+  {
    "id": 9127801063,
    "t": 1796723268,
    "v": 1,
@@ -14817,6 +14850,21 @@
     [
      "200957620",
      35,
+     0,
+     1,
+     null
+    ]
+   ]
+  },
+  {
+   "id": 9127830665,
+   "t": 1796724709,
+   "v": 1,
+   "r": 1,
+   "j": [
+    [
+     "86736516",
+     119,
      0,
      null,
      null
@@ -14833,7 +14881,7 @@
      "200957620",
      5,
      0,
-     null,
+     1,
      null
     ]
    ]
@@ -14848,12 +14896,34 @@
      "86736516",
      128,
      0,
-     null,
+     1,
      null
     ],
     [
      "200957620",
      35,
+     0,
+     1,
+     null
+    ]
+   ]
+  },
+  {
+   "id": 9127956340,
+   "t": 1796729894,
+   "v": 0,
+   "r": 0,
+   "j": [
+    [
+     "200957620",
+     35,
+     0,
+     null,
+     null
+    ],
+    [
+     "86736516",
+     126,
      0,
      null,
      null
