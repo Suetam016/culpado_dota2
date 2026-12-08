@@ -1,13 +1,13 @@
 {
  "cota": {
   "cabecalhos_primeira_resposta": {
-   "X-Rate-Limit-Remaining-Day": "2999",
+   "X-Rate-Limit-Remaining-Day": "2996",
    "X-Rate-Limit-Remaining-Minute": "59"
   },
-  "quando": "2026-12-08T18:01:32Z",
+  "quando": "2026-12-08T18:41:34Z",
   "restante": {
-   "dia": 2992,
-   "minuto": 52
+   "dia": 2994,
+   "minuto": 57
   }
  },
  "desistencias": {
@@ -305,11 +305,11 @@
    "partidas": {}
   },
   "77621319": {
-   "em": "2026-12-08T16:41:25Z",
+   "em": "2026-12-08T18:41:31Z",
    "partidas": {}
   },
   "81918076": {
-   "em": "2026-12-08T18:01:25Z",
+   "em": "2026-12-08T18:41:30Z",
    "partidas": {
     "9103277110": 1795487184,
     "9104043329": 1795539085,
@@ -531,15 +531,6 @@
   }
  },
  "lo": {
-  "9082187416": {
-   "companheiros": [
-    77621319,
-    96286191,
-    241782761,
-    1000265186
-   ],
-   "inicio": 1794162846
-  },
   "9082259352": {
    "companheiros": [
     77621319,
@@ -1494,27 +1485,11 @@
    "inicio": 1796643194,
    "pedido_em": "2026-12-07T12:21:26Z",
    "primeira_vez": "2026-12-07T12:21:25Z",
-   "proxima": "2026-12-08T18:41:31Z",
-   "tentativas": 10
+   "proxima": "2026-12-09T06:41:34Z",
+   "tentativas": 11
   }
  },
  "rodadas": [
-  {
-   "basicas": 0,
-   "chamadas": 8,
-   "descartadas": [],
-   "faltam": 4,
-   "fim": "fila vazia",
-   "inicio": "2026-12-07T12:21:19Z",
-   "novas": 0,
-   "pedidos": 3,
-   "pendentes": 4,
-   "restante": {
-    "dia": 2965,
-    "minuto": 25
-   },
-   "sobra_do_dia": 2703
-  },
   {
    "basicas": 0,
    "chamadas": 15,
@@ -2266,6 +2241,22 @@
     "minuto": 52
    },
    "sobra_do_dia": 2632
+  },
+  {
+   "basicas": 0,
+   "chamadas": 3,
+   "descartadas": [],
+   "faltam": 2,
+   "fim": "fila vazia",
+   "inicio": "2026-12-08T18:41:29Z",
+   "novas": 0,
+   "pedidos": 0,
+   "pendentes": 2,
+   "restante": {
+    "dia": 2994,
+    "minuto": 57
+   },
+   "sobra_do_dia": 2629
   }
  ],
  "uso": {
@@ -2282,6 +2273,6 @@
   "2026-12-05": 237,
   "2026-12-06": 293,
   "2026-12-07": 212,
-  "2026-12-08": 168
+  "2026-12-08": 171
  }
 }
