@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-08T02:02:49Z",
+ "atualizadoEm": "2026-12-08T02:42:20Z",
  "desde": "2026-03-31",
  "partidasLidas": 1759,
  "jogadores": {
@@ -35,9 +35,9 @@
     {
      "posA": 3,
      "posB": 1,
-     "jogos": 21,
-     "vitorias": 14,
-     "winRate": 67
+     "jogos": 22,
+     "vitorias": 15,
+     "winRate": 68
     },
     {
      "posA": 5,
@@ -144,8 +144,8 @@
      "venceu": true,
      "heroiA": 60,
      "heroiB": 114,
-     "posA": null,
-     "posB": null
+     "posA": 3,
+     "posB": 1
     },
     {
      "matchId": 9127245448,
@@ -644,6 +644,12 @@
     "vitorias": 13
    },
    {
+    "heroi": 60,
+    "pos": 3,
+    "jogos": 23,
+    "vitorias": 12
+   },
+   {
     "heroi": 119,
     "pos": 5,
     "jogos": 23,
@@ -654,12 +660,6 @@
     "pos": 2,
     "jogos": 23,
     "vitorias": 10
-   },
-   {
-    "heroi": 60,
-    "pos": 3,
-    "jogos": 22,
-    "vitorias": 11
    },
    {
     "heroi": 43,
@@ -860,12 +860,6 @@
     "vitorias": 2
    },
    {
-    "heroi": 60,
-    "pos": 0,
-    "jogos": 3,
-    "vitorias": 2
-   },
-   {
     "heroi": 98,
     "pos": 0,
     "jogos": 3,
@@ -945,6 +939,12 @@
    },
    {
     "heroi": 32,
+    "pos": 0,
+    "jogos": 2,
+    "vitorias": 1
+   },
+   {
+    "heroi": 60,
     "pos": 0,
     "jogos": 2,
     "vitorias": 1
@@ -1240,16 +1240,16 @@
     "vitorias": 4
    },
    {
+    "heroi": 114,
+    "pos": 1,
+    "jogos": 10,
+    "vitorias": 8
+   },
+   {
     "heroi": 94,
     "pos": 1,
     "jogos": 10,
     "vitorias": 3
-   },
-   {
-    "heroi": 114,
-    "pos": 1,
-    "jogos": 9,
-    "vitorias": 7
    },
    {
     "heroi": 20,
@@ -1415,12 +1415,6 @@
    },
    {
     "heroi": 123,
-    "pos": 0,
-    "jogos": 1,
-    "vitorias": 1
-   },
-   {
-    "heroi": 114,
     "pos": 0,
     "jogos": 1,
     "vitorias": 1
@@ -14753,14 +14747,14 @@
      "86736516",
      35,
      0,
-     null,
+     1,
      null
     ],
     [
      "200957620",
      155,
      0,
-     null,
+     1,
      null
     ]
    ]
@@ -14774,16 +14768,16 @@
     [
      "86736516",
      60,
-     0,
-     null,
-     null
+     3,
+     3,
+     1
     ],
     [
      "200957620",
      114,
-     0,
-     null,
-     null
+     1,
+     1,
+     0
     ]
    ]
   }
