@@ -1,7 +1,7 @@
 {
- "atualizadoEm": "2026-12-07T23:02:46Z",
+ "atualizadoEm": "2026-12-08T00:02:27Z",
  "desde": "2026-03-31",
- "partidasLidas": 1755,
+ "partidasLidas": 1757,
  "jogadores": {
   "85686824": {
    "nome": "Rannis",
@@ -231,9 +231,9 @@
     {
      "posA": 5,
      "posB": 2,
-     "jogos": 3,
+     "jogos": 4,
      "vitorias": 1,
-     "winRate": 33
+     "winRate": 25
     },
     {
      "posA": 1,
@@ -268,9 +268,9 @@
     {
      "posA": 5,
      "posB": 2,
-     "jogos": 3,
+     "jogos": 4,
      "vitorias": 1,
-     "winRate": 33
+     "winRate": 25
     }
    ],
    "herois": [],
@@ -297,8 +297,8 @@
      "venceu": false,
      "heroiA": 26,
      "heroiB": 137,
-     "posA": null,
-     "posB": null
+     "posA": 5,
+     "posB": 2
     },
     {
      "matchId": 9126996885,
@@ -944,6 +944,12 @@
     "vitorias": 1
    },
    {
+    "heroi": 137,
+    "pos": 2,
+    "jogos": 2,
+    "vitorias": 1
+   },
+   {
     "heroi": 123,
     "pos": 4,
     "jogos": 2,
@@ -964,6 +970,12 @@
    {
     "heroi": 128,
     "pos": 5,
+    "jogos": 2,
+    "vitorias": 0
+   },
+   {
+    "heroi": 35,
+    "pos": 0,
     "jogos": 2,
     "vitorias": 0
    },
@@ -1024,12 +1036,6 @@
    {
     "heroi": 40,
     "pos": 0,
-    "jogos": 1,
-    "vitorias": 1
-   },
-   {
-    "heroi": 137,
-    "pos": 2,
     "jogos": 1,
     "vitorias": 1
    },
@@ -1167,12 +1173,6 @@
    },
    {
     "heroi": 105,
-    "pos": 0,
-    "jogos": 1,
-    "vitorias": 0
-   },
-   {
-    "heroi": 137,
     "pos": 0,
     "jogos": 1,
     "vitorias": 0
@@ -1507,6 +1507,12 @@
    },
    {
     "heroi": 26,
+    "pos": 5,
+    "jogos": 2,
+    "vitorias": 1
+   },
+   {
+    "heroi": 26,
     "pos": 4,
     "jogos": 2,
     "vitorias": 1
@@ -1522,12 +1528,6 @@
     "pos": 1,
     "jogos": 2,
     "vitorias": 0
-   },
-   {
-    "heroi": 26,
-    "pos": 5,
-    "jogos": 1,
-    "vitorias": 1
    },
    {
     "heroi": 27,
@@ -1574,12 +1574,6 @@
    {
     "heroi": 44,
     "pos": 1,
-    "jogos": 1,
-    "vitorias": 0
-   },
-   {
-    "heroi": 26,
-    "pos": 0,
     "jogos": 1,
     "vitorias": 0
    }
@@ -14700,13 +14694,43 @@
     [
      "86736516",
      137,
-     0,
-     null,
-     null
+     2,
+     2,
+     -1
     ],
     [
      "85686824",
      26,
+     5,
+     3,
+     0
+    ]
+   ]
+  },
+  {
+   "id": 9127165476,
+   "t": 1796682653,
+   "v": 0,
+   "r": 0,
+   "j": [
+    [
+     "86736516",
+     35,
+     0,
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "id": 9127200346,
+   "t": 1796684809,
+   "v": 0,
+   "r": 0,
+   "j": [
+    [
+     "86736516",
+     35,
      0,
      null,
      null
