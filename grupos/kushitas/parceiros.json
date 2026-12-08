@@ -1,7 +1,7 @@
 {
- "atualizadoEm": "2026-12-08T06:02:21Z",
+ "atualizadoEm": "2026-12-08T12:02:38Z",
  "desde": "2026-03-31",
- "partidasLidas": 1760,
+ "partidasLidas": 1763,
  "jogadores": {
   "85686824": {
    "nome": "Rannis",
@@ -11,13 +11,13 @@
   },
   "86736516": {
    "nome": "Madruga",
-   "jogos": 109,
+   "jogos": 110,
    "vitorias": 53,
-   "winRate": 49
+   "winRate": 48
   },
   "200957620": {
    "nome": "Danylera",
-   "jogos": 92,
+   "jogos": 93,
    "vitorias": 47,
    "winRate": 51
   }
@@ -28,7 +28,7 @@
    "b": "200957620",
    "nomeA": "Madruga",
    "nomeB": "Danylera",
-   "jogos": 90,
+   "jogos": 91,
    "vitorias": 47,
    "winRate": 52,
    "rotas": [
@@ -139,6 +139,15 @@
    ],
    "partidas": [
     {
+     "matchId": 9127917587,
+     "inicio": 1796728438,
+     "venceu": false,
+     "heroiA": 128,
+     "heroiB": 35,
+     "posA": null,
+     "posB": null
+    },
+    {
      "matchId": 9127287138,
      "inicio": 1796691090,
      "venceu": true,
@@ -195,15 +204,6 @@
     {
      "matchId": 9122158814,
      "inicio": 1796499951,
-     "venceu": true,
-     "heroiA": 14,
-     "heroiB": 114,
-     "posA": 5,
-     "posB": 1
-    },
-    {
-     "matchId": 9122035196,
-     "inicio": 1796496826,
      "venceu": true,
      "heroiA": 14,
      "heroiB": 114,
@@ -890,6 +890,12 @@
     "vitorias": 1
    },
    {
+    "heroi": 128,
+    "pos": 0,
+    "jogos": 3,
+    "vitorias": 1
+   },
+   {
     "heroi": 19,
     "pos": 3,
     "jogos": 3,
@@ -952,12 +958,6 @@
    {
     "heroi": 137,
     "pos": 2,
-    "jogos": 2,
-    "vitorias": 1
-   },
-   {
-    "heroi": 128,
-    "pos": 0,
     "jogos": 2,
     "vitorias": 1
    },
@@ -1336,6 +1336,12 @@
     "vitorias": 1
    },
    {
+    "heroi": 35,
+    "pos": 0,
+    "jogos": 2,
+    "vitorias": 1
+   },
+   {
     "heroi": 4,
     "pos": 3,
     "jogos": 1,
@@ -1415,6 +1421,12 @@
    },
    {
     "heroi": 123,
+    "pos": 0,
+    "jogos": 1,
+    "vitorias": 1
+   },
+   {
+    "heroi": 5,
     "pos": 0,
     "jogos": 1,
     "vitorias": 1
@@ -14792,6 +14804,58 @@
      128,
      0,
      1,
+     null
+    ]
+   ]
+  },
+  {
+   "id": 9127801063,
+   "t": 1796723268,
+   "v": 1,
+   "r": 0,
+   "j": [
+    [
+     "200957620",
+     35,
+     0,
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "id": 9127855672,
+   "t": 1796725854,
+   "v": 1,
+   "r": 0,
+   "j": [
+    [
+     "200957620",
+     5,
+     0,
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "id": 9127917587,
+   "t": 1796728438,
+   "v": 0,
+   "r": 0,
+   "j": [
+    [
+     "86736516",
+     128,
+     0,
+     null,
+     null
+    ],
+    [
+     "200957620",
+     35,
+     0,
+     null,
      null
     ]
    ]
