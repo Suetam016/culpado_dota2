@@ -1,13 +1,13 @@
 {
- "atualizadoEm": "2026-12-09T18:42:29Z",
+ "atualizadoEm": "2026-12-09T21:02:00Z",
  "desde": "2025-12-21",
- "partidasLidas": 1790,
+ "partidasLidas": 1797,
  "jogadores": {
   "1254464470": {
    "nome": "Conhecido do Baia",
-   "jogos": 159,
+   "jogos": 161,
    "vitorias": 74,
-   "winRate": 47
+   "winRate": 46
   },
   "81918076": {
    "nome": "Suéter",
@@ -35,9 +35,9 @@
   },
   "111257540": {
    "nome": "Kuscomem",
-   "jogos": 120,
+   "jogos": 122,
    "vitorias": 57,
-   "winRate": 48
+   "winRate": 47
   },
   "77621319": {
    "nome": "Jalim",
@@ -4640,9 +4640,9 @@
    "b": "1254464470",
    "nomeA": "Kuscomem",
    "nomeB": "Conhecido do Baia",
-   "jogos": 43,
+   "jogos": 45,
    "vitorias": 16,
-   "winRate": 37,
+   "winRate": 36,
    "rotas": [
     {
      "posA": 5,
@@ -4719,9 +4719,34 @@
      "jogos": 2,
      "vitorias": 0,
      "winRate": 0
+    },
+    {
+     "heroiA": 86,
+     "heroiB": 64,
+     "jogos": 3,
+     "vitorias": 1,
+     "winRate": 33
     }
    ],
    "partidas": [
+    {
+     "matchId": 9130957898,
+     "inicio": 1796845758,
+     "venceu": false,
+     "heroiA": 68,
+     "heroiB": 123,
+     "posA": null,
+     "posB": null
+    },
+    {
+     "matchId": 9130873548,
+     "inicio": 1796842964,
+     "venceu": false,
+     "heroiA": 86,
+     "heroiB": 64,
+     "posA": null,
+     "posB": null
+    },
     {
      "matchId": 9119726695,
      "inicio": 1796420289,
@@ -4771,24 +4796,6 @@
      "matchId": 9092089814,
      "inicio": 1794775606,
      "venceu": false,
-     "heroiA": 86,
-     "heroiB": 64,
-     "posA": 4,
-     "posB": 5
-    },
-    {
-     "matchId": 9090575632,
-     "inicio": 1794694192,
-     "venceu": true,
-     "heroiA": 27,
-     "heroiB": 31,
-     "posA": 4,
-     "posB": 5
-    },
-    {
-     "matchId": 9090487282,
-     "inicio": 1794689527,
-     "venceu": true,
      "heroiA": 86,
      "heroiB": 64,
      "posA": 4,
@@ -17335,6 +17342,12 @@
     "vitorias": 1
    },
    {
+    "heroi": 123,
+    "pos": 0,
+    "jogos": 2,
+    "vitorias": 1
+   },
+   {
     "heroi": 37,
     "pos": 4,
     "jogos": 2,
@@ -17385,12 +17398,6 @@
    {
     "heroi": 74,
     "pos": 5,
-    "jogos": 1,
-    "vitorias": 1
-   },
-   {
-    "heroi": 123,
-    "pos": 0,
     "jogos": 1,
     "vitorias": 1
    },
@@ -17469,6 +17476,12 @@
    {
     "heroi": 123,
     "pos": 1,
+    "jogos": 1,
+    "vitorias": 0
+   },
+   {
+    "heroi": 64,
+    "pos": 0,
     "jogos": 1,
     "vitorias": 0
    }
@@ -18861,6 +18874,12 @@
     "vitorias": 2
    },
    {
+    "heroi": 57,
+    "pos": 0,
+    "jogos": 2,
+    "vitorias": 2
+   },
+   {
     "heroi": 74,
     "pos": 5,
     "jogos": 2,
@@ -19872,6 +19891,18 @@
    },
    {
     "heroi": 25,
+    "pos": 0,
+    "jogos": 1,
+    "vitorias": 0
+   },
+   {
+    "heroi": 86,
+    "pos": 0,
+    "jogos": 1,
+    "vitorias": 0
+   },
+   {
+    "heroi": 68,
     "pos": 0,
     "jogos": 1,
     "vitorias": 0
@@ -40686,6 +40717,80 @@
      3,
      3,
      -1
+    ]
+   ]
+  },
+  {
+   "id": 9130855618,
+   "t": 1796842399,
+   "v": 1,
+   "r": 1,
+   "j": [
+    [
+     "1000265186",
+     57,
+     0,
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "id": 9130873548,
+   "t": 1796842964,
+   "v": 0,
+   "r": 1,
+   "j": [
+    [
+     "111257540",
+     86,
+     0,
+     null,
+     null
+    ],
+    [
+     "1254464470",
+     64,
+     0,
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "id": 9130922900,
+   "t": 1796844572,
+   "v": 1,
+   "r": 1,
+   "j": [
+    [
+     "1000265186",
+     57,
+     0,
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "id": 9130957898,
+   "t": 1796845758,
+   "v": 0,
+   "r": 1,
+   "j": [
+    [
+     "111257540",
+     68,
+     0,
+     null,
+     null
+    ],
+    [
+     "1254464470",
+     123,
+     0,
+     null,
+     null
     ]
    ]
   }
