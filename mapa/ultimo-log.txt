@@ -5869,3 +5869,19 @@ OK 9129143401
   559 usos de skill/item de 1172 no combat log
 OK 9129075164
 4 mapas novos
+Fila: [9130532869, 9129683226]
+  replay http://replay201.valve.net/570/9130532869_548127917.dem.bz2 -> HTTP 200 application/octet-stream 67299442 inicio=b'(\xb5/\xfd\x00`\x1c\xf4\x0e\xee\xa8\x9d'
+  9130532869: 241474 eventos; tipos [('actions', 108172), ('DOTA_COMBATLOG_DAMAGE', 43326), ('interval', 36410), ('DOTA_COMBATLOG_MODIFIER_ADD', 11621), ('DOTA_COMBATLOG_MODIFIER_REMOVE', 11596), ('DOTA_COMBATLOG_HEAL', 7955), ('DOTA_COMBATLOG_XP', 5517), ('DOTA_COMBATLOG_DEATH', 5442)]
+  exemplo de interval: {"time": -89, "type": "interval", "unit": "CDOTA_Unit_Hero_Sniper", "slot": 0, "gold": 0, "tower_damage": 0, "lh": 0, "xp": 0, "x": 72.5, "y": 80.4375, "stuns": 0.0, "hero_id": 35, "variant": 0, "facet_hero_id": 35, "life_state": 0, "level": 1, "kills": 0, "deaths": 0, "assists": 0, "denies": 0, "obs_placed": 0, "sen_placed": 0, "creeps_stacked": 0, "camps_stacked": 0, "rune_pickups": 0, "randomed
+  exemplo de habilidade: {"time": -77, "type": "DOTA_COMBATLOG_ITEM", "value": 0, "attackername": "npc_dota_hero_skywrath_mage", "targetname": "dota_unknown", "sourcename": "dota_unknown", "targetsourcename": "dota_unknown", "attackerhero": true, "targethero": false, "attackerillusion": false, "targetillusion": false, "inflictor": "item_smoke_of_deceit"}
+  3462 registros de dano herói->herói
+  2206 usos de skill/item de 3673 no combat log
+OK 9130532869
+  replay http://replay202.valve.net/570/9129683226_1187383787.dem.bz2 -> HTTP 200 application/octet-stream 32019863 inicio=b'(\xb5/\xfd\x00`D\xf3\x0e~\xa2\xdd'
+  9129683226: 105848 eventos; tipos [('actions', 45206), ('interval', 20270), ('DOTA_COMBATLOG_DAMAGE', 14990), ('DOTA_COMBATLOG_MODIFIER_ADD', 6079), ('DOTA_COMBATLOG_MODIFIER_REMOVE', 6030), ('DOTA_COMBATLOG_HEAL', 2856), ('DOTA_COMBATLOG_XP', 2498), ('DOTA_COMBATLOG_DEATH', 2125)]
+  exemplo de interval: {"time": -89, "type": "interval", "unit": "CDOTA_Unit_Hero_ShadowShaman", "slot": 0, "gold": 0, "tower_damage": 0, "lh": 0, "xp": 0, "x": 72.5, "y": 80.4375, "stuns": 0.0, "hero_id": 27, "variant": 0, "facet_hero_id": 27, "life_state": 0, "level": 1, "kills": 0, "deaths": 0, "assists": 0, "denies": 0, "obs_placed": 0, "sen_placed": 0, "creeps_stacked": 0, "camps_stacked": 0, "rune_pickups": 0, "ra
+  exemplo de habilidade: {"time": -60, "type": "DOTA_COMBATLOG_ITEM", "value": 0, "attackername": "npc_dota_hero_sniper", "targetname": "dota_unknown", "sourcename": "dota_unknown", "targetsourcename": "dota_unknown", "attackerhero": true, "targethero": false, "attackerillusion": false, "targetillusion": false, "inflictor": "item_ward_observer"}
+  2015 registros de dano herói->herói
+  1132 usos de skill/item de 1967 no combat log
+OK 9129683226
+2 mapas novos
