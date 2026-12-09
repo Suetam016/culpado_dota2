@@ -3,7 +3,7 @@
   "cabecalhos_primeira_resposta": {
    "Retry-After": "120"
   },
-  "quando": "2026-12-09T04:03:02Z",
+  "quando": "2026-12-09T04:45:35Z",
   "restante": {}
  },
  "desistencias": {
@@ -62,7 +62,16 @@
    "salva": true
   }
  },
- "falhas": {},
+ "falhas": {
+  "9122143697": {
+   "inicio": 1796499569,
+   "motivo": "HTTP 522",
+   "n": 0,
+   "proxima": "2026-12-09T05:11:58Z",
+   "quando": "2026-12-09T04:41:58Z",
+   "t": 1
+  }
+ },
  "historico": {
   "1000265186": {
    "analisadas": {},
@@ -1463,22 +1472,6 @@
  "rodadas": [
   {
    "basicas": 0,
-   "chamadas": 1,
-   "descartadas": [],
-   "faltam": 3,
-   "fim": "fila vazia",
-   "inicio": "2026-12-07T22:21:26Z",
-   "novas": 0,
-   "pedidos": 0,
-   "pendentes": 3,
-   "restante": {
-    "dia": 2999,
-    "minuto": 59
-   },
-   "sobra_do_dia": 2603
-  },
-  {
-   "basicas": 0,
    "chamadas": 14,
    "descartadas": [],
    "faltam": 3,
@@ -2225,6 +2218,19 @@
    "pendentes": 2,
    "restante": {},
    "sobra_do_dia": 2756
+  },
+  {
+   "basicas": 0,
+   "chamadas": 13,
+   "descartadas": [],
+   "faltam": 2,
+   "fim": "fila vazia",
+   "inicio": "2026-12-09T04:41:19Z",
+   "novas": 0,
+   "pedidos": 0,
+   "pendentes": 2,
+   "restante": {},
+   "sobra_do_dia": 2743
   }
  ],
  "uso": {
@@ -2241,6 +2247,6 @@
   "2026-12-06": 293,
   "2026-12-07": 212,
   "2026-12-08": 228,
-  "2026-12-09": 44
+  "2026-12-09": 57
  }
 }
