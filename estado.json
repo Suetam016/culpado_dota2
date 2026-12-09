@@ -1,14 +1,10 @@
 {
  "cota": {
   "cabecalhos_primeira_resposta": {
-   "X-Rate-Limit-Remaining-Day": "2999",
-   "X-Rate-Limit-Remaining-Minute": "59"
+   "Retry-After": "120"
   },
-  "quando": "2026-12-09T03:21:22Z",
-  "restante": {
-   "dia": 2997,
-   "minuto": 57
-  }
+  "quando": "2026-12-09T04:03:02Z",
+  "restante": {}
  },
  "desistencias": {
   "9080872548": {
@@ -1467,22 +1463,6 @@
  "rodadas": [
   {
    "basicas": 0,
-   "chamadas": 5,
-   "descartadas": [],
-   "faltam": 3,
-   "fim": "fila vazia",
-   "inicio": "2026-12-07T21:55:27Z",
-   "novas": 0,
-   "pedidos": 1,
-   "pendentes": 3,
-   "restante": {
-    "dia": 2986,
-    "minuto": 46
-   },
-   "sobra_do_dia": 2604
-  },
-  {
-   "basicas": 0,
    "chamadas": 1,
    "descartadas": [],
    "faltam": 3,
@@ -2232,6 +2212,19 @@
     "minuto": 57
    },
    "sobra_do_dia": 2762
+  },
+  {
+   "basicas": 0,
+   "chamadas": 6,
+   "descartadas": [],
+   "faltam": 2,
+   "fim": "fila vazia",
+   "inicio": "2026-12-09T04:01:22Z",
+   "novas": 0,
+   "pedidos": 0,
+   "pendentes": 2,
+   "restante": {},
+   "sobra_do_dia": 2756
   }
  ],
  "uso": {
@@ -2248,6 +2241,6 @@
   "2026-12-06": 293,
   "2026-12-07": 212,
   "2026-12-08": 228,
-  "2026-12-09": 38
+  "2026-12-09": 44
  }
 }
