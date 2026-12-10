@@ -4,10 +4,10 @@
    "X-Rate-Limit-Remaining-Day": "2999",
    "X-Rate-Limit-Remaining-Minute": "59"
   },
-  "quando": "2026-12-10T20:21:41Z",
+  "quando": "2026-12-10T21:01:20Z",
   "restante": {
-   "dia": 2964,
-   "minuto": 24
+   "dia": 2996,
+   "minuto": 56
   }
  },
  "desistencias": {
@@ -88,7 +88,7 @@
   },
   "200957620": {
    "analisadas": {},
-   "em": "2026-12-09T21:01:18Z"
+   "em": "2026-12-10T21:01:20Z"
   },
   "241782761": {
    "analisadas": {},
@@ -313,7 +313,7 @@
    "partidas": {}
   },
   "81918076": {
-   "em": "2026-12-10T20:21:15Z",
+   "em": "2026-12-10T21:01:17Z",
    "partidas": {
     "9106647641": 1795716758,
     "9107018077": 1795744538,
@@ -1441,39 +1441,8 @@
   "96286191": "charlinho",
   "996565080": "kintaro"
  },
- "pendentes": {
-  "9133328535": {
-   "inicio": 1796929107,
-   "pedido_em": "2026-12-10T20:21:30Z",
-   "primeira_vez": "2026-12-10T20:21:28Z",
-   "proxima": "2026-12-10T20:51:28Z",
-   "tentativas": 0
-  },
-  "9133337092": {
-   "inicio": 1796929301,
-   "pedido_em": "2026-12-10T20:21:32Z",
-   "primeira_vez": "2026-12-10T20:21:30Z",
-   "proxima": "2026-12-10T20:51:30Z",
-   "tentativas": 0
-  }
- },
+ "pendentes": {},
  "rodadas": [
-  {
-   "basicas": 0,
-   "chamadas": 9,
-   "descartadas": [],
-   "faltam": 2,
-   "fim": "fila vazia",
-   "inicio": "2026-12-09T01:21:22Z",
-   "novas": 3,
-   "pedidos": 0,
-   "pendentes": 2,
-   "restante": {
-    "dia": 2991,
-    "minuto": 51
-   },
-   "sobra_do_dia": 2777
-  },
   {
    "basicas": 0,
    "chamadas": 1,
@@ -2219,6 +2188,22 @@
     "minuto": 24
    },
    "sobra_do_dia": 2607
+  },
+  {
+   "basicas": 0,
+   "chamadas": 4,
+   "descartadas": [],
+   "faltam": 0,
+   "fim": "fila vazia",
+   "inicio": "2026-12-10T21:01:17Z",
+   "novas": 2,
+   "pedidos": 0,
+   "pendentes": 0,
+   "restante": {
+    "dia": 2996,
+    "minuto": 56
+   },
+   "sobra_do_dia": 2603
   }
  ],
  "uso": {
@@ -2235,6 +2220,6 @@
   "2026-12-07": 212,
   "2026-12-08": 228,
   "2026-12-09": 220,
-  "2026-12-10": 193
+  "2026-12-10": 197
  }
 }
