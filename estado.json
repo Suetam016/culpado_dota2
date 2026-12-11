@@ -4,10 +4,10 @@
    "X-Rate-Limit-Remaining-Day": "2999",
    "X-Rate-Limit-Remaining-Minute": "59"
   },
-  "quando": "2026-12-11T09:41:32Z",
+  "quando": "2026-12-11T10:21:20Z",
   "restante": {
-   "dia": 2977,
-   "minuto": 37
+   "dia": 2998,
+   "minuto": 58
   }
  },
  "desistencias": {
@@ -307,7 +307,7 @@
    "partidas": {}
   },
   "81918076": {
-   "em": "2026-12-11T09:41:18Z",
+   "em": "2026-12-11T10:21:19Z",
    "partidas": {
     "9106647641": 1795716758,
     "9107018077": 1795744538,
@@ -1410,32 +1410,8 @@
   "96286191": "charlinho",
   "996565080": "kintaro"
  },
- "pendentes": {
-  "9134292138": {
-   "inicio": 1796973409,
-   "pedido_em": "2026-12-11T09:41:32Z",
-   "primeira_vez": "2026-12-11T09:41:31Z",
-   "proxima": "2026-12-11T10:11:31Z",
-   "tentativas": 0
-  }
- },
+ "pendentes": {},
  "rodadas": [
-  {
-   "basicas": 0,
-   "chamadas": 2,
-   "descartadas": [],
-   "faltam": 1,
-   "fim": "fila vazia",
-   "inicio": "2026-12-09T07:21:20Z",
-   "novas": 0,
-   "pedidos": 0,
-   "pendentes": 1,
-   "restante": {
-    "dia": 2998,
-    "minuto": 58
-   },
-   "sobra_do_dia": 2716
-  },
   {
    "basicas": 0,
    "chamadas": 12,
@@ -2187,6 +2163,22 @@
     "minuto": 37
    },
    "sobra_do_dia": 2707
+  },
+  {
+   "basicas": 0,
+   "chamadas": 2,
+   "descartadas": [],
+   "faltam": 0,
+   "fim": "fila vazia",
+   "inicio": "2026-12-11T10:21:19Z",
+   "novas": 1,
+   "pedidos": 0,
+   "pendentes": 0,
+   "restante": {
+    "dia": 2998,
+    "minuto": 58
+   },
+   "sobra_do_dia": 2705
   }
  ],
  "uso": {
@@ -2203,6 +2195,6 @@
   "2026-12-08": 228,
   "2026-12-09": 220,
   "2026-12-10": 209,
-  "2026-12-11": 93
+  "2026-12-11": 95
  }
 }
