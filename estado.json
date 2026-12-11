@@ -1,13 +1,13 @@
 {
  "cota": {
   "cabecalhos_primeira_resposta": {
-   "X-Rate-Limit-Remaining-Day": "2999",
+   "X-Rate-Limit-Remaining-Day": "2962",
    "X-Rate-Limit-Remaining-Minute": "59"
   },
-  "quando": "2026-12-11T18:41:40Z",
+  "quando": "2026-12-11T19:21:26Z",
   "restante": {
-   "dia": 2951,
-   "minuto": 11
+   "dia": 2959,
+   "minuto": 56
   }
  },
  "desistencias": {
@@ -301,7 +301,7 @@
    "partidas": {}
   },
   "81918076": {
-   "em": "2026-12-11T18:41:17Z",
+   "em": "2026-12-11T19:21:23Z",
    "partidas": {
     "9107018077": 1795744538,
     "9107035038": 1795746468,
@@ -1413,46 +1413,8 @@
   "96286191": "charlinho",
   "996565080": "kintaro"
  },
- "pendentes": {
-  "9135466788": {
-   "inicio": 1797007017,
-   "pedido_em": "2026-12-11T18:41:31Z",
-   "primeira_vez": "2026-12-11T18:41:30Z",
-   "proxima": "2026-12-11T19:11:30Z",
-   "tentativas": 0
-  },
-  "9135613848": {
-   "inicio": 1797010194,
-   "pedido_em": "2026-12-11T18:41:33Z",
-   "primeira_vez": "2026-12-11T18:41:32Z",
-   "proxima": "2026-12-11T19:11:32Z",
-   "tentativas": 0
-  },
-  "9135650159": {
-   "inicio": 1797011002,
-   "pedido_em": "2026-12-11T18:41:35Z",
-   "primeira_vez": "2026-12-11T18:41:34Z",
-   "proxima": "2026-12-11T19:11:34Z",
-   "tentativas": 0
-  }
- },
+ "pendentes": {},
  "rodadas": [
-  {
-   "basicas": 0,
-   "chamadas": 2,
-   "descartadas": [],
-   "faltam": 1,
-   "fim": "fila vazia",
-   "inicio": "2026-12-09T11:21:22Z",
-   "novas": 1,
-   "pedidos": 0,
-   "pendentes": 1,
-   "restante": {
-    "dia": 2998,
-    "minuto": 58
-   },
-   "sobra_do_dia": 2685
-  },
   {
    "basicas": 0,
    "chamadas": 1,
@@ -2204,6 +2166,22 @@
     "minuto": 11
    },
    "sobra_do_dia": 2618
+  },
+  {
+   "basicas": 0,
+   "chamadas": 4,
+   "descartadas": [],
+   "faltam": 0,
+   "fim": "fila vazia",
+   "inicio": "2026-12-11T19:21:23Z",
+   "novas": 3,
+   "pedidos": 0,
+   "pendentes": 0,
+   "restante": {
+    "dia": 2959,
+    "minuto": 56
+   },
+   "sobra_do_dia": 2614
   }
  ],
  "uso": {
@@ -2220,6 +2198,6 @@
   "2026-12-08": 228,
   "2026-12-09": 220,
   "2026-12-10": 209,
-  "2026-12-11": 182
+  "2026-12-11": 186
  }
 }
