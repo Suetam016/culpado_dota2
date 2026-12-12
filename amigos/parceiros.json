@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-12T17:22:15Z",
+ "atualizadoEm": "2026-12-12T18:02:08Z",
  "desde": "2025-12-21",
  "partidasLidas": 1894,
  "jogadores": {
@@ -11,9 +11,9 @@
   },
   "81918076": {
    "nome": "Suéter",
-   "jogos": 301,
+   "jogos": 302,
    "vitorias": 149,
-   "winRate": 50
+   "winRate": 49
   },
   "26668150": {
    "nome": "3rvinha",
@@ -47,9 +47,9 @@
   },
   "96286191": {
    "nome": "charlinho",
-   "jogos": 108,
+   "jogos": 109,
    "vitorias": 56,
-   "winRate": 52
+   "winRate": 51
   },
   "83300280": {
    "nome": "ptn",
@@ -1204,7 +1204,7 @@
    "b": "96286191",
    "nomeA": "Suéter",
    "nomeB": "charlinho",
-   "jogos": 92,
+   "jogos": 93,
    "vitorias": 47,
    "winRate": 51,
    "rotas": [
@@ -1247,6 +1247,13 @@
    "rotasPiores": [
     {
      "posA": 3,
+     "posB": 2,
+     "jogos": 2,
+     "vitorias": 0,
+     "winRate": 0
+    },
+    {
+     "posA": 3,
      "posB": 1,
      "jogos": 3,
      "vitorias": 0,
@@ -1258,13 +1265,6 @@
      "jogos": 3,
      "vitorias": 0,
      "winRate": 0
-    },
-    {
-     "posA": 3,
-     "posB": 5,
-     "jogos": 9,
-     "vitorias": 4,
-     "winRate": 44
     }
    ],
    "herois": [
@@ -1329,6 +1329,15 @@
    ],
    "partidas": [
     {
+     "matchId": 9138252564,
+     "inicio": 1797093206,
+     "venceu": false,
+     "heroiA": 19,
+     "heroiB": 94,
+     "posA": 3,
+     "posB": 2
+    },
+    {
      "matchId": 9121484509,
      "inicio": 1796483840,
      "venceu": false,
@@ -1389,15 +1398,6 @@
      "heroiA": 107,
      "heroiB": 2,
      "posA": 2,
-     "posB": 3
-    },
-    {
-     "matchId": 9101993387,
-     "inicio": 1795397143,
-     "venceu": true,
-     "heroiA": 107,
-     "heroiB": 2,
-     "posA": 4,
      "posB": 3
     }
    ]
@@ -17741,7 +17741,7 @@
    },
    {
     "heroi": 19,
-    "pos": 0,
+    "pos": 3,
     "jogos": 1,
     "vitorias": 0
    }
@@ -20370,6 +20370,12 @@
    {
     "heroi": 99,
     "pos": 4,
+    "jogos": 1,
+    "vitorias": 0
+   },
+   {
+    "heroi": 94,
+    "pos": 2,
     "jogos": 1,
     "vitorias": 0
    }
@@ -41466,11 +41472,18 @@
    "r": 0,
    "j": [
     [
+     "96286191",
+     94,
+     2,
+     2,
+     1
+    ],
+    [
      "81918076",
      19,
-     0,
-     null,
-     null
+     3,
+     1,
+     0
     ]
    ]
   }
