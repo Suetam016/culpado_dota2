@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-12T20:43:49.747Z",
-  "semAnalise": 8,
+  "atualizadoEm": "2026-12-12T21:21:57.103Z",
+  "semAnalise": 7,
   "ranking": [
     {
       "accountId": "1000265186",
@@ -27,6 +27,18 @@
       "mmrPerdido": 4900
     },
     {
+      "accountId": "81918076",
+      "nome": "Suéter",
+      "culpados": 24,
+      "craques": 23,
+      "partidas": 333,
+      "vitorias": 166,
+      "winRate": 50,
+      "streak": "culpado",
+      "mmrGanho": 3800,
+      "mmrPerdido": 3825
+    },
+    {
       "accountId": "111257540",
       "nome": "Kuscomem",
       "culpados": 24,
@@ -37,18 +49,6 @@
       "streak": null,
       "mmrGanho": 2100,
       "mmrPerdido": 2475
-    },
-    {
-      "accountId": "81918076",
-      "nome": "Suéter",
-      "culpados": 23,
-      "craques": 23,
-      "partidas": 333,
-      "vitorias": 166,
-      "winRate": 50,
-      "streak": null,
-      "mmrGanho": 3800,
-      "mmrPerdido": 3825
     },
     {
       "accountId": "83300280",
@@ -91,12 +91,12 @@
       "nome": "Conhecido do Baia",
       "culpados": 11,
       "craques": 8,
-      "partidas": 160,
+      "partidas": 161,
       "vitorias": 73,
-      "winRate": 46,
+      "winRate": 45,
       "streak": "culpado",
       "mmrGanho": 1625,
-      "mmrPerdido": 2100
+      "mmrPerdido": 2125
     },
     {
       "accountId": "96286191",
@@ -5609,14 +5609,13 @@
       {
         "matchId": 9138733322,
         "lado": "radiant",
-        "tipo": "derrota",
+        "tipo": "culpado",
         "inicio": 1797103823,
-        "comStack": false,
+        "comStack": true,
         "ranqueada": true,
         "heroi": 22,
-        "culpa": null,
-        "merito": null,
-        "provisoria": true
+        "culpa": 0.25,
+        "merito": 0.105
       }
     ],
     "83300280": [
@@ -20073,6 +20072,17 @@
         "heroi": 68,
         "culpa": 0.174,
         "merito": 0.154
+      },
+      {
+        "matchId": 9138733322,
+        "lado": "radiant",
+        "tipo": "derrota",
+        "inicio": 1797103823,
+        "comStack": true,
+        "ranqueada": true,
+        "heroi": 123,
+        "culpa": 0.236,
+        "merito": 0.199
       }
     ]
   },
