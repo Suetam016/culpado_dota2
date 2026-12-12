@@ -1,28 +1,28 @@
 {
-  "atualizadoEm": "2026-12-11T23:48:02.719Z",
-  "semAnalise": 9,
+  "atualizadoEm": "2026-12-12T00:22:09.032Z",
+  "semAnalise": 5,
   "ranking": [
     {
       "accountId": "86736516",
       "nome": "Madruga",
-      "culpados": 160,
+      "culpados": 162,
       "craques": 82,
       "partidas": 644,
       "vitorias": 301,
       "winRate": 47,
-      "streak": null,
+      "streak": "culpado",
       "mmrGanho": 7175,
       "mmrPerdido": 7775
     },
     {
       "accountId": "200957620",
       "nome": "Danylera",
-      "culpados": 48,
+      "culpados": 49,
       "craques": 67,
       "partidas": 308,
       "vitorias": 149,
       "winRate": 48,
-      "streak": null,
+      "streak": "culpado",
       "mmrGanho": 3275,
       "mmrPerdido": 3675
     },
@@ -7619,21 +7619,19 @@
         "comStack": true,
         "ranqueada": true,
         "heroi": 73,
-        "culpa": null,
-        "merito": null,
-        "provisoria": true
+        "culpa": 0.135,
+        "merito": 0.34
       },
       {
         "matchId": 9136186290,
         "lado": "dire",
-        "tipo": "derrota",
+        "tipo": "culpado",
         "inicio": 1797024843,
         "comStack": false,
         "ranqueada": true,
         "heroi": 85,
-        "culpa": null,
-        "merito": null,
-        "provisoria": true
+        "culpa": 0.262,
+        "merito": 0.121
       },
       {
         "matchId": 9136271903,
@@ -7643,21 +7641,19 @@
         "comStack": true,
         "ranqueada": true,
         "heroi": 119,
-        "culpa": null,
-        "merito": null,
-        "provisoria": true
+        "culpa": 0.157,
+        "merito": 0.247
       },
       {
         "matchId": 9136325139,
         "lado": "radiant",
-        "tipo": "derrota",
+        "tipo": "culpado",
         "inicio": 1797029997,
         "comStack": true,
         "ranqueada": false,
         "heroi": 150,
-        "culpa": null,
-        "merito": null,
-        "provisoria": true
+        "culpa": 0.321,
+        "merito": 0.349
       }
     ],
     "200957620": [
@@ -11019,14 +11015,13 @@
       {
         "matchId": 9136057399,
         "lado": "dire",
-        "tipo": "derrota",
+        "tipo": "culpado",
         "inicio": 1797020740,
         "comStack": true,
         "ranqueada": true,
         "heroi": 114,
-        "culpa": null,
-        "merito": null,
-        "provisoria": true
+        "culpa": 0.361,
+        "merito": 0.04
       },
       {
         "matchId": 9136271903,
@@ -11036,9 +11031,8 @@
         "comStack": true,
         "ranqueada": true,
         "heroi": 114,
-        "culpa": null,
-        "merito": null,
-        "provisoria": true
+        "culpa": 0.246,
+        "merito": 0.04
       },
       {
         "matchId": 9136325139,
@@ -11048,9 +11042,8 @@
         "comStack": true,
         "ranqueada": false,
         "heroi": 35,
-        "culpa": null,
-        "merito": null,
-        "provisoria": true
+        "culpa": 0.194,
+        "merito": 0.27
       }
     ]
   },
