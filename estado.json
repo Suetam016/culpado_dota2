@@ -4,10 +4,10 @@
    "X-Rate-Limit-Remaining-Day": "2999",
    "X-Rate-Limit-Remaining-Minute": "59"
   },
-  "quando": "2026-12-12T20:01:23Z",
+  "quando": "2026-12-12T20:41:15Z",
   "restante": {
-   "dia": 2991,
-   "minuto": 51
+   "dia": 2988,
+   "minuto": 48
   }
  },
  "desistencias": {
@@ -341,7 +341,7 @@
    "partidas": {}
   },
   "81918076": {
-   "em": "2026-12-12T20:01:14Z",
+   "em": "2026-12-12T20:41:14Z",
    "partidas": {
     "9108448434": 1795838048,
     "9108476766": 1795840733,
@@ -375,7 +375,8 @@
     "9124911550": 1796588823,
     "9138252564": 1797093206,
     "9138411420": 1797096536,
-    "9138581052": 1797100277
+    "9138581052": 1797100277,
+    "9138733322": 1797103823
    }
   },
   "83300280": {
@@ -1280,10 +1281,18 @@
     1254464470
    ],
    "inicio": 1797100277
+  },
+  "9138733322": {
+   "companheiros": [
+    100189176,
+    126756088
+   ],
+   "inicio": 1797103823
   }
  },
  "nomes": {
   "1000265186": "gustavoDotinhaPro",
+  "100189176": "мƒµ¢к",
   "100361097": "pgz",
   "100793009": "Deathyui",
   "100825696": "Rutgar",
@@ -1342,6 +1351,7 @@
   "125247406": "Pantera cor de Pau",
   "125415223": "azafranao... un cuero azafranado",
   "1254464470": "Conhecido do Baia",
+  "126756088": "Lucky Man",
   "127118246": "bandit",
   "127510305": "Gui | NTSKINS",
   "128804152": "SoGaKiLL",
@@ -1494,25 +1504,16 @@
    "primeira_vez": "2026-12-12T12:03:56Z",
    "proxima": "2026-12-13T06:41:21Z",
    "tentativas": 10
+  },
+  "9138733322": {
+   "inicio": 1797103823,
+   "pedido_em": "2026-12-12T20:41:15Z",
+   "primeira_vez": "2026-12-12T20:41:14Z",
+   "proxima": "2026-12-12T21:11:14Z",
+   "tentativas": 0
   }
  },
  "rodadas": [
-  {
-   "basicas": 0,
-   "chamadas": 4,
-   "descartadas": [],
-   "faltam": 0,
-   "fim": "fila vazia",
-   "inicio": "2026-12-10T12:41:15Z",
-   "novas": 3,
-   "pedidos": 0,
-   "pendentes": 0,
-   "restante": {
-    "dia": 2996,
-    "minuto": 56
-   },
-   "sobra_do_dia": 2661
-  },
   {
    "basicas": 0,
    "chamadas": 17,
@@ -2261,6 +2262,22 @@
     "minuto": 51
    },
    "sobra_do_dia": 2359
+  },
+  {
+   "basicas": 0,
+   "chamadas": 3,
+   "descartadas": [],
+   "faltam": 2,
+   "fim": "fila vazia",
+   "inicio": "2026-12-12T20:41:13Z",
+   "novas": 0,
+   "pedidos": 1,
+   "pendentes": 2,
+   "restante": {
+    "dia": 2988,
+    "minuto": 48
+   },
+   "sobra_do_dia": 2356
   }
  ],
  "uso": {
@@ -2277,6 +2294,6 @@
   "2026-12-09": 220,
   "2026-12-10": 209,
   "2026-12-11": 234,
-  "2026-12-12": 441
+  "2026-12-12": 444
  }
 }
