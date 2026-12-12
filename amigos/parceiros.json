@@ -1,17 +1,17 @@
 {
- "atualizadoEm": "2026-12-12T19:22:11Z",
+ "atualizadoEm": "2026-12-12T20:02:13Z",
  "desde": "2025-12-21",
  "partidasLidas": 1896,
  "jogadores": {
   "1254464470": {
    "nome": "Conhecido do Baia",
-   "jogos": 161,
+   "jogos": 162,
    "vitorias": 74,
    "winRate": 46
   },
   "81918076": {
    "nome": "Suéter",
-   "jogos": 302,
+   "jogos": 303,
    "vitorias": 149,
    "winRate": 49
   },
@@ -2717,7 +2717,7 @@
    "b": "1254464470",
    "nomeA": "Suéter",
    "nomeB": "Conhecido do Baia",
-   "jogos": 120,
+   "jogos": 121,
    "vitorias": 54,
    "winRate": 45,
    "rotas": [
@@ -2736,17 +2736,17 @@
      "winRate": 56
     },
     {
-     "posA": 4,
-     "posB": 5,
-     "jogos": 9,
-     "vitorias": 5,
-     "winRate": 56
-    },
-    {
      "posA": 2,
      "posB": 5,
      "jogos": 28,
      "vitorias": 14,
+     "winRate": 50
+    },
+    {
+     "posA": 4,
+     "posB": 5,
+     "jogos": 10,
+     "vitorias": 5,
      "winRate": 50
     },
     {
@@ -2828,6 +2828,15 @@
    ],
    "partidas": [
     {
+     "matchId": 9138581052,
+     "inicio": 1797100277,
+     "venceu": false,
+     "heroiA": 119,
+     "heroiB": 68,
+     "posA": 4,
+     "posB": 5
+    },
+    {
      "matchId": 9122504708,
      "inicio": 1796510349,
      "venceu": false,
@@ -2889,15 +2898,6 @@
      "heroiB": 64,
      "posA": 2,
      "posB": 5
-    },
-    {
-     "matchId": 9109334464,
-     "inicio": 1795884934,
-     "venceu": true,
-     "heroiA": 107,
-     "heroiB": 123,
-     "posA": 2,
-     "posB": 4
     }
    ]
   },
@@ -17354,6 +17354,12 @@
     "vitorias": 0
    },
    {
+    "heroi": 68,
+    "pos": 5,
+    "jogos": 2,
+    "vitorias": 0
+   },
+   {
     "heroi": 112,
     "pos": 4,
     "jogos": 1,
@@ -17458,12 +17464,6 @@
    {
     "heroi": 8,
     "pos": 1,
-    "jogos": 1,
-    "vitorias": 0
-   },
-   {
-    "heroi": 68,
-    "pos": 5,
     "jogos": 1,
     "vitorias": 0
    },
@@ -17753,7 +17753,7 @@
    },
    {
     "heroi": 119,
-    "pos": 0,
+    "pos": 4,
     "jogos": 1,
     "vitorias": 0
    }
@@ -41523,9 +41523,16 @@
     [
      "81918076",
      119,
-     0,
-     null,
-     null
+     4,
+     3,
+     -1
+    ],
+    [
+     "1254464470",
+     68,
+     5,
+     1,
+     1
     ]
    ]
   }
