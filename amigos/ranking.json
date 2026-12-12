@@ -1,13 +1,13 @@
 {
-  "atualizadoEm": "2026-12-12T22:41:57.899Z",
+  "atualizadoEm": "2026-12-12T23:21:59.376Z",
   "semAnalise": 8,
   "ranking": [
     {
       "accountId": "1000265186",
       "nome": "gustavoDotinhaPro",
       "culpados": 77,
-      "craques": 91,
-      "partidas": 355,
+      "craques": 92,
+      "partidas": 356,
       "vitorias": 175,
       "winRate": 49,
       "streak": null,
@@ -30,11 +30,11 @@
       "accountId": "81918076",
       "nome": "Suéter",
       "culpados": 24,
-      "craques": 23,
-      "partidas": 335,
+      "craques": 24,
+      "partidas": 336,
       "vitorias": 168,
       "winRate": 50,
-      "streak": "culpado",
+      "streak": null,
       "mmrGanho": 3850,
       "mmrPerdido": 3825
     },
@@ -1971,9 +1971,8 @@
         "comStack": true,
         "ranqueada": true,
         "heroi": 96,
-        "culpa": null,
-        "merito": null,
-        "provisoria": true
+        "culpa": 0.408,
+        "merito": 0.045
       }
     ],
     "81918076": [
@@ -5654,11 +5653,22 @@
       {
         "matchId": 9139002468,
         "lado": "dire",
-        "tipo": "vitoria",
+        "tipo": "craque",
         "inicio": 1797110712,
         "comStack": true,
         "ranqueada": true,
         "heroi": 44,
+        "culpa": 0.158,
+        "merito": 0.293
+      },
+      {
+        "matchId": 9139078462,
+        "lado": "radiant",
+        "tipo": "derrota",
+        "inicio": 1797113047,
+        "comStack": true,
+        "ranqueada": false,
+        "heroi": 150,
         "culpa": null,
         "merito": null,
         "provisoria": true
@@ -18360,11 +18370,22 @@
       {
         "matchId": 9139002468,
         "lado": "dire",
-        "tipo": "vitoria",
+        "tipo": "craque",
         "inicio": 1797110712,
         "comStack": true,
         "ranqueada": true,
         "heroi": 74,
+        "culpa": 0.188,
+        "merito": 0.264
+      },
+      {
+        "matchId": 9139078462,
+        "lado": "radiant",
+        "tipo": "derrota",
+        "inicio": 1797113047,
+        "comStack": true,
+        "ranqueada": false,
+        "heroi": 40,
         "culpa": null,
         "merito": null,
         "provisoria": true
@@ -20161,9 +20182,8 @@
         "comStack": true,
         "ranqueada": true,
         "heroi": 30,
-        "culpa": null,
-        "merito": null,
-        "provisoria": true
+        "culpa": 0.102,
+        "merito": 0.198
       }
     ]
   },
