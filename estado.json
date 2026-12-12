@@ -4,10 +4,10 @@
    "X-Rate-Limit-Remaining-Day": "2999",
    "X-Rate-Limit-Remaining-Minute": "59"
   },
-  "quando": "2026-12-12T17:21:25Z",
+  "quando": "2026-12-12T18:01:19Z",
   "restante": {
-   "dia": 2980,
-   "minuto": 40
+   "dia": 2997,
+   "minuto": 57
   }
  },
  "desistencias": {
@@ -333,7 +333,7 @@
    "partidas": {}
   },
   "81918076": {
-   "em": "2026-12-12T17:21:14Z",
+   "em": "2026-12-12T18:01:17Z",
    "partidas": {
     "9108448434": 1795838048,
     "9108476766": 1795840733,
@@ -1245,7 +1245,12 @@
    "inicio": 1796588823
   },
   "9138252564": {
-   "companheiros": [],
+   "companheiros": [
+    96286191,
+    146557566,
+    358318071,
+    835852045
+   ],
    "inicio": 1797093206
   }
  },
@@ -1318,6 +1323,7 @@
   "138947833": "Rusbé",
   "141251118": "LkS2p",
   "1444300274": "RaoH",
+  "146557566": "Yamir",
   "147028728": "Death Sykter",
   "148946557": "Markytos",
   "149638439": "DEX",
@@ -1391,6 +1397,7 @@
   "340956320": "Vendetta",
   "346971196": "Palhaço Perseguidor de Héteros",
   "348506970": "1Ronh1LL",
+  "358318071": "G~",
   "364575856": "PRIME CUIABANO",
   "36520158": "Gu4x1",
   "367795776": "Pplu",
@@ -1427,6 +1434,7 @@
   "81280789": "tmacena",
   "83300280": "ptn",
   "835388934": "Loan Peña",
+  "835852045": "Tulisan",
   "838308714": "schneider *",
   "839785673": "꧁ＧＯＯＤＢＯＹ亗 ꧂",
   "86002568": "Lula|13",
@@ -1451,34 +1459,11 @@
    "inicio": 1797067112,
    "pedido_em": "2026-12-12T12:03:58Z",
    "primeira_vez": "2026-12-12T12:03:56Z",
-   "proxima": "2026-12-12T17:36:25Z",
-   "tentativas": 8
-  },
-  "9138252564": {
-   "inicio": 1797093206,
-   "pedido_em": "2026-12-12T17:21:16Z",
-   "primeira_vez": "2026-12-12T17:21:15Z",
-   "proxima": "2026-12-12T17:51:15Z",
-   "tentativas": 0
+   "proxima": "2026-12-12T18:16:19Z",
+   "tentativas": 9
   }
  },
  "rodadas": [
-  {
-   "basicas": 0,
-   "chamadas": 17,
-   "descartadas": [],
-   "faltam": 2,
-   "fim": "fila vazia",
-   "inicio": "2026-12-10T09:01:13Z",
-   "novas": 1,
-   "pedidos": 2,
-   "pendentes": 2,
-   "restante": {
-    "dia": 2965,
-    "minuto": 49
-   },
-   "sobra_do_dia": 2687
-  },
   {
    "basicas": 0,
    "chamadas": 3,
@@ -2227,6 +2212,22 @@
     "minuto": 40
    },
    "sobra_do_dia": 2387
+  },
+  {
+   "basicas": 0,
+   "chamadas": 3,
+   "descartadas": [],
+   "faltam": 1,
+   "fim": "fila vazia",
+   "inicio": "2026-12-12T18:01:16Z",
+   "novas": 1,
+   "pedidos": 0,
+   "pendentes": 1,
+   "restante": {
+    "dia": 2997,
+    "minuto": 57
+   },
+   "sobra_do_dia": 2384
   }
  ],
  "uso": {
@@ -2243,6 +2244,6 @@
   "2026-12-09": 220,
   "2026-12-10": 209,
   "2026-12-11": 234,
-  "2026-12-12": 413
+  "2026-12-12": 416
  }
 }
