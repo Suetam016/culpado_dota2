@@ -1,6 +1,6 @@
-explorer: 18 partidas nas últimas 24 h, 0 públicas
+explorer: 14 partidas nas últimas 24 h, 0 públicas
 fonte escolhida: amostra
   falhou (HTTP 429: {"error":"minute rate limit exceeded"}); tentativa 1/2
-  9139019417: desisti (HTTP 429: {"error":"minute rate limit exceeded"}): https://api.opendota.com/api/matches/9139019417
-amostra: 7 partidas boas de 30 vistas; descartadas: {'modo 23': 14, 'modo 19': 4, 'rank alto': 3, 'abandono': 1}
-ok: 7 partidas novas (amostra, 33 chamadas, 0.7 min), 1527 no acumulado (peso das antigas 0.97); base: 5 pares de posição, 173 herói.pos e 0 pares de heróis com 20+ rotas -> /home/runner/work/culpado_dota2/culpado_dota2/rotas/base.json (4 KB)
+  9141861885: desisti (HTTP 429: {"error":"minute rate limit exceeded"}): https://api.opendota.com/api/matches/9141861885
+amostra: 7 partidas boas de 73 vistas; descartadas: {'modo 19': 32, 'modo 23': 32, 'abandono': 1}
+ok: 7 partidas novas (amostra, 76 chamadas, 1.5 min), 1487 no acumulado (peso das antigas 0.97); base: 5 pares de posição, 173 herói.pos e 0 pares de heróis com 20+ rotas -> /home/runner/work/culpado_dota2/culpado_dota2/rotas/base.json (4 KB)
