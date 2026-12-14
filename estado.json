@@ -1,13 +1,13 @@
 {
  "cota": {
   "cabecalhos_primeira_resposta": {
-   "X-Rate-Limit-Remaining-Day": "2999",
+   "X-Rate-Limit-Remaining-Day": "2998",
    "X-Rate-Limit-Remaining-Minute": "59"
   },
-  "quando": "2026-12-14T17:41:25Z",
+  "quando": "2026-12-14T18:21:27Z",
   "restante": {
-   "dia": 2994,
-   "minuto": 54
+   "dia": 2997,
+   "minuto": 58
   }
  },
  "desistencias": {
@@ -364,7 +364,7 @@
    "partidas": {}
   },
   "81918076": {
-   "em": "2026-12-14T17:41:20Z",
+   "em": "2026-12-14T18:21:26Z",
    "partidas": {
     "9112593362": 1796082241,
     "9112628706": 1796086386,
@@ -1608,27 +1608,11 @@
    "inicio": 1797263234,
    "pedido_em": "2026-12-14T16:21:30Z",
    "primeira_vez": "2026-12-14T16:21:29Z",
-   "proxima": "2026-12-14T17:56:20Z",
-   "tentativas": 2
+   "proxima": "2026-12-14T18:36:27Z",
+   "tentativas": 3
   }
  },
  "rodadas": [
-  {
-   "basicas": 0,
-   "chamadas": 6,
-   "descartadas": [],
-   "faltam": 3,
-   "fim": "fila vazia",
-   "inicio": "2026-12-13T12:01:16Z",
-   "novas": 0,
-   "pedidos": 2,
-   "pendentes": 3,
-   "restante": {
-    "dia": 2976,
-    "minuto": 36
-   },
-   "sobra_do_dia": 2682
-  },
   {
    "basicas": 0,
    "chamadas": 9,
@@ -2380,6 +2364,22 @@
     "minuto": 54
    },
    "sobra_do_dia": 2594
+  },
+  {
+   "basicas": 0,
+   "chamadas": 2,
+   "descartadas": [],
+   "faltam": 2,
+   "fim": "fila vazia",
+   "inicio": "2026-12-14T18:21:26Z",
+   "novas": 0,
+   "pedidos": 0,
+   "pendentes": 2,
+   "restante": {
+    "dia": 2997,
+    "minuto": 58
+   },
+   "sobra_do_dia": 2592
   }
  ],
  "uso": {
@@ -2396,6 +2396,6 @@
   "2026-12-11": 234,
   "2026-12-12": 477,
   "2026-12-13": 252,
-  "2026-12-14": 206
+  "2026-12-14": 208
  }
 }
