@@ -4,10 +4,10 @@
    "X-Rate-Limit-Remaining-Day": "2999",
    "X-Rate-Limit-Remaining-Minute": "59"
   },
-  "quando": "2026-12-14T16:21:43Z",
+  "quando": "2026-12-14T17:01:22Z",
   "restante": {
-   "dia": 2958,
-   "minuto": 18
+   "dia": 2995,
+   "minuto": 55
   }
  },
  "desistencias": {
@@ -98,7 +98,7 @@
   },
   "85686824": {
    "analisadas": {},
-   "em": "2026-12-13T16:41:19Z"
+   "em": "2026-12-14T17:01:22Z"
   },
   "86736516": {
    "analisadas": {},
@@ -364,7 +364,7 @@
    "partidas": {}
   },
   "81918076": {
-   "em": "2026-12-14T16:21:28Z",
+   "em": "2026-12-14T17:01:17Z",
    "partidas": {
     "9112593362": 1796082241,
     "9112628706": 1796086386,
@@ -1371,7 +1371,9 @@
   },
   "9143518062": {
    "companheiros": [
-    151416299
+    5879066,
+    151416299,
+    252185560
    ],
    "inicio": 1797263234
   }
@@ -1511,6 +1513,7 @@
   "247835701": "Chegavara",
   "248700573": "Churrumino",
   "24890648": "ʜ ᴀ ʀ ᴅ ꜱ ᴛ ʏ ʟ ᴇ",
+  "252185560": "levi ackerman",
   "25767820": "WOLVERINEEE",
   "272007704": "twitch.tv/phd_perspectivee",
   "275621956": "DiBoa No VelhOeste",
@@ -1557,6 +1560,7 @@
   "490631128": "想做你的Lover Boy",
   "50861631": "Fush1ch0u",
   "53524148": "SilverTape",
+  "5879066": "maGooo",
   "59148809": "TATUADOR DA ANITA",
   "60743311": "PSG",
   "63472761": "Caletti",
@@ -1600,45 +1604,15 @@
    "proxima": "2026-12-14T21:41:22Z",
    "tentativas": 11
   },
-  "9143283472": {
-   "inicio": 1797257927,
-   "pedido_em": "2026-12-14T16:21:41Z",
-   "primeira_vez": "2026-12-14T16:21:40Z",
-   "proxima": "2026-12-14T16:51:40Z",
-   "tentativas": 0
-  },
-  "9143462612": {
-   "inicio": 1797261968,
-   "pedido_em": "2026-12-14T16:21:43Z",
-   "primeira_vez": "2026-12-14T16:21:42Z",
-   "proxima": "2026-12-14T16:51:42Z",
-   "tentativas": 0
-  },
   "9143518062": {
    "inicio": 1797263234,
    "pedido_em": "2026-12-14T16:21:30Z",
    "primeira_vez": "2026-12-14T16:21:29Z",
-   "proxima": "2026-12-14T16:51:29Z",
-   "tentativas": 0
+   "proxima": "2026-12-14T17:16:17Z",
+   "tentativas": 1
   }
  },
  "rodadas": [
-  {
-   "basicas": 0,
-   "chamadas": 5,
-   "descartadas": [],
-   "faltam": 1,
-   "fim": "fila vazia",
-   "inicio": "2026-12-13T10:41:14Z",
-   "novas": 0,
-   "pedidos": 0,
-   "pendentes": 1,
-   "restante": {
-    "dia": 2995,
-    "minuto": 55
-   },
-   "sobra_do_dia": 2694
-  },
   {
    "basicas": 0,
    "chamadas": 6,
@@ -2390,6 +2364,22 @@
     "minuto": 18
    },
    "sobra_do_dia": 2605
+  },
+  {
+   "basicas": 0,
+   "chamadas": 5,
+   "descartadas": [],
+   "faltam": 2,
+   "fim": "fila vazia",
+   "inicio": "2026-12-14T17:01:16Z",
+   "novas": 2,
+   "pedidos": 0,
+   "pendentes": 2,
+   "restante": {
+    "dia": 2995,
+    "minuto": 55
+   },
+   "sobra_do_dia": 2600
   }
  ],
  "uso": {
@@ -2406,6 +2396,6 @@
   "2026-12-11": 234,
   "2026-12-12": 477,
   "2026-12-13": 252,
-  "2026-12-14": 195
+  "2026-12-14": 200
  }
 }
