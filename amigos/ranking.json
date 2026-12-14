@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-14T05:03:51.556Z",
-  "semAnalise": 8,
+  "atualizadoEm": "2026-12-14T05:42:12.509Z",
+  "semAnalise": 6,
   "ranking": [
     {
       "accountId": "1000265186",
@@ -17,12 +17,12 @@
     {
       "accountId": "241782761",
       "nome": "[Pau]DeCamelo",
-      "culpados": 47,
+      "culpados": 49,
       "craques": 47,
-      "partidas": 417,
+      "partidas": 420,
       "vitorias": 200,
       "winRate": 48,
-      "streak": "craque",
+      "streak": "culpado",
       "mmrGanho": 4225,
       "mmrPerdido": 4900
     },
@@ -91,7 +91,7 @@
       "nome": "Conhecido do Baia",
       "culpados": 11,
       "craques": 9,
-      "partidas": 165,
+      "partidas": 166,
       "vitorias": 76,
       "winRate": 46,
       "streak": null,
@@ -14655,6 +14655,39 @@
         "heroi": 123,
         "culpa": 0.367,
         "merito": 0.243
+      },
+      {
+        "matchId": 9142272758,
+        "lado": "radiant",
+        "tipo": "derrota",
+        "inicio": 1797216431,
+        "comStack": true,
+        "ranqueada": false,
+        "heroi": 95,
+        "culpa": 0.118,
+        "merito": 0.074
+      },
+      {
+        "matchId": 9142334079,
+        "lado": "radiant",
+        "tipo": "culpado",
+        "inicio": 1797220165,
+        "comStack": false,
+        "ranqueada": false,
+        "heroi": 9,
+        "culpa": 0.449,
+        "merito": 0.125
+      },
+      {
+        "matchId": 9142351202,
+        "lado": "radiant",
+        "tipo": "culpado",
+        "inicio": 1797221230,
+        "comStack": false,
+        "ranqueada": false,
+        "heroi": 9,
+        "culpa": 0.532,
+        "merito": 0.233
       }
     ],
     "1000265186": [
@@ -18604,9 +18637,8 @@
         "comStack": false,
         "ranqueada": true,
         "heroi": 21,
-        "culpa": null,
-        "merito": null,
-        "provisoria": true
+        "culpa": 0.122,
+        "merito": 0.285
       },
       {
         "matchId": 9142353770,
@@ -18616,9 +18648,8 @@
         "comStack": false,
         "ranqueada": true,
         "heroi": 46,
-        "culpa": null,
-        "merito": null,
-        "provisoria": true
+        "culpa": 0.163,
+        "merito": 0.167
       }
     ],
     "1254464470": [
@@ -20436,6 +20467,17 @@
         "heroi": 150,
         "culpa": 0.146,
         "merito": 0.228
+      },
+      {
+        "matchId": 9142272758,
+        "lado": "radiant",
+        "tipo": "derrota",
+        "inicio": 1797216431,
+        "comStack": true,
+        "ranqueada": false,
+        "heroi": 55,
+        "culpa": 0.198,
+        "merito": 0.048
       }
     ]
   },
