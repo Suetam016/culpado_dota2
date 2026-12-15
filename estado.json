@@ -4,10 +4,10 @@
    "X-Rate-Limit-Remaining-Day": "2999",
    "X-Rate-Limit-Remaining-Minute": "59"
   },
-  "quando": "2026-12-15T18:41:17Z",
+  "quando": "2026-12-15T19:21:23Z",
   "restante": {
-   "dia": 2998,
-   "minuto": 58
+   "dia": 2995,
+   "minuto": 55
   }
  },
  "desistencias": {
@@ -66,7 +66,7 @@
   },
   "121350498": {
    "analisadas": {},
-   "em": "2026-12-14T19:01:38Z"
+   "em": "2026-12-15T19:21:23Z"
   },
   "1254464470": {
    "analisadas": {},
@@ -313,7 +313,7 @@
    }
   },
   "241782761": {
-   "em": "2026-12-15T16:41:19Z",
+   "em": "2026-12-15T19:21:20Z",
    "partidas": {
     "9115708288": 1796289311,
     "9115812079": 1796293300,
@@ -374,7 +374,7 @@
    "partidas": {}
   },
   "81918076": {
-   "em": "2026-12-15T18:41:16Z",
+   "em": "2026-12-15T19:21:19Z",
    "partidas": {
     "9112593362": 1796082241,
     "9112628706": 1796086386,
@@ -616,7 +616,7 @@
    }
   },
   "96286191": {
-   "em": "2026-12-15T16:41:20Z",
+   "em": "2026-12-15T19:21:21Z",
    "partidas": {}
   }
  },
@@ -1597,27 +1597,11 @@
    "inicio": 1797349731,
    "pedido_em": "2026-12-15T18:01:34Z",
    "primeira_vez": "2026-12-15T18:01:33Z",
-   "proxima": "2026-12-15T18:56:17Z",
-   "tentativas": 1
+   "proxima": "2026-12-15T19:36:22Z",
+   "tentativas": 2
   }
  },
  "rodadas": [
-  {
-   "basicas": 0,
-   "chamadas": 7,
-   "descartadas": [],
-   "faltam": 3,
-   "fim": "fila vazia",
-   "inicio": "2026-12-14T12:21:14Z",
-   "novas": 0,
-   "pedidos": 2,
-   "pendentes": 3,
-   "restante": {
-    "dia": 2975,
-    "minuto": 35
-   },
-   "sobra_do_dia": 2661
-  },
   {
    "basicas": 0,
    "chamadas": 9,
@@ -2369,6 +2353,22 @@
     "minuto": 58
    },
    "sobra_do_dia": 2608
+  },
+  {
+   "basicas": 0,
+   "chamadas": 5,
+   "descartadas": [],
+   "faltam": 3,
+   "fim": "fila vazia",
+   "inicio": "2026-12-15T19:21:19Z",
+   "novas": 0,
+   "pedidos": 0,
+   "pendentes": 3,
+   "restante": {
+    "dia": 2995,
+    "minuto": 55
+   },
+   "sobra_do_dia": 2603
   }
  ],
  "uso": {
@@ -2385,6 +2385,6 @@
   "2026-12-12": 477,
   "2026-12-13": 252,
   "2026-12-14": 274,
-  "2026-12-15": 192
+  "2026-12-15": 197
  }
 }
