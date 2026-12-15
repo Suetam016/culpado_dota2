@@ -4,10 +4,10 @@
    "X-Rate-Limit-Remaining-Day": "2999",
    "X-Rate-Limit-Remaining-Minute": "59"
   },
-  "quando": "2026-12-15T15:21:41Z",
+  "quando": "2026-12-15T16:01:24Z",
   "restante": {
-   "dia": 2945,
-   "minuto": 5
+   "dia": 2995,
+   "minuto": 55
   }
  },
  "desistencias": {
@@ -374,7 +374,7 @@
    "partidas": {}
   },
   "81918076": {
-   "em": "2026-12-15T15:21:22Z",
+   "em": "2026-12-15T16:01:20Z",
    "partidas": {
     "9112593362": 1796082241,
     "9112628706": 1796086386,
@@ -1619,48 +1619,32 @@
    "inicio": 1797338404,
    "pedido_em": "2026-12-15T15:21:35Z",
    "primeira_vez": "2026-12-15T15:21:34Z",
-   "proxima": "2026-12-15T15:51:34Z",
-   "tentativas": 0
+   "proxima": "2026-12-15T16:16:21Z",
+   "tentativas": 1
   },
   "9145391193": {
    "inicio": 1797339900,
    "pedido_em": "2026-12-15T15:21:37Z",
    "primeira_vez": "2026-12-15T15:21:36Z",
-   "proxima": "2026-12-15T15:51:36Z",
-   "tentativas": 0
+   "proxima": "2026-12-15T16:16:22Z",
+   "tentativas": 1
   },
   "9145497208": {
    "inicio": 1797342564,
    "pedido_em": "2026-12-15T15:21:39Z",
    "primeira_vez": "2026-12-15T15:21:38Z",
-   "proxima": "2026-12-15T15:51:38Z",
-   "tentativas": 0
+   "proxima": "2026-12-15T16:16:23Z",
+   "tentativas": 1
   },
   "9145647482": {
    "inicio": 1797346174,
    "pedido_em": "2026-12-15T15:21:41Z",
    "primeira_vez": "2026-12-15T15:21:41Z",
-   "proxima": "2026-12-15T15:51:41Z",
-   "tentativas": 0
+   "proxima": "2026-12-15T16:16:24Z",
+   "tentativas": 1
   }
  },
  "rodadas": [
-  {
-   "basicas": 0,
-   "chamadas": 9,
-   "descartadas": [],
-   "faltam": 1,
-   "fim": "fila vazia",
-   "inicio": "2026-12-14T09:01:15Z",
-   "novas": 2,
-   "pedidos": 0,
-   "pendentes": 1,
-   "restante": {
-    "dia": 2991,
-    "minuto": 51
-   },
-   "sobra_do_dia": 2700
-  },
   {
    "basicas": 0,
    "chamadas": 8,
@@ -2412,6 +2396,22 @@
     "minuto": 5
    },
    "sobra_do_dia": 2637
+  },
+  {
+   "basicas": 0,
+   "chamadas": 5,
+   "descartadas": [],
+   "faltam": 6,
+   "fim": "fila vazia",
+   "inicio": "2026-12-15T16:01:19Z",
+   "novas": 0,
+   "pedidos": 0,
+   "pendentes": 6,
+   "restante": {
+    "dia": 2995,
+    "minuto": 55
+   },
+   "sobra_do_dia": 2632
   }
  ],
  "uso": {
@@ -2428,6 +2428,6 @@
   "2026-12-12": 477,
   "2026-12-13": 252,
   "2026-12-14": 274,
-  "2026-12-15": 163
+  "2026-12-15": 168
  }
 }
