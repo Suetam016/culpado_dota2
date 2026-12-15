@@ -1,13 +1,13 @@
 {
  "cota": {
   "cabecalhos_primeira_resposta": {
-   "X-Rate-Limit-Remaining-Day": "2999",
+   "X-Rate-Limit-Remaining-Day": "2973",
    "X-Rate-Limit-Remaining-Minute": "59"
   },
-  "quando": "2026-12-15T22:01:26Z",
+  "quando": "2026-12-15T22:41:21Z",
   "restante": {
-   "dia": 2993,
-   "minuto": 53
+   "dia": 2970,
+   "minuto": 56
   }
  },
  "desistencias": {
@@ -228,7 +228,7 @@
    "partidas": {}
   },
   "200957620": {
-   "em": "2026-12-15T20:41:18Z",
+   "em": "2026-12-15T22:41:19Z",
    "partidas": {
     "9112588831": 1796081746,
     "9113833010": 1796165832,
@@ -374,7 +374,7 @@
    "partidas": {}
   },
   "81918076": {
-   "em": "2026-12-15T22:01:19Z",
+   "em": "2026-12-15T22:41:18Z",
    "partidas": {
     "9112593362": 1796082241,
     "9112628706": 1796086386,
@@ -1553,8 +1553,8 @@
    "inicio": 1797172801,
    "pedido_em": "2026-12-13T15:21:25Z",
    "primeira_vez": "2026-12-13T15:21:24Z",
-   "proxima": "2026-12-15T22:21:30Z",
-   "tentativas": 13
+   "proxima": "2026-12-16T10:41:21Z",
+   "tentativas": 14
   },
   "9143518062": {
    "inicio": 1797263234,
@@ -1562,32 +1562,9 @@
    "primeira_vez": "2026-12-14T16:21:29Z",
    "proxima": "2026-12-15T23:01:19Z",
    "tentativas": 11
-  },
-  "9146289728": {
-   "inicio": 1797362175,
-   "pedido_em": "2026-12-15T20:41:30Z",
-   "primeira_vez": "2026-12-15T20:41:29Z",
-   "proxima": "2026-12-15T22:16:22Z",
-   "tentativas": 2
   }
  },
  "rodadas": [
-  {
-   "basicas": 0,
-   "chamadas": 3,
-   "descartadas": [],
-   "faltam": 1,
-   "fim": "fila vazia",
-   "inicio": "2026-12-14T15:41:17Z",
-   "novas": 0,
-   "pedidos": 0,
-   "pendentes": 1,
-   "restante": {
-    "dia": 2997,
-    "minuto": 57
-   },
-   "sobra_do_dia": 2620
-  },
   {
    "basicas": 0,
    "chamadas": 15,
@@ -2339,6 +2316,22 @@
     "minuto": 53
    },
    "sobra_do_dia": 2575
+  },
+  {
+   "basicas": 0,
+   "chamadas": 4,
+   "descartadas": [],
+   "faltam": 2,
+   "fim": "fila vazia",
+   "inicio": "2026-12-15T22:41:18Z",
+   "novas": 1,
+   "pedidos": 0,
+   "pendentes": 2,
+   "restante": {
+    "dia": 2970,
+    "minuto": 56
+   },
+   "sobra_do_dia": 2571
   }
  ],
  "uso": {
@@ -2355,6 +2348,6 @@
   "2026-12-12": 477,
   "2026-12-13": 252,
   "2026-12-14": 274,
-  "2026-12-15": 225
+  "2026-12-15": 229
  }
 }
