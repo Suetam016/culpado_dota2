@@ -1,18 +1,18 @@
 {
-  "atualizadoEm": "2026-12-16T12:02:36.793Z",
-  "semAnalise": 10,
+  "atualizadoEm": "2026-12-16T14:44:29.448Z",
+  "semAnalise": 11,
   "ranking": [
     {
       "accountId": "86736516",
       "nome": "Madruga",
       "culpados": 171,
-      "craques": 83,
-      "partidas": 689,
-      "vitorias": 318,
+      "craques": 84,
+      "partidas": 692,
+      "vitorias": 319,
       "winRate": 46,
-      "streak": "culpado",
-      "mmrGanho": 7550,
-      "mmrPerdido": 8050
+      "streak": null,
+      "mmrGanho": 7575,
+      "mmrPerdido": 8075
     },
     {
       "accountId": "200957620",
@@ -8153,14 +8153,13 @@
       {
         "matchId": 9147255511,
         "lado": "radiant",
-        "tipo": "vitoria",
+        "tipo": "craque",
         "inicio": 1797412750,
         "comStack": false,
         "ranqueada": true,
         "heroi": 14,
-        "culpa": null,
-        "merito": null,
-        "provisoria": true
+        "culpa": 0.282,
+        "merito": 0.25
       },
       {
         "matchId": 9147319707,
@@ -8170,6 +8169,41 @@
         "comStack": false,
         "ranqueada": true,
         "heroi": 150,
+        "culpa": 0.175,
+        "merito": 0.168
+      },
+      {
+        "matchId": 9147418937,
+        "lado": "dire",
+        "tipo": "vitoria",
+        "inicio": 1797419557,
+        "comStack": false,
+        "ranqueada": true,
+        "heroi": 150,
+        "culpa": null,
+        "merito": null,
+        "provisoria": true
+      },
+      {
+        "matchId": 9147536616,
+        "lado": "radiant",
+        "tipo": "derrota",
+        "inicio": 1797423341,
+        "comStack": false,
+        "ranqueada": true,
+        "heroi": 150,
+        "culpa": null,
+        "merito": null,
+        "provisoria": true
+      },
+      {
+        "matchId": 9147714122,
+        "lado": "radiant",
+        "tipo": "derrota",
+        "inicio": 1797428111,
+        "comStack": false,
+        "ranqueada": false,
+        "heroi": 2,
         "culpa": null,
         "merito": null,
         "provisoria": true
