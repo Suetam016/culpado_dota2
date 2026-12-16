@@ -4,10 +4,10 @@
    "X-Rate-Limit-Remaining-Day": "2999",
    "X-Rate-Limit-Remaining-Minute": "59"
   },
-  "quando": "2026-12-16T01:35:05Z",
+  "quando": "2026-12-16T02:01:19Z",
   "restante": {
-   "dia": 2946,
-   "minuto": 6
+   "dia": 2998,
+   "minuto": 58
   }
  },
  "desistencias": {
@@ -373,7 +373,7 @@
    "partidas": {}
   },
   "81918076": {
-   "em": "2026-12-16T01:34:46Z",
+   "em": "2026-12-16T02:01:19Z",
    "partidas": {
     "9112668887": 1796091136,
     "9112697209": 1796094311,
@@ -1319,7 +1319,9 @@
   "9146711443": {
    "companheiros": [
     113085950,
-    132831290
+    115067357,
+    132831290,
+    1254464470
    ],
    "inicio": 1797379689
   }
@@ -1360,6 +1362,7 @@
   "112874523": "Kal-El スーパーマン",
   "113085950": "Chinforínfola",
   "114943955": "Billy Russo",
+  "115067357": "Mao Tsé-Tung",
   "115132384": "dvd",
   "115300728": "xrafariax",
   "1161243136": "<HelloWorld/>",
@@ -1571,8 +1574,8 @@
    "inicio": 1797379689,
    "pedido_em": "2026-12-16T01:12:32Z",
    "primeira_vez": "2026-12-16T01:12:31Z",
-   "proxima": "2026-12-16T01:42:31Z",
-   "tentativas": 0
+   "proxima": "2026-12-16T02:16:19Z",
+   "tentativas": 1
   },
   "9146721779": {
    "inicio": 1797380364,
@@ -1583,22 +1586,6 @@
   }
  },
  "rodadas": [
-  {
-   "basicas": 0,
-   "chamadas": 6,
-   "descartadas": [],
-   "faltam": 2,
-   "fim": "fila vazia",
-   "inicio": "2026-12-14T19:41:18Z",
-   "novas": 1,
-   "pedidos": 0,
-   "pendentes": 2,
-   "restante": {
-    "dia": 2994,
-    "minuto": 54
-   },
-   "sobra_do_dia": 2573
-  },
   {
    "basicas": 0,
    "chamadas": 7,
@@ -2350,6 +2337,22 @@
     "minuto": 6
    },
    "sobra_do_dia": 2746
+  },
+  {
+   "basicas": 0,
+   "chamadas": 2,
+   "descartadas": [],
+   "faltam": 7,
+   "fim": "fila vazia",
+   "inicio": "2026-12-16T02:01:18Z",
+   "novas": 0,
+   "pedidos": 0,
+   "pendentes": 7,
+   "restante": {
+    "dia": 2998,
+    "minuto": 58
+   },
+   "sobra_do_dia": 2766
   }
  ],
  "uso": {
@@ -2366,6 +2369,6 @@
   "2026-12-13": 252,
   "2026-12-14": 274,
   "2026-12-15": 244,
-  "2026-12-16": 32
+  "2026-12-16": 34
  }
 }
