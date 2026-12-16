@@ -4,9 +4,9 @@
    "X-Rate-Limit-Remaining-Day": "2999",
    "X-Rate-Limit-Remaining-Minute": "59"
   },
-  "quando": "2026-12-16T12:54:07Z",
+  "quando": "2026-12-16T13:21:24Z",
   "restante": {
-   "dia": 2973,
+   "dia": 2975,
    "minuto": 35
   }
  },
@@ -373,7 +373,7 @@
    "partidas": {}
   },
   "81918076": {
-   "em": "2026-12-16T12:53:58Z",
+   "em": "2026-12-16T13:21:18Z",
    "partidas": {
     "9113937780": 1796177365,
     "9117556694": 1796348341,
@@ -623,15 +623,6 @@
   }
  },
  "lo": {
-  "9092760937": {
-   "companheiros": [
-    105531519,
-    123091832,
-    160752163,
-    457363077
-   ],
-   "inicio": 1794833916
-  },
   "9092986912": {
    "companheiros": [
     86002568,
@@ -1344,7 +1335,6 @@
   "103734718": "POPE LION XIV",
   "1039330621": "Ticuliro",
   "104538589": "KurObi",
-  "105531519": "John 3:16",
   "106645834": "Soneca",
   "107028318": "__TIGRE__",
   "107558490": "silverhawk",
@@ -1373,7 +1363,6 @@
   "1220690919": "Topeti",
   "122371173": "AndzZz",
   "122864512": "Ozne",
-  "123091832": "Romenes",
   "123883251": "Rockletz",
   "124207986": "Rato",
   "124209801": "L3gnar",
@@ -1407,7 +1396,6 @@
   "157412376": "JACK É SAL, SAFADO NÃO ATRAVESSA",
   "159300054": "rod caça rato",
   "16044192": "LaFlamme",
-  "160752163": "SpockJr",
   "161133890": "Capitão",
   "161932096": "Mewtwo",
   "162434015": "Cristóbal De la Fuente",
@@ -1491,7 +1479,6 @@
   "443786016": "Mat",
   "450837749": "M1TICO",
   "457347477": "Spar-Ativ",
-  "457363077": "Lfzz",
   "481741816": "PSG.LGBT | N0GR4D3",
   "485985346": "IDzzz",
   "489510894": "Duarte",
@@ -1550,48 +1537,32 @@
    "inicio": 1797412750,
    "pedido_em": "2026-12-16T12:01:32Z",
    "primeira_vez": "2026-12-16T12:01:31Z",
-   "proxima": "2026-12-16T13:09:01Z",
-   "tentativas": 1
+   "proxima": "2026-12-16T13:36:18Z",
+   "tentativas": 2
   },
   "9147287158": {
    "inicio": 1797414220,
    "pedido_em": null,
    "primeira_vez": "2026-12-16T11:21:20Z",
-   "proxima": "2026-12-16T13:24:02Z",
+   "proxima": "2026-12-16T13:51:19Z",
    "tentativas": 0
   },
   "9147319707": {
    "inicio": 1797415656,
    "pedido_em": "2026-12-16T12:01:36Z",
    "primeira_vez": "2026-12-16T12:01:35Z",
-   "proxima": "2026-12-16T13:09:05Z",
-   "tentativas": 1
+   "proxima": "2026-12-16T13:36:22Z",
+   "tentativas": 2
   },
   "9147321653": {
    "inicio": 1797415749,
    "pedido_em": null,
    "primeira_vez": "2026-12-16T11:21:22Z",
-   "proxima": "2026-12-16T13:24:06Z",
+   "proxima": "2026-12-16T13:51:23Z",
    "tentativas": 0
   }
  },
  "rodadas": [
-  {
-   "basicas": 0,
-   "chamadas": 1,
-   "descartadas": [],
-   "faltam": 2,
-   "fim": "fila vazia",
-   "inicio": "2026-12-15T06:21:15Z",
-   "novas": 0,
-   "pedidos": 0,
-   "pendentes": 2,
-   "restante": {
-    "dia": 2999,
-    "minuto": 59
-   },
-   "sobra_do_dia": 2723
-  },
   {
    "basicas": 0,
    "chamadas": 3,
@@ -2343,6 +2314,22 @@
     "minuto": 35
    },
    "sobra_do_dia": 2662
+  },
+  {
+   "basicas": 0,
+   "chamadas": 7,
+   "descartadas": [],
+   "faltam": 6,
+   "fim": "fila vazia",
+   "inicio": "2026-12-16T13:21:17Z",
+   "novas": 0,
+   "pedidos": 0,
+   "pendentes": 6,
+   "restante": {
+    "dia": 2975,
+    "minuto": 35
+   },
+   "sobra_do_dia": 2655
   }
  ],
  "uso": {
@@ -2359,6 +2346,6 @@
   "2026-12-13": 252,
   "2026-12-14": 274,
   "2026-12-15": 244,
-  "2026-12-16": 138
+  "2026-12-16": 145
  }
 }
