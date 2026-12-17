@@ -1,25 +1,25 @@
 {
- "atualizadoEm": "2026-12-17T03:27:12Z",
+ "atualizadoEm": "2026-12-17T04:49:38Z",
  "desde": "2026-03-31",
- "partidasLidas": 2011,
+ "partidasLidas": 2013,
  "jogadores": {
   "85686824": {
    "nome": "Rannis",
-   "jogos": 34,
-   "vitorias": 10,
-   "winRate": 29
+   "jogos": 36,
+   "vitorias": 12,
+   "winRate": 33
   },
   "86736516": {
    "nome": "Madruga",
-   "jogos": 134,
-   "vitorias": 59,
-   "winRate": 44
+   "jogos": 136,
+   "vitorias": 61,
+   "winRate": 45
   },
   "200957620": {
    "nome": "Danylera",
-   "jogos": 110,
-   "vitorias": 52,
-   "winRate": 47
+   "jogos": 111,
+   "vitorias": 53,
+   "winRate": 48
   }
  },
  "pares": [
@@ -28,9 +28,9 @@
    "b": "200957620",
    "nomeA": "Madruga",
    "nomeB": "Danylera",
-   "jogos": 108,
-   "vitorias": 52,
-   "winRate": 48,
+   "jogos": 109,
+   "vitorias": 53,
+   "winRate": 49,
    "rotas": [
     {
      "posA": 3,
@@ -146,6 +146,15 @@
    ],
    "partidas": [
     {
+     "matchId": 9148998277,
+     "inicio": 1797472690,
+     "venceu": true,
+     "heroiA": 50,
+     "heroiB": 95,
+     "posA": null,
+     "posB": null
+    },
+    {
      "matchId": 9148949715,
      "inicio": 1797469285,
      "venceu": false,
@@ -207,15 +216,6 @@
      "heroiB": 114,
      "posA": 4,
      "posB": 1
-    },
-    {
-     "matchId": 9137619298,
-     "inicio": 1797080079,
-     "venceu": false,
-     "heroiA": 150,
-     "heroiB": 155,
-     "posA": null,
-     "posB": null
     }
    ]
   },
@@ -224,9 +224,9 @@
    "b": "200957620",
    "nomeA": "Rannis",
    "nomeB": "Danylera",
-   "jogos": 8,
-   "vitorias": 3,
-   "winRate": 38,
+   "jogos": 9,
+   "vitorias": 4,
+   "winRate": 44,
    "rotas": [
     {
      "posA": 5,
@@ -256,6 +256,15 @@
     }
    ],
    "partidas": [
+    {
+     "matchId": 9148998277,
+     "inicio": 1797472690,
+     "venceu": true,
+     "heroiA": 104,
+     "heroiB": 95,
+     "posA": null,
+     "posB": null
+    },
     {
      "matchId": 9131295523,
      "inicio": 1796863128,
@@ -318,15 +327,6 @@
      "heroiB": 8,
      "posA": 5,
      "posB": 1
-    },
-    {
-     "matchId": 9060480422,
-     "inicio": 1792882943,
-     "venceu": true,
-     "heroiA": 5,
-     "heroiB": 93,
-     "posA": 5,
-     "posB": 1
     }
    ]
   },
@@ -335,9 +335,9 @@
    "b": "86736516",
    "nomeA": "Rannis",
    "nomeB": "Madruga",
-   "jogos": 32,
-   "vitorias": 10,
-   "winRate": 31,
+   "jogos": 34,
+   "vitorias": 12,
+   "winRate": 35,
    "rotas": [
     {
      "posA": 1,
@@ -410,6 +410,24 @@
    ],
    "partidas": [
     {
+     "matchId": 9149039308,
+     "inicio": 1797475430,
+     "venceu": true,
+     "heroiA": 50,
+     "heroiB": 104,
+     "posA": null,
+     "posB": null
+    },
+    {
+     "matchId": 9148998277,
+     "inicio": 1797472690,
+     "venceu": true,
+     "heroiA": 104,
+     "heroiB": 50,
+     "posA": null,
+     "posB": null
+    },
+    {
      "matchId": 9146721779,
      "inicio": 1797380364,
      "venceu": false,
@@ -462,24 +480,6 @@
      "heroiB": 150,
      "posA": null,
      "posB": null
-    },
-    {
-     "matchId": 9131243041,
-     "inicio": 1796860138,
-     "venceu": false,
-     "heroiA": 64,
-     "heroiB": 13,
-     "posA": 5,
-     "posB": 2
-    },
-    {
-     "matchId": 9131071432,
-     "inicio": 1796850178,
-     "venceu": true,
-     "heroiA": 104,
-     "heroiB": 5,
-     "posA": null,
-     "posB": null
     }
    ]
   }
@@ -495,8 +495,8 @@
     "85686824": [
      {
       "heroi": 104,
-      "jogos": 1,
-      "vitorias": 1,
+      "jogos": 2,
+      "vitorias": 2,
       "winRate": 100
      },
      {
@@ -546,16 +546,16 @@
       "winRate": 100
      },
      {
-      "heroi": 8,
+      "heroi": 95,
       "jogos": 1,
-      "vitorias": 0,
-      "winRate": 0
+      "vitorias": 1,
+      "winRate": 100
      }
     ]
    },
-   "jogos": 6,
-   "vitorias": 3,
-   "winRate": 50,
+   "jogos": 7,
+   "vitorias": 4,
+   "winRate": 57,
    "formacoes": [
     {
      "posicoes": {
@@ -569,6 +569,25 @@
     }
    ],
    "partidas": [
+    {
+     "matchId": 9148998277,
+     "inicio": 1797472690,
+     "venceu": true,
+     "herois": {
+      "85686824": {
+       "heroi": 104,
+       "pos": null
+      },
+      "86736516": {
+       "heroi": 50,
+       "pos": null
+      },
+      "200957620": {
+       "heroi": 95,
+       "pos": null
+      }
+     }
+    },
     {
      "matchId": 9131295523,
      "inicio": 1796863128,
@@ -1073,6 +1092,12 @@
     "vitorias": 2
    },
    {
+    "heroi": 50,
+    "pos": 0,
+    "jogos": 2,
+    "vitorias": 2
+   },
+   {
     "heroi": 129,
     "pos": 3,
     "jogos": 2,
@@ -1199,7 +1224,7 @@
     "vitorias": 1
    },
    {
-    "heroi": 50,
+    "heroi": 104,
     "pos": 0,
     "jogos": 1,
     "vitorias": 1
@@ -1429,6 +1454,12 @@
     "vitorias": 3
    },
    {
+    "heroi": 95,
+    "pos": 0,
+    "jogos": 7,
+    "vitorias": 6
+   },
+   {
     "heroi": 32,
     "pos": 1,
     "jogos": 7,
@@ -1443,12 +1474,6 @@
    {
     "heroi": 36,
     "pos": 3,
-    "jogos": 6,
-    "vitorias": 5
-   },
-   {
-    "heroi": 95,
-    "pos": 0,
     "jogos": 6,
     "vitorias": 5
    },
@@ -1697,8 +1722,8 @@
    {
     "heroi": 104,
     "pos": 0,
-    "jogos": 7,
-    "vitorias": 4
+    "jogos": 8,
+    "vitorias": 5
    },
    {
     "heroi": 54,
@@ -1735,6 +1760,12 @@
     "pos": 1,
     "jogos": 2,
     "vitorias": 0
+   },
+   {
+    "heroi": 50,
+    "pos": 0,
+    "jogos": 1,
+    "vitorias": 1
    },
    {
     "heroi": 27,
@@ -17620,6 +17651,57 @@
      3,
      1,
      0
+    ]
+   ]
+  },
+  {
+   "id": 9148998277,
+   "t": 1797472690,
+   "v": 1,
+   "r": 0,
+   "j": [
+    [
+     "200957620",
+     95,
+     0,
+     null,
+     null
+    ],
+    [
+     "85686824",
+     104,
+     0,
+     null,
+     null
+    ],
+    [
+     "86736516",
+     50,
+     0,
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "id": 9149039308,
+   "t": 1797475430,
+   "v": 1,
+   "r": 0,
+   "j": [
+    [
+     "86736516",
+     104,
+     0,
+     null,
+     null
+    ],
+    [
+     "85686824",
+     50,
+     0,
+     null,
+     null
     ]
    ]
   }
