@@ -1,7 +1,7 @@
 {
- "atualizadoEm": "2026-12-17T16:34:59Z",
+ "atualizadoEm": "2026-12-17T17:22:56Z",
  "desde": "2026-03-31",
- "partidasLidas": 2028,
+ "partidasLidas": 2030,
  "jogadores": {
   "85686824": {
    "nome": "Rannis",
@@ -11,14 +11,14 @@
   },
   "86736516": {
    "nome": "Madruga",
-   "jogos": 138,
-   "vitorias": 61,
-   "winRate": 44
+   "jogos": 139,
+   "vitorias": 62,
+   "winRate": 45
   },
   "200957620": {
    "nome": "Danylera",
-   "jogos": 113,
-   "vitorias": 53,
+   "jogos": 114,
+   "vitorias": 54,
    "winRate": 47
   }
  },
@@ -28,8 +28,8 @@
    "b": "200957620",
    "nomeA": "Madruga",
    "nomeB": "Danylera",
-   "jogos": 111,
-   "vitorias": 53,
+   "jogos": 112,
+   "vitorias": 54,
    "winRate": 48,
    "rotas": [
     {
@@ -146,6 +146,15 @@
    ],
    "partidas": [
     {
+     "matchId": 9150206419,
+     "inicio": 1797522512,
+     "venceu": true,
+     "heroiA": 40,
+     "heroiB": 104,
+     "posA": null,
+     "posB": null
+    },
+    {
      "matchId": 9150169918,
      "inicio": 1797521617,
      "venceu": false,
@@ -204,15 +213,6 @@
      "inicio": 1797192277,
      "venceu": false,
      "heroiA": 19,
-     "heroiB": 114,
-     "posA": 5,
-     "posB": 1
-    },
-    {
-     "matchId": 9141646731,
-     "inicio": 1797189372,
-     "venceu": false,
-     "heroiA": 14,
      "heroiB": 114,
      "posA": 5,
      "posB": 1
@@ -1020,6 +1020,12 @@
     "vitorias": 2
    },
    {
+    "heroi": 40,
+    "pos": 0,
+    "jogos": 3,
+    "vitorias": 2
+   },
+   {
     "heroi": 137,
     "pos": 3,
     "jogos": 3,
@@ -1134,12 +1140,6 @@
     "vitorias": 1
    },
    {
-    "heroi": 40,
-    "pos": 0,
-    "jogos": 2,
-    "vitorias": 1
-   },
-   {
     "heroi": 150,
     "pos": 4,
     "jogos": 2,
@@ -1225,6 +1225,12 @@
    },
    {
     "heroi": 104,
+    "pos": 0,
+    "jogos": 1,
+    "vitorias": 1
+   },
+   {
+    "heroi": 21,
     "pos": 0,
     "jogos": 1,
     "vitorias": 1
@@ -1508,6 +1514,12 @@
     "vitorias": 1
    },
    {
+    "heroi": 104,
+    "pos": 0,
+    "jogos": 4,
+    "vitorias": 1
+   },
+   {
     "heroi": 135,
     "pos": 3,
     "jogos": 3,
@@ -1530,12 +1542,6 @@
     "pos": 1,
     "jogos": 3,
     "vitorias": 2
-   },
-   {
-    "heroi": 104,
-    "pos": 0,
-    "jogos": 3,
-    "vitorias": 0
    },
    {
     "heroi": 25,
@@ -1895,6 +1901,10 @@
   "20": [
    "vengefulspirit",
    "Vengeful Spirit"
+  ],
+  "21": [
+   "windrunner",
+   "Windranger"
   ],
   "22": [
    "zuus",
@@ -17781,6 +17791,21 @@
    ]
   },
   {
+   "id": 9150038301,
+   "t": 1797518475,
+   "v": 1,
+   "r": 0,
+   "j": [
+    [
+     "86736516",
+     21,
+     0,
+     null,
+     null
+    ]
+   ]
+  },
+  {
    "id": 9150144926,
    "t": 1797521004,
    "v": 0,
@@ -17806,6 +17831,28 @@
    "id": 9150169918,
    "t": 1797521617,
    "v": 0,
+   "r": 0,
+   "j": [
+    [
+     "86736516",
+     40,
+     0,
+     null,
+     null
+    ],
+    [
+     "200957620",
+     104,
+     0,
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "id": 9150206419,
+   "t": 1797522512,
+   "v": 1,
    "r": 0,
    "j": [
     [
