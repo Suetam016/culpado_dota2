@@ -1,13 +1,13 @@
 {
  "cota": {
   "cabecalhos_primeira_resposta": {
-   "X-Rate-Limit-Remaining-Day": "2997",
+   "X-Rate-Limit-Remaining-Day": "48",
    "X-Rate-Limit-Remaining-Minute": "59"
   },
-  "quando": "2026-12-17T17:21:36Z",
+  "quando": "2026-12-17T17:41:22Z",
   "restante": {
-   "dia": 2560,
-   "minuto": 6
+   "dia": 48,
+   "minuto": 59
   }
  },
  "desistencias": {
@@ -396,7 +396,7 @@
    "partidas": {}
   },
   "81918076": {
-   "em": "2026-12-17T17:09:06Z",
+   "em": "2026-12-17T17:41:22Z",
    "partidas": {
     "9117556694": 1796348341,
     "9117629228": 1796352780,
@@ -1509,6 +1509,11 @@
   "96286191": "charlinho",
   "96648150": "Kaienshin"
  },
+ "parada_reserva": {
+  "dia": "2026-12-17",
+  "quando": "2026-12-17T17:41:22Z",
+  "restante": 48
+ },
  "pendentes": {
   "9143518062": {
    "inicio": 1797263234,
@@ -1764,22 +1769,6 @@
   }
  },
  "rodadas": [
-  {
-   "basicas": 0,
-   "chamadas": 7,
-   "descartadas": [],
-   "faltam": 6,
-   "fim": "fila vazia",
-   "inicio": "2026-12-16T13:21:17Z",
-   "novas": 0,
-   "pedidos": 0,
-   "pendentes": 6,
-   "restante": {
-    "dia": 2975,
-    "minuto": 35
-   },
-   "sobra_do_dia": 2655
-  },
   {
    "basicas": 0,
    "chamadas": 13,
@@ -2531,6 +2520,22 @@
     "minuto": 6
    },
    "sobra_do_dia": 1034
+  },
+  {
+   "basicas": 0,
+   "chamadas": 1,
+   "descartadas": [],
+   "faltam": 36,
+   "fim": "reserva atingida: restante do dia no OpenDota = 48 (reserva 200)",
+   "inicio": "2026-12-17T17:41:22Z",
+   "novas": 0,
+   "pedidos": 0,
+   "pendentes": 36,
+   "restante": {
+    "dia": 48,
+    "minuto": 59
+   },
+   "sobra_do_dia": 0
   }
  ],
  "uso": {
@@ -2547,6 +2552,6 @@
   "2026-12-14": 274,
   "2026-12-15": 244,
   "2026-12-16": 443,
-  "2026-12-17": 1766
+  "2026-12-17": 1767
  }
 }
