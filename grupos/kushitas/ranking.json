@@ -1,16 +1,16 @@
 {
-  "atualizadoEm": "2026-12-18T02:37:16.472Z",
-  "semAnalise": 34,
+  "atualizadoEm": "2026-12-18T03:55:58.815Z",
+  "semAnalise": 32,
   "ranking": [
     {
       "accountId": "86736516",
       "nome": "Madruga",
       "culpados": 175,
-      "craques": 84,
+      "craques": 85,
       "partidas": 715,
       "vitorias": 328,
       "winRate": 46,
-      "streak": "culpado",
+      "streak": null,
       "mmrGanho": 7650,
       "mmrPerdido": 8200
     },
@@ -30,7 +30,7 @@
       "accountId": "85686824",
       "nome": "Rannis",
       "culpados": 8,
-      "craques": 7,
+      "craques": 8,
       "partidas": 53,
       "vitorias": 20,
       "winRate": 38,
@@ -618,14 +618,13 @@
       {
         "matchId": 9151087000,
         "lado": "radiant",
-        "tipo": "vitoria",
+        "tipo": "craque",
         "inicio": 1797553634,
         "comStack": true,
         "ranqueada": true,
         "heroi": 67,
-        "culpa": null,
-        "merito": null,
-        "provisoria": true
+        "culpa": 0.057,
+        "merito": 0.368
       }
     ],
     "86736516": [
@@ -8491,14 +8490,13 @@
       {
         "matchId": 9151016388,
         "lado": "radiant",
-        "tipo": "vitoria",
+        "tipo": "craque",
         "inicio": 1797549004,
         "comStack": false,
         "ranqueada": true,
         "heroi": 43,
-        "culpa": null,
-        "merito": null,
-        "provisoria": true
+        "culpa": 0.147,
+        "merito": 0.303
       },
       {
         "matchId": 9151087000,
@@ -8508,9 +8506,8 @@
         "comStack": true,
         "ranqueada": true,
         "heroi": 150,
-        "culpa": null,
-        "merito": null,
-        "provisoria": true
+        "culpa": 0.354,
+        "merito": 0.111
       }
     ],
     "200957620": [
