@@ -1,17 +1,17 @@
 {
- "atualizadoEm": "2026-12-18T03:56:07Z",
+ "atualizadoEm": "2026-12-18T05:18:30Z",
  "desde": "2026-03-31",
- "partidasLidas": 2038,
+ "partidasLidas": 2039,
  "jogadores": {
   "85686824": {
    "nome": "Rannis",
-   "jogos": 37,
+   "jogos": 38,
    "vitorias": 13,
-   "winRate": 35
+   "winRate": 34
   },
   "86736516": {
    "nome": "Madruga",
-   "jogos": 140,
+   "jogos": 141,
    "vitorias": 63,
    "winRate": 45
   },
@@ -335,9 +335,9 @@
    "b": "86736516",
    "nomeA": "Rannis",
    "nomeB": "Madruga",
-   "jogos": 35,
+   "jogos": 36,
    "vitorias": 13,
-   "winRate": 37,
+   "winRate": 36,
    "rotas": [
     {
      "posA": 1,
@@ -410,6 +410,15 @@
    ],
    "partidas": [
     {
+     "matchId": 9151150285,
+     "inicio": 1797558144,
+     "venceu": false,
+     "heroiA": 67,
+     "heroiB": 150,
+     "posA": null,
+     "posB": null
+    },
+    {
      "matchId": 9151087000,
      "inicio": 1797553634,
      "venceu": true,
@@ -469,15 +478,6 @@
      "venceu": false,
      "heroiA": 104,
      "heroiB": 5,
-     "posA": null,
-     "posB": null
-    },
-    {
-     "matchId": 9133958650,
-     "inicio": 1796954338,
-     "venceu": false,
-     "heroiA": 104,
-     "heroiB": 74,
      "posA": null,
      "posB": null
     }
@@ -786,6 +786,12 @@
     "vitorias": 6
    },
    {
+    "heroi": 150,
+    "pos": 0,
+    "jogos": 13,
+    "vitorias": 3
+   },
+   {
     "heroi": 14,
     "pos": 2,
     "jogos": 12,
@@ -802,12 +808,6 @@
     "pos": 3,
     "jogos": 12,
     "vitorias": 5
-   },
-   {
-    "heroi": 150,
-    "pos": 0,
-    "jogos": 12,
-    "vitorias": 3
    },
    {
     "heroi": 7,
@@ -1853,6 +1853,12 @@
    },
    {
     "heroi": 25,
+    "pos": 0,
+    "jogos": 1,
+    "vitorias": 0
+   },
+   {
+    "heroi": 67,
     "pos": 0,
     "jogos": 1,
     "vitorias": 0
@@ -18017,6 +18023,28 @@
      1,
      1,
      1
+    ]
+   ]
+  },
+  {
+   "id": 9151150285,
+   "t": 1797558144,
+   "v": 0,
+   "r": 1,
+   "j": [
+    [
+     "86736516",
+     150,
+     0,
+     null,
+     null
+    ],
+    [
+     "85686824",
+     67,
+     0,
+     null,
+     null
     ]
    ]
   }
