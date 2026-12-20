@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-20T00:46:24.033Z",
-  "semAnalise": 30,
+  "atualizadoEm": "2026-12-20T01:17:23.606Z",
+  "semAnalise": 26,
   "ranking": [
     {
       "accountId": "1000265186",
@@ -30,7 +30,7 @@
       "accountId": "81918076",
       "nome": "Suéter",
       "culpados": 25,
-      "craques": 24,
+      "craques": 25,
       "partidas": 350,
       "vitorias": 176,
       "winRate": 50,
@@ -91,8 +91,8 @@
       "nome": "Conhecido do Baia",
       "culpados": 11,
       "craques": 9,
-      "partidas": 169,
-      "vitorias": 77,
+      "partidas": 172,
+      "vitorias": 79,
       "winRate": 46,
       "streak": null,
       "mmrGanho": 1700,
@@ -5812,45 +5812,41 @@
         "comStack": false,
         "ranqueada": false,
         "heroi": 13,
-        "culpa": null,
-        "merito": null,
-        "provisoria": true
+        "culpa": 0.105,
+        "merito": 0.125
       },
       {
         "matchId": 9155490327,
         "lado": "dire",
         "tipo": "derrota",
         "inicio": 1797709881,
-        "comStack": false,
+        "comStack": true,
         "ranqueada": false,
         "heroi": 108,
-        "culpa": null,
-        "merito": null,
-        "provisoria": true
+        "culpa": 0.155,
+        "merito": 0.368
       },
       {
         "matchId": 9155647925,
         "lado": "dire",
         "tipo": "vitoria",
         "inicio": 1797714457,
-        "comStack": false,
+        "comStack": true,
         "ranqueada": false,
         "heroi": 49,
-        "culpa": null,
-        "merito": null,
-        "provisoria": true
+        "culpa": 0.051,
+        "merito": 0.215
       },
       {
         "matchId": 9155757246,
         "lado": "dire",
-        "tipo": "vitoria",
+        "tipo": "craque",
         "inicio": 1797718257,
-        "comStack": false,
+        "comStack": true,
         "ranqueada": false,
         "heroi": 14,
-        "culpa": null,
-        "merito": null,
-        "provisoria": true
+        "culpa": 0.139,
+        "merito": 0.272
       }
     ],
     "83300280": [
@@ -20982,6 +20978,39 @@
         "heroi": 54,
         "culpa": 0.194,
         "merito": 0.117
+      },
+      {
+        "matchId": 9155490327,
+        "lado": "dire",
+        "tipo": "derrota",
+        "inicio": 1797709881,
+        "comStack": true,
+        "ranqueada": false,
+        "heroi": 71,
+        "culpa": 0.168,
+        "merito": 0.148
+      },
+      {
+        "matchId": 9155647925,
+        "lado": "dire",
+        "tipo": "vitoria",
+        "inicio": 1797714457,
+        "comStack": true,
+        "ranqueada": false,
+        "heroi": 31,
+        "culpa": 0.156,
+        "merito": 0.219
+      },
+      {
+        "matchId": 9155757246,
+        "lado": "dire",
+        "tipo": "vitoria",
+        "inicio": 1797718257,
+        "comStack": true,
+        "ranqueada": false,
+        "heroi": 8,
+        "culpa": 0.243,
+        "merito": 0.152
       }
     ]
   },
