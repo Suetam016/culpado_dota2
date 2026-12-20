@@ -1,14 +1,10 @@
 {
  "cota": {
   "cabecalhos_primeira_resposta": {
-   "X-Rate-Limit-Remaining-Day": "2999",
-   "X-Rate-Limit-Remaining-Minute": "59"
+   "Retry-After": "120"
   },
-  "quando": "2026-12-20T09:16:09Z",
-  "restante": {
-   "dia": 2486,
-   "minuto": 39
-  }
+  "quando": "2026-12-20T09:42:11Z",
+  "restante": {}
  },
  "desistencias": {
   "9096462755": {
@@ -227,24 +223,40 @@
    "inicio": 1797504106,
    "motivo": "HTTP 522 (OpenDota fora do ar: não conta para descarte)",
    "n": 0,
-   "proxima": "2026-12-20T08:51:48Z",
-   "quando": "2026-12-20T08:21:48Z",
-   "t": 1
+   "proxima": "2026-12-20T10:42:02Z",
+   "quando": "2026-12-20T09:42:02Z",
+   "t": 2
   },
   "9149564610": {
    "inicio": 1797505015,
    "motivo": "HTTP 521 (OpenDota fora do ar: não conta para descarte)",
    "n": 0,
-   "proxima": "2026-12-20T08:51:48Z",
-   "quando": "2026-12-20T08:21:48Z",
-   "t": 1
+   "proxima": "2026-12-20T10:42:05Z",
+   "quando": "2026-12-20T09:42:05Z",
+   "t": 2
   },
   "9149818374": {
    "inicio": 1797512945,
    "motivo": "HTTP 521 (OpenDota fora do ar: não conta para descarte)",
    "n": 0,
-   "proxima": "2026-12-20T08:51:49Z",
-   "quando": "2026-12-20T08:21:49Z",
+   "proxima": "2026-12-20T10:42:10Z",
+   "quando": "2026-12-20T09:42:10Z",
+   "t": 2
+  },
+  "9149928038": {
+   "inicio": 1797515792,
+   "motivo": "HTTP 521 (OpenDota fora do ar: não conta para descarte)",
+   "n": 0,
+   "proxima": "2026-12-20T10:12:10Z",
+   "quando": "2026-12-20T09:42:10Z",
+   "t": 1
+  },
+  "9150000588": {
+   "inicio": 1797517564,
+   "motivo": "HTTP 521 (OpenDota fora do ar: não conta para descarte)",
+   "n": 0,
+   "proxima": "2026-12-20T10:12:11Z",
+   "quando": "2026-12-20T09:42:11Z",
    "t": 1
   },
   "9150038301": {
@@ -2058,22 +2070,6 @@
  "rodadas": [
   {
    "basicas": 0,
-   "chamadas": 106,
-   "descartadas": [],
-   "faltam": 47,
-   "fim": "fila vazia",
-   "inicio": "2026-12-19T08:30:35Z",
-   "novas": 0,
-   "pedidos": 0,
-   "pendentes": 47,
-   "restante": {
-    "dia": 2371,
-    "minuto": 39
-   },
-   "sobra_do_dia": 447
-  },
-  {
-   "basicas": 0,
    "chamadas": 103,
    "descartadas": [],
    "faltam": 47,
@@ -2747,6 +2743,19 @@
     "minuto": 39
    },
    "sobra_do_dia": 1054
+  },
+  {
+   "basicas": 0,
+   "chamadas": 6,
+   "descartadas": [],
+   "faltam": 41,
+   "fim": "OpenDota com erro em 5 chamadas seguidas (fora do ar?)",
+   "inicio": "2026-12-20T09:41:23Z",
+   "novas": 0,
+   "pedidos": 0,
+   "pendentes": 41,
+   "restante": {},
+   "sobra_do_dia": 1048
   }
  ],
  "uso": {
@@ -2763,6 +2772,6 @@
   "2026-12-17": 1767,
   "2026-12-18": 2800,
   "2026-12-19": 2800,
-  "2026-12-20": 1746
+  "2026-12-20": 1752
  }
 }
