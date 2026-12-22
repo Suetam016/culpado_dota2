@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-22T04:21:26.853Z",
-  "semAnalise": 56,
+  "atualizadoEm": "2026-12-22T05:03:45.138Z",
+  "semAnalise": 57,
   "ranking": [
     {
       "accountId": "1000265186",
@@ -19,23 +19,23 @@
       "nome": "[Pau]DeCamelo",
       "culpados": 52,
       "craques": 46,
-      "partidas": 455,
-      "vitorias": 205,
+      "partidas": 457,
+      "vitorias": 206,
       "winRate": 45,
       "streak": "culpado",
-      "mmrGanho": 4225,
+      "mmrGanho": 4250,
       "mmrPerdido": 4950
     },
     {
       "accountId": "81918076",
       "nome": "Suéter",
       "culpados": 25,
-      "craques": 25,
-      "partidas": 353,
-      "vitorias": 176,
+      "craques": 26,
+      "partidas": 354,
+      "vitorias": 177,
       "winRate": 50,
-      "streak": null,
-      "mmrGanho": 3875,
+      "streak": "craque",
+      "mmrGanho": 3900,
       "mmrPerdido": 3875
     },
     {
@@ -91,11 +91,11 @@
       "nome": "Conhecido do Baia",
       "culpados": 11,
       "craques": 9,
-      "partidas": 168,
-      "vitorias": 75,
+      "partidas": 169,
+      "vitorias": 76,
       "winRate": 45,
       "streak": null,
-      "mmrGanho": 1700,
+      "mmrGanho": 1725,
       "mmrPerdido": 2150
     },
     {
@@ -5865,11 +5865,22 @@
       {
         "matchId": 9160670843,
         "lado": "dire",
-        "tipo": "vitoria",
+        "tipo": "craque",
         "inicio": 1797906910,
         "comStack": true,
         "ranqueada": true,
         "heroi": 107,
+        "culpa": 0.144,
+        "merito": 0.279
+      },
+      {
+        "matchId": 9160718328,
+        "lado": "dire",
+        "tipo": "vitoria",
+        "inicio": 1797910119,
+        "comStack": true,
+        "ranqueada": true,
+        "heroi": 150,
         "culpa": null,
         "merito": null,
         "provisoria": true
@@ -15255,6 +15266,18 @@
         "provisoria": true
       },
       {
+        "matchId": 9160640586,
+        "lado": "radiant",
+        "tipo": "derrota",
+        "inicio": 1797904794,
+        "comStack": false,
+        "ranqueada": false,
+        "heroi": 90,
+        "culpa": null,
+        "merito": null,
+        "provisoria": true
+      },
+      {
         "matchId": 9160670843,
         "lado": "dire",
         "tipo": "vitoria",
@@ -15262,6 +15285,17 @@
         "comStack": true,
         "ranqueada": true,
         "heroi": 95,
+        "culpa": 0.189,
+        "merito": 0.222
+      },
+      {
+        "matchId": 9160718328,
+        "lado": "dire",
+        "tipo": "vitoria",
+        "inicio": 1797910119,
+        "comStack": true,
+        "ranqueada": true,
+        "heroi": 75,
         "culpa": null,
         "merito": null,
         "provisoria": true
@@ -21207,6 +21241,17 @@
         "comStack": true,
         "ranqueada": true,
         "heroi": 30,
+        "culpa": 0.288,
+        "merito": 0.222
+      },
+      {
+        "matchId": 9160718328,
+        "lado": "dire",
+        "tipo": "vitoria",
+        "inicio": 1797910119,
+        "comStack": true,
+        "ranqueada": true,
+        "heroi": 45,
         "culpa": null,
         "merito": null,
         "provisoria": true
