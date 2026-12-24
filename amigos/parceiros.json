@@ -1,7 +1,7 @@
 {
- "atualizadoEm": "2026-12-24T05:56:50Z",
+ "atualizadoEm": "2026-12-24T06:35:59Z",
  "desde": "2026-03-07",
- "partidasLidas": 2190,
+ "partidasLidas": 2191,
  "jogadores": {
   "1000265186": {
    "nome": "gustavoDotinhaPro",
@@ -11,15 +11,15 @@
   },
   "1254464470": {
    "nome": "Conhecido do Baia",
-   "jogos": 182,
-   "vitorias": 85,
+   "jogos": 183,
+   "vitorias": 86,
    "winRate": 47
   },
   "81918076": {
    "nome": "Suéter",
-   "jogos": 335,
-   "vitorias": 169,
-   "winRate": 50
+   "jogos": 336,
+   "vitorias": 170,
+   "winRate": 51
   },
   "241782761": {
    "nome": "[Pau]DeCamelo",
@@ -2112,8 +2112,8 @@
    "b": "1254464470",
    "nomeA": "Suéter",
    "nomeB": "Conhecido do Baia",
-   "jogos": 144,
-   "vitorias": 69,
+   "jogos": 145,
+   "vitorias": 70,
    "winRate": 48,
    "rotas": [
     {
@@ -2179,9 +2179,9 @@
     {
      "heroiA": 107,
      "heroiB": 30,
-     "jogos": 19,
-     "vitorias": 14,
-     "winRate": 74
+     "jogos": 20,
+     "vitorias": 15,
+     "winRate": 75
     },
     {
      "heroiA": 87,
@@ -2222,6 +2222,15 @@
     }
    ],
    "partidas": [
+    {
+     "matchId": 9164993596,
+     "inicio": 1798088978,
+     "venceu": true,
+     "heroiA": 107,
+     "heroiB": 30,
+     "posA": null,
+     "posB": null
+    },
     {
      "matchId": 9164926736,
      "inicio": 1798084672,
@@ -2279,15 +2288,6 @@
     {
      "matchId": 9164133513,
      "inicio": 1798046986,
-     "venceu": true,
-     "heroiA": 107,
-     "heroiB": 45,
-     "posA": 2,
-     "posB": 4
-    },
-    {
-     "matchId": 9164018300,
-     "inicio": 1798043757,
      "venceu": true,
      "heroiA": 107,
      "heroiB": 45,
@@ -19741,6 +19741,12 @@
     "vitorias": 1
    },
    {
+    "heroi": 30,
+    "pos": 0,
+    "jogos": 1,
+    "vitorias": 1
+   },
+   {
     "heroi": 16,
     "pos": 5,
     "jogos": 1,
@@ -19895,8 +19901,8 @@
    {
     "heroi": 107,
     "pos": 0,
-    "jogos": 3,
-    "vitorias": 2
+    "jogos": 4,
+    "vitorias": 3
    },
    {
     "heroi": 150,
@@ -43893,6 +43899,28 @@
      1
     ]
    ]
+  },
+  {
+   "id": 9164993596,
+   "t": 1798088978,
+   "v": 1,
+   "r": 1,
+   "j": [
+    [
+     "1254464470",
+     30,
+     0,
+     null,
+     null
+    ],
+    [
+     "81918076",
+     107,
+     0,
+     null,
+     null
+    ]
+   ]
   }
  ],
  "medalhas": {
@@ -43900,7 +43928,7 @@
   "1000265186": 62,
   "111257540": 44,
   "1254464470": 52,
-  "81918076": 61,
+  "81918076": 62,
   "77621319": 42,
   "26668150": 52,
   "96286191": 43,
