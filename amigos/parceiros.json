@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-24T05:18:35Z",
+ "atualizadoEm": "2026-12-24T05:56:50Z",
  "desde": "2026-03-07",
  "partidasLidas": 2190,
  "jogadores": {
@@ -2138,18 +2138,18 @@
      "winRate": 54
     },
     {
+     "posA": 2,
+     "posB": 5,
+     "jogos": 32,
+     "vitorias": 16,
+     "winRate": 50
+    },
+    {
      "posA": 1,
      "posB": 5,
      "jogos": 2,
      "vitorias": 1,
      "winRate": 50
-    },
-    {
-     "posA": 2,
-     "posB": 5,
-     "jogos": 31,
-     "vitorias": 15,
-     "winRate": 48
     }
    ],
    "rotasPiores": [
@@ -2228,8 +2228,8 @@
      "venceu": true,
      "heroiA": 108,
      "heroiB": 72,
-     "posA": null,
-     "posB": null
+     "posA": 3,
+     "posB": 5
     },
     {
      "matchId": 9164883374,
@@ -2237,8 +2237,8 @@
      "venceu": true,
      "heroiA": 107,
      "heroiB": 30,
-     "posA": null,
-     "posB": null
+     "posA": 2,
+     "posB": 5
     },
     {
      "matchId": 9164848014,
@@ -19605,8 +19605,8 @@
    {
     "heroi": 30,
     "pos": 5,
-    "jogos": 12,
-    "vitorias": 9
+    "jogos": 13,
+    "vitorias": 10
    },
    {
     "heroi": 30,
@@ -19735,14 +19735,8 @@
     "vitorias": 1
    },
    {
-    "heroi": 30,
-    "pos": 0,
-    "jogos": 1,
-    "vitorias": 1
-   },
-   {
     "heroi": 72,
-    "pos": 0,
+    "pos": 5,
     "jogos": 1,
     "vitorias": 1
    },
@@ -19835,8 +19829,8 @@
    {
     "heroi": 107,
     "pos": 2,
-    "jogos": 132,
-    "vitorias": 73
+    "jogos": 133,
+    "vitorias": 74
    },
    {
     "heroi": 107,
@@ -19869,16 +19863,16 @@
     "vitorias": 8
    },
    {
+    "heroi": 108,
+    "pos": 3,
+    "jogos": 10,
+    "vitorias": 6
+   },
+   {
     "heroi": 76,
     "pos": 2,
     "jogos": 9,
     "vitorias": 6
-   },
-   {
-    "heroi": 108,
-    "pos": 3,
-    "jogos": 9,
-    "vitorias": 5
    },
    {
     "heroi": 86,
@@ -19901,8 +19895,8 @@
    {
     "heroi": 107,
     "pos": 0,
-    "jogos": 4,
-    "vitorias": 3
+    "jogos": 3,
+    "vitorias": 2
    },
    {
     "heroi": 150,
@@ -20039,12 +20033,6 @@
    {
     "heroi": 14,
     "pos": 2,
-    "jogos": 1,
-    "vitorias": 1
-   },
-   {
-    "heroi": 108,
-    "pos": 0,
     "jogos": 1,
     "vitorias": 1
    },
@@ -43871,16 +43859,16 @@
     [
      "1254464470",
      30,
-     0,
-     null,
-     null
+     5,
+     3,
+     -1
     ],
     [
      "81918076",
      107,
-     0,
-     null,
-     null
+     2,
+     2,
+     -1
     ]
    ]
   },
@@ -43893,16 +43881,16 @@
     [
      "1254464470",
      72,
-     0,
-     null,
-     null
+     5,
+     1,
+     1
     ],
     [
      "81918076",
      108,
-     0,
-     null,
-     null
+     3,
+     3,
+     1
     ]
    ]
   }
