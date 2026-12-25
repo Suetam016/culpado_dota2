@@ -1,7 +1,7 @@
 {
- "atualizadoEm": "2026-12-25T20:10:35Z",
+ "atualizadoEm": "2026-12-25T23:52:28Z",
  "desde": "2026-03-07",
- "partidasLidas": 2223,
+ "partidasLidas": 2224,
  "jogadores": {
   "1000265186": {
    "nome": "gustavoDotinhaPro",
@@ -11,15 +11,15 @@
   },
   "1254464470": {
    "nome": "Conhecido do Baia",
-   "jogos": 186,
-   "vitorias": 87,
+   "jogos": 187,
+   "vitorias": 88,
    "winRate": 47
   },
   "81918076": {
    "nome": "Suéter",
-   "jogos": 339,
-   "vitorias": 171,
-   "winRate": 50
+   "jogos": 340,
+   "vitorias": 172,
+   "winRate": 51
   },
   "241782761": {
    "nome": "[Pau]DeCamelo",
@@ -2112,8 +2112,8 @@
    "b": "1254464470",
    "nomeA": "Suéter",
    "nomeB": "Conhecido do Baia",
-   "jogos": 148,
-   "vitorias": 71,
+   "jogos": 149,
+   "vitorias": 72,
    "winRate": 48,
    "rotas": [
     {
@@ -2179,9 +2179,9 @@
     {
      "heroiA": 107,
      "heroiB": 30,
-     "jogos": 20,
-     "vitorias": 15,
-     "winRate": 75
+     "jogos": 21,
+     "vitorias": 16,
+     "winRate": 76
     },
     {
      "heroiA": 87,
@@ -2222,6 +2222,15 @@
     }
    ],
    "partidas": [
+    {
+     "matchId": 9168938850,
+     "inicio": 1798238958,
+     "venceu": true,
+     "heroiA": 107,
+     "heroiB": 30,
+     "posA": null,
+     "posB": null
+    },
     {
      "matchId": 9167257538,
      "inicio": 1798186738,
@@ -2284,15 +2293,6 @@
      "heroiB": 64,
      "posA": 2,
      "posB": 5
-    },
-    {
-     "matchId": 9164575342,
-     "inicio": 1798061983,
-     "venceu": true,
-     "heroiA": 107,
-     "heroiB": 123,
-     "posA": 2,
-     "posB": 4
     }
    ]
   },
@@ -19747,6 +19747,12 @@
     "vitorias": 1
    },
    {
+    "heroi": 30,
+    "pos": 0,
+    "jogos": 1,
+    "vitorias": 1
+   },
+   {
     "heroi": 16,
     "pos": 5,
     "jogos": 1,
@@ -19901,8 +19907,8 @@
    {
     "heroi": 107,
     "pos": 0,
-    "jogos": 3,
-    "vitorias": 2
+    "jogos": 4,
+    "vitorias": 3
    },
    {
     "heroi": 150,
@@ -44060,6 +44066,28 @@
      3,
      3,
      0
+    ]
+   ]
+  },
+  {
+   "id": 9168938850,
+   "t": 1798238958,
+   "v": 1,
+   "r": 1,
+   "j": [
+    [
+     "1254464470",
+     30,
+     0,
+     null,
+     null
+    ],
+    [
+     "81918076",
+     107,
+     0,
+     null,
+     null
     ]
    ]
   }
