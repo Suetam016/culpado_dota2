@@ -1,18 +1,18 @@
 {
-  "atualizadoEm": "2026-12-25T12:33:58.474Z",
+  "atualizadoEm": "2026-12-25T13:11:35.494Z",
   "semAnalise": 84,
   "ranking": [
     {
       "accountId": "86736516",
       "nome": "Madruga",
       "culpados": 186,
-      "craques": 86,
-      "partidas": 753,
+      "craques": 87,
+      "partidas": 754,
       "vitorias": 349,
       "winRate": 46,
-      "streak": "culpado",
+      "streak": null,
       "mmrGanho": 8125,
-      "mmrPerdido": 8700
+      "mmrPerdido": 8725
     },
     {
       "accountId": "200957620",
@@ -9045,14 +9045,13 @@
       {
         "matchId": 9167317856,
         "lado": "dire",
-        "tipo": "vitoria",
+        "tipo": "craque",
         "inicio": 1798189647,
         "comStack": false,
         "ranqueada": true,
         "heroi": 150,
-        "culpa": null,
-        "merito": null,
-        "provisoria": true
+        "culpa": 0.146,
+        "merito": 0.289
       },
       {
         "matchId": 9167364153,
@@ -9086,6 +9085,18 @@
         "comStack": true,
         "ranqueada": false,
         "heroi": 113,
+        "culpa": null,
+        "merito": null,
+        "provisoria": true
+      },
+      {
+        "matchId": 9167588878,
+        "lado": "dire",
+        "tipo": "derrota",
+        "inicio": 1798200443,
+        "comStack": false,
+        "ranqueada": true,
+        "heroi": 14,
         "culpa": null,
         "merito": null,
         "provisoria": true
