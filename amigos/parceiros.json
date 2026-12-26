@@ -1,7 +1,7 @@
 {
- "atualizadoEm": "2026-12-25T23:52:28Z",
+ "atualizadoEm": "2026-12-26T00:33:47Z",
  "desde": "2026-03-07",
- "partidasLidas": 2224,
+ "partidasLidas": 2226,
  "jogadores": {
   "1000265186": {
    "nome": "gustavoDotinhaPro",
@@ -2228,8 +2228,8 @@
      "venceu": true,
      "heroiA": 107,
      "heroiB": 30,
-     "posA": null,
-     "posB": null
+     "posA": 3,
+     "posB": 5
     },
     {
      "matchId": 9167257538,
@@ -18526,6 +18526,12 @@
    },
    {
     "heroi": 74,
+    "pos": 0,
+    "jogos": 2,
+    "vitorias": 2
+   },
+   {
+    "heroi": 74,
     "pos": 5,
     "jogos": 2,
     "vitorias": 1
@@ -18873,12 +18879,6 @@
     "vitorias": 1
    },
    {
-    "heroi": 74,
-    "pos": 0,
-    "jogos": 1,
-    "vitorias": 1
-   },
-   {
     "heroi": 68,
     "pos": 5,
     "jogos": 1,
@@ -19121,6 +19121,12 @@
    {
     "heroi": 9,
     "pos": 1,
+    "jogos": 1,
+    "vitorias": 0
+   },
+   {
+    "heroi": 106,
+    "pos": 0,
     "jogos": 1,
     "vitorias": 0
    }
@@ -19611,8 +19617,8 @@
    {
     "heroi": 30,
     "pos": 5,
-    "jogos": 14,
-    "vitorias": 11
+    "jogos": 15,
+    "vitorias": 12
    },
    {
     "heroi": 30,
@@ -19747,12 +19753,6 @@
     "vitorias": 1
    },
    {
-    "heroi": 30,
-    "pos": 0,
-    "jogos": 1,
-    "vitorias": 1
-   },
-   {
     "heroi": 16,
     "pos": 5,
     "jogos": 1,
@@ -19847,8 +19847,8 @@
    {
     "heroi": 107,
     "pos": 3,
-    "jogos": 59,
-    "vitorias": 26
+    "jogos": 60,
+    "vitorias": 27
    },
    {
     "heroi": 107,
@@ -19907,8 +19907,8 @@
    {
     "heroi": 107,
     "pos": 0,
-    "jogos": 4,
-    "vitorias": 3
+    "jogos": 3,
+    "vitorias": 2
    },
    {
     "heroi": 150,
@@ -44070,6 +44070,21 @@
    ]
   },
   {
+   "id": 9168930067,
+   "t": 1798238567,
+   "v": 1,
+   "r": 1,
+   "j": [
+    [
+     "1000265186",
+     74,
+     0,
+     null,
+     null
+    ]
+   ]
+  },
+  {
    "id": 9168938850,
    "t": 1798238958,
    "v": 1,
@@ -44078,13 +44093,28 @@
     [
      "1254464470",
      30,
-     0,
-     null,
-     null
+     5,
+     1,
+     1
     ],
     [
      "81918076",
      107,
+     3,
+     3,
+     1
+    ]
+   ]
+  },
+  {
+   "id": 9168979019,
+   "t": 1798240923,
+   "v": 0,
+   "r": 1,
+   "j": [
+    [
+     "1000265186",
+     106,
      0,
      null,
      null
