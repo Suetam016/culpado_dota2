@@ -1,16 +1,16 @@
 {
-  "atualizadoEm": "2026-12-26T17:33:41.947Z",
-  "semAnalise": 89,
+  "atualizadoEm": "2026-12-26T18:52:51.133Z",
+  "semAnalise": 91,
   "ranking": [
     {
       "accountId": "86736516",
       "nome": "Madruga",
-      "culpados": 187,
+      "culpados": 188,
       "craques": 87,
       "partidas": 761,
       "vitorias": 350,
       "winRate": 46,
-      "streak": null,
+      "streak": "culpado",
       "mmrGanho": 8125,
       "mmrPerdido": 8825
     },
@@ -19,11 +19,11 @@
       "nome": "Danylera",
       "culpados": 55,
       "craques": 79,
-      "partidas": 390,
-      "vitorias": 190,
+      "partidas": 393,
+      "vitorias": 193,
       "winRate": 49,
       "streak": null,
-      "mmrGanho": 3875,
+      "mmrGanho": 3950,
       "mmrPerdido": 4175
     },
     {
@@ -9205,14 +9205,13 @@
       {
         "matchId": 9170386782,
         "lado": "dire",
-        "tipo": "derrota",
+        "tipo": "culpado",
         "inicio": 1798295677,
         "comStack": false,
         "ranqueada": true,
         "heroi": 102,
-        "culpa": null,
-        "merito": null,
-        "provisoria": true
+        "culpa": 0.281,
+        "merito": 0.173
       }
     ],
     "200957620": [
@@ -13519,6 +13518,42 @@
         "heroi": 126,
         "culpa": 0.208,
         "merito": 0.106
+      },
+      {
+        "matchId": 9170584059,
+        "lado": "radiant",
+        "tipo": "vitoria",
+        "inicio": 1798300072,
+        "comStack": false,
+        "ranqueada": true,
+        "heroi": 126,
+        "culpa": null,
+        "merito": null,
+        "provisoria": true
+      },
+      {
+        "matchId": 9170793469,
+        "lado": "radiant",
+        "tipo": "vitoria",
+        "inicio": 1798304962,
+        "comStack": false,
+        "ranqueada": true,
+        "heroi": 48,
+        "culpa": null,
+        "merito": null,
+        "provisoria": true
+      },
+      {
+        "matchId": 9170919731,
+        "lado": "dire",
+        "tipo": "vitoria",
+        "inicio": 1798308086,
+        "comStack": false,
+        "ranqueada": true,
+        "heroi": 5,
+        "culpa": null,
+        "merito": null,
+        "provisoria": true
       }
     ]
   },
