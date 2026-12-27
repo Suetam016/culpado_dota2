@@ -1,7 +1,7 @@
 {
- "atualizadoEm": "2026-12-27T18:51:37Z",
+ "atualizadoEm": "2026-12-27T19:17:51Z",
  "desde": "2026-03-07",
- "partidasLidas": 2278,
+ "partidasLidas": 2279,
  "jogadores": {
   "1000265186": {
    "nome": "gustavoDotinhaPro",
@@ -11,15 +11,15 @@
   },
   "1254464470": {
    "nome": "Conhecido do Baia",
-   "jogos": 193,
+   "jogos": 194,
    "vitorias": 91,
    "winRate": 47
   },
   "81918076": {
    "nome": "Suéter",
-   "jogos": 344,
+   "jogos": 345,
    "vitorias": 174,
-   "winRate": 51
+   "winRate": 50
   },
   "241782761": {
    "nome": "[Pau]DeCamelo",
@@ -2112,7 +2112,7 @@
    "b": "1254464470",
    "nomeA": "Suéter",
    "nomeB": "Conhecido do Baia",
-   "jogos": 153,
+   "jogos": 154,
    "vitorias": 74,
    "winRate": 48,
    "rotas": [
@@ -2223,6 +2223,15 @@
    ],
    "partidas": [
     {
+     "matchId": 9173632465,
+     "inicio": 1798394432,
+     "venceu": false,
+     "heroiA": 107,
+     "heroiB": 123,
+     "posA": null,
+     "posB": null
+    },
+    {
      "matchId": 9173479697,
      "inicio": 1798390558,
      "venceu": false,
@@ -2284,15 +2293,6 @@
      "heroiB": 64,
      "posA": 2,
      "posB": 5
-    },
-    {
-     "matchId": 9167152452,
-     "inicio": 1798181317,
-     "venceu": true,
-     "heroiA": 107,
-     "heroiB": 84,
-     "posA": 3,
-     "posB": 4
     }
    ]
   },
@@ -19711,6 +19711,12 @@
     "vitorias": 1
    },
    {
+    "heroi": 123,
+    "pos": 0,
+    "jogos": 3,
+    "vitorias": 1
+   },
+   {
     "heroi": 27,
     "pos": 4,
     "jogos": 3,
@@ -19724,12 +19730,6 @@
    },
    {
     "heroi": 45,
-    "pos": 0,
-    "jogos": 2,
-    "vitorias": 1
-   },
-   {
-    "heroi": 123,
     "pos": 0,
     "jogos": 2,
     "vitorias": 1
@@ -19941,14 +19941,14 @@
     "vitorias": 5
    },
    {
-    "heroi": 44,
-    "pos": 1,
-    "jogos": 4,
+    "heroi": 107,
+    "pos": 0,
+    "jogos": 5,
     "vitorias": 3
    },
    {
-    "heroi": 107,
-    "pos": 0,
+    "heroi": 44,
+    "pos": 1,
     "jogos": 4,
     "vitorias": 3
    },
@@ -44461,6 +44461,28 @@
      3,
      3,
      -1
+    ]
+   ]
+  },
+  {
+   "id": 9173632465,
+   "t": 1798394432,
+   "v": 0,
+   "r": 1,
+   "j": [
+    [
+     "1254464470",
+     123,
+     0,
+     null,
+     null
+    ],
+    [
+     "81918076",
+     107,
+     0,
+     null,
+     null
     ]
    ]
   }
