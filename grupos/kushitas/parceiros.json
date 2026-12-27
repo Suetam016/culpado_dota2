@@ -1,7 +1,7 @@
 {
- "atualizadoEm": "2026-12-27T16:50:38Z",
+ "atualizadoEm": "2026-12-27T17:30:35Z",
  "desde": "2026-03-31",
- "partidasLidas": 2274,
+ "partidasLidas": 2275,
  "jogadores": {
   "85686824": {
    "nome": "Rannis",
@@ -224,9 +224,9 @@
     {
      "posA": 1,
      "posB": 2,
-     "jogos": 10,
-     "vitorias": 6,
-     "winRate": 60
+     "jogos": 12,
+     "vitorias": 7,
+     "winRate": 58
     },
     {
      "posA": 5,
@@ -312,8 +312,8 @@
      "venceu": true,
      "heroiA": 67,
      "heroiB": 150,
-     "posA": null,
-     "posB": null
+     "posA": 1,
+     "posB": 2
     },
     {
      "matchId": 9172936588,
@@ -321,8 +321,8 @@
      "venceu": false,
      "heroiA": 67,
      "heroiB": 84,
-     "posA": null,
-     "posB": null
+     "posA": 1,
+     "posB": 2
     },
     {
      "matchId": 9165822910,
@@ -976,6 +976,12 @@
     "vitorias": 2
    },
    {
+    "heroi": 9,
+    "pos": 0,
+    "jogos": 2,
+    "vitorias": 2
+   },
+   {
     "heroi": 5,
     "pos": 4,
     "jogos": 2,
@@ -1132,12 +1138,6 @@
     "vitorias": 1
    },
    {
-    "heroi": 9,
-    "pos": 0,
-    "jogos": 1,
-    "vitorias": 1
-   },
-   {
     "heroi": 29,
     "pos": 3,
     "jogos": 1,
@@ -1272,28 +1272,22 @@
     "vitorias": 11
    },
    {
+    "heroi": 150,
+    "pos": 2,
+    "jogos": 17,
+    "vitorias": 9
+   },
+   {
     "heroi": 14,
     "pos": 3,
     "jogos": 16,
     "vitorias": 9
    },
    {
-    "heroi": 150,
-    "pos": 2,
-    "jogos": 16,
-    "vitorias": 8
-   },
-   {
     "heroi": 43,
     "pos": 5,
     "jogos": 15,
     "vitorias": 11
-   },
-   {
-    "heroi": 150,
-    "pos": 0,
-    "jogos": 15,
-    "vitorias": 5
    },
    {
     "heroi": 73,
@@ -1312,6 +1306,12 @@
     "pos": 5,
     "jogos": 14,
     "vitorias": 5
+   },
+   {
+    "heroi": 150,
+    "pos": 0,
+    "jogos": 14,
+    "vitorias": 4
    },
    {
     "heroi": 73,
@@ -1380,6 +1380,12 @@
     "vitorias": 2
    },
    {
+    "heroi": 84,
+    "pos": 2,
+    "jogos": 8,
+    "vitorias": 4
+   },
+   {
     "heroi": 36,
     "pos": 2,
     "jogos": 8,
@@ -1402,12 +1408,6 @@
     "pos": 2,
     "jogos": 8,
     "vitorias": 0
-   },
-   {
-    "heroi": 84,
-    "pos": 2,
-    "jogos": 7,
-    "vitorias": 4
    },
    {
     "heroi": 98,
@@ -1954,20 +1954,14 @@
     "pos": 4,
     "jogos": 1,
     "vitorias": 0
-   },
-   {
-    "heroi": 84,
-    "pos": 0,
-    "jogos": 1,
-    "vitorias": 0
    }
   ],
   "85686824": [
    {
     "heroi": 67,
     "pos": 1,
-    "jogos": 33,
-    "vitorias": 20
+    "jogos": 35,
+    "vitorias": 21
    },
    {
     "heroi": 104,
@@ -2002,12 +1996,6 @@
    {
     "heroi": 26,
     "pos": 4,
-    "jogos": 2,
-    "vitorias": 1
-   },
-   {
-    "heroi": 67,
-    "pos": 0,
     "jogos": 2,
     "vitorias": 1
    },
@@ -20834,13 +20822,28 @@
     [
      "85686824",
      67,
-     0,
-     null,
-     null
+     1,
+     3,
+     1
     ],
     [
      "86736516",
      84,
+     2,
+     2,
+     0
+    ]
+   ]
+  },
+  {
+   "id": 9173028005,
+   "t": 1798380312,
+   "v": 1,
+   "r": 0,
+   "j": [
+    [
+     "200957620",
+     9,
      0,
      null,
      null
@@ -20856,16 +20859,16 @@
     [
      "85686824",
      67,
-     0,
-     null,
-     null
+     1,
+     3,
+     0
     ],
     [
      "86736516",
      150,
-     0,
-     null,
-     null
+     2,
+     2,
+     1
     ]
    ]
   },
