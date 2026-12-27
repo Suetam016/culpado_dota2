@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-27T19:17:42.981Z",
-  "semAnalise": 73,
+  "atualizadoEm": "2026-12-27T19:48:18.567Z",
+  "semAnalise": 72,
   "ranking": [
     {
       "accountId": "1000265186",
@@ -29,12 +29,12 @@
     {
       "accountId": "81918076",
       "nome": "Suéter",
-      "culpados": 25,
+      "culpados": 26,
       "craques": 27,
       "partidas": 375,
       "vitorias": 190,
       "winRate": 51,
-      "streak": "craque",
+      "streak": null,
       "mmrGanho": 4225,
       "mmrPerdido": 4100
     },
@@ -6151,14 +6151,13 @@
       {
         "matchId": 9173632465,
         "lado": "radiant",
-        "tipo": "derrota",
+        "tipo": "culpado",
         "inicio": 1798394432,
         "comStack": true,
         "ranqueada": true,
         "heroi": 107,
-        "culpa": null,
-        "merito": null,
-        "provisoria": true
+        "culpa": 0.309,
+        "merito": 0.117
       }
     ],
     "83300280": [
@@ -21555,9 +21554,8 @@
         "comStack": true,
         "ranqueada": true,
         "heroi": 123,
-        "culpa": null,
-        "merito": null,
-        "provisoria": true
+        "culpa": 0.173,
+        "merito": 0.192
       }
     ]
   },
