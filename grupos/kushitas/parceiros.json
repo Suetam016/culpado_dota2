@@ -1,19 +1,19 @@
 {
- "atualizadoEm": "2026-12-27T18:10:25Z",
+ "atualizadoEm": "2026-12-27T18:51:48Z",
  "desde": "2026-03-31",
- "partidasLidas": 2276,
+ "partidasLidas": 2278,
  "jogadores": {
   "85686824": {
    "nome": "Rannis",
-   "jogos": 49,
-   "vitorias": 18,
-   "winRate": 37
+   "jogos": 50,
+   "vitorias": 19,
+   "winRate": 38
   },
   "86736516": {
    "nome": "Madruga",
-   "jogos": 182,
-   "vitorias": 88,
-   "winRate": 48
+   "jogos": 183,
+   "vitorias": 89,
+   "winRate": 49
   },
   "200957620": {
    "nome": "Danylera",
@@ -217,9 +217,9 @@
    "b": "86736516",
    "nomeA": "Rannis",
    "nomeB": "Madruga",
-   "jogos": 44,
-   "vitorias": 18,
-   "winRate": 41,
+   "jogos": 45,
+   "vitorias": 19,
+   "winRate": 42,
    "rotas": [
     {
      "posA": 1,
@@ -307,6 +307,15 @@
    ],
    "partidas": [
     {
+     "matchId": 9173402649,
+     "inicio": 1798388712,
+     "venceu": true,
+     "heroiA": 6,
+     "heroiB": 14,
+     "posA": null,
+     "posB": null
+    },
+    {
      "matchId": 9173075086,
      "inicio": 1798381357,
      "venceu": true,
@@ -368,15 +377,6 @@
      "heroiB": 14,
      "posA": 5,
      "posB": 4
-    },
-    {
-     "matchId": 9155380524,
-     "inicio": 1797706948,
-     "venceu": true,
-     "heroiA": 5,
-     "heroiB": 71,
-     "posA": null,
-     "posB": null
     }
    ]
   },
@@ -1138,14 +1138,14 @@
     "vitorias": 1
    },
    {
-    "heroi": 29,
-    "pos": 3,
+    "heroi": 50,
+    "pos": 0,
     "jogos": 1,
     "vitorias": 1
    },
    {
-    "heroi": 50,
-    "pos": 0,
+    "heroi": 29,
+    "pos": 3,
     "jogos": 1,
     "vitorias": 1
    },
@@ -1830,6 +1830,12 @@
     "vitorias": 1
    },
    {
+    "heroi": 14,
+    "pos": 0,
+    "jogos": 1,
+    "vitorias": 1
+   },
+   {
     "heroi": 38,
     "pos": 3,
     "jogos": 1,
@@ -2031,6 +2037,18 @@
    },
    {
     "heroi": 150,
+    "pos": 0,
+    "jogos": 1,
+    "vitorias": 1
+   },
+   {
+    "heroi": 6,
+    "pos": 0,
+    "jogos": 1,
+    "vitorias": 1
+   },
+   {
+    "heroi": 67,
     "pos": 0,
     "jogos": 1,
     "vitorias": 1
@@ -20881,6 +20899,43 @@
     [
      "85686824",
      150,
+     0,
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "id": 9173402649,
+   "t": 1798388712,
+   "v": 1,
+   "r": 1,
+   "j": [
+    [
+     "85686824",
+     6,
+     0,
+     null,
+     null
+    ],
+    [
+     "86736516",
+     14,
+     0,
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "id": 9173527220,
+   "t": 1798391786,
+   "v": 1,
+   "r": 1,
+   "j": [
+    [
+     "85686824",
+     67,
      0,
      null,
      null
