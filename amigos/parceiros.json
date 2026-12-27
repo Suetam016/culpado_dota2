@@ -1,7 +1,7 @@
 {
- "atualizadoEm": "2026-12-27T19:48:28Z",
+ "atualizadoEm": "2026-12-27T21:13:25Z",
  "desde": "2026-03-07",
- "partidasLidas": 2279,
+ "partidasLidas": 2284,
  "jogadores": {
   "1000265186": {
    "nome": "gustavoDotinhaPro",
@@ -11,15 +11,15 @@
   },
   "1254464470": {
    "nome": "Conhecido do Baia",
-   "jogos": 194,
-   "vitorias": 91,
+   "jogos": 195,
+   "vitorias": 92,
    "winRate": 47
   },
   "81918076": {
    "nome": "Suéter",
-   "jogos": 345,
-   "vitorias": 174,
-   "winRate": 50
+   "jogos": 346,
+   "vitorias": 175,
+   "winRate": 51
   },
   "241782761": {
    "nome": "[Pau]DeCamelo",
@@ -2112,8 +2112,8 @@
    "b": "1254464470",
    "nomeA": "Suéter",
    "nomeB": "Conhecido do Baia",
-   "jogos": 154,
-   "vitorias": 74,
+   "jogos": 155,
+   "vitorias": 75,
    "winRate": 48,
    "rotas": [
     {
@@ -2223,6 +2223,15 @@
    ],
    "partidas": [
     {
+     "matchId": 9173795315,
+     "inicio": 1798398773,
+     "venceu": true,
+     "heroiA": 86,
+     "heroiB": 45,
+     "posA": null,
+     "posB": null
+    },
+    {
      "matchId": 9173632465,
      "inicio": 1798394432,
      "venceu": false,
@@ -2283,15 +2292,6 @@
      "heroiA": 107,
      "heroiB": 64,
      "posA": 3,
-     "posB": 5
-    },
-    {
-     "matchId": 9167203477,
-     "inicio": 1798184037,
-     "venceu": false,
-     "heroiA": 107,
-     "heroiB": 64,
-     "posA": 2,
      "posB": 5
     }
    ]
@@ -18371,6 +18371,12 @@
     "pos": 0,
     "jogos": 1,
     "vitorias": 0
+   },
+   {
+    "heroi": 21,
+    "pos": 0,
+    "jogos": 1,
+    "vitorias": 0
    }
   ],
   "1000265186": [
@@ -19705,6 +19711,12 @@
     "vitorias": 2
    },
    {
+    "heroi": 45,
+    "pos": 0,
+    "jogos": 3,
+    "vitorias": 2
+   },
+   {
     "heroi": 9,
     "pos": 4,
     "jogos": 3,
@@ -19721,12 +19733,6 @@
     "pos": 4,
     "jogos": 2,
     "vitorias": 2
-   },
-   {
-    "heroi": 45,
-    "pos": 0,
-    "jogos": 2,
-    "vitorias": 1
    },
    {
     "heroi": 123,
@@ -20087,6 +20093,12 @@
    {
     "heroi": 14,
     "pos": 2,
+    "jogos": 1,
+    "vitorias": 1
+   },
+   {
+    "heroi": 86,
+    "pos": 0,
     "jogos": 1,
     "vitorias": 1
    },
@@ -44483,6 +44495,43 @@
      3,
      3,
      -1
+    ]
+   ]
+  },
+  {
+   "id": 9173795315,
+   "t": 1798398773,
+   "v": 1,
+   "r": 1,
+   "j": [
+    [
+     "1254464470",
+     45,
+     0,
+     null,
+     null
+    ],
+    [
+     "81918076",
+     86,
+     0,
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "id": 9173815759,
+   "t": 1798399327,
+   "v": 0,
+   "r": 0,
+   "j": [
+    [
+     "241782761",
+     21,
+     0,
+     null,
+     null
     ]
    ]
   }
