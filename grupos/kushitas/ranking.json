@@ -1,24 +1,24 @@
 {
-  "atualizadoEm": "2026-12-28T15:52:43.384Z",
-  "semAnalise": 92,
+  "atualizadoEm": "2026-12-28T16:28:24.843Z",
+  "semAnalise": 94,
   "ranking": [
     {
       "accountId": "86736516",
       "nome": "Madruga",
       "culpados": 195,
       "craques": 87,
-      "partidas": 767,
-      "vitorias": 350,
+      "partidas": 770,
+      "vitorias": 351,
       "winRate": 46,
       "streak": "culpado",
-      "mmrGanho": 8325,
-      "mmrPerdido": 9100
+      "mmrGanho": 8350,
+      "mmrPerdido": 9150
     },
     {
       "accountId": "200957620",
       "nome": "Danylera",
-      "culpados": 56,
-      "craques": 82,
+      "culpados": 57,
+      "craques": 83,
       "partidas": 389,
       "vitorias": 190,
       "winRate": 49,
@@ -31,12 +31,12 @@
       "nome": "Rannis",
       "culpados": 12,
       "craques": 18,
-      "partidas": 87,
-      "vitorias": 39,
+      "partidas": 89,
+      "vitorias": 40,
       "winRate": 45,
       "streak": null,
-      "mmrGanho": 850,
-      "mmrPerdido": 1075
+      "mmrGanho": 875,
+      "mmrPerdido": 1100
     }
   ],
   "historicos": {
@@ -998,6 +998,30 @@
         "heroi": 67,
         "culpa": 0.32,
         "merito": 0.198
+      },
+      {
+        "matchId": 9175454092,
+        "lado": "dire",
+        "tipo": "vitoria",
+        "inicio": 1798465947,
+        "comStack": false,
+        "ranqueada": true,
+        "heroi": 67,
+        "culpa": null,
+        "merito": null,
+        "provisoria": true
+      },
+      {
+        "matchId": 9175672993,
+        "lado": "radiant",
+        "tipo": "derrota",
+        "inicio": 1798471176,
+        "comStack": true,
+        "ranqueada": true,
+        "heroi": 6,
+        "culpa": null,
+        "merito": null,
+        "provisoria": true
       }
     ],
     "86736516": [
@@ -9442,6 +9466,42 @@
         "heroi": 43,
         "culpa": 0.417,
         "merito": 0.152
+      },
+      {
+        "matchId": 9175432433,
+        "lado": "dire",
+        "tipo": "derrota",
+        "inicio": 1798465411,
+        "comStack": false,
+        "ranqueada": true,
+        "heroi": 14,
+        "culpa": null,
+        "merito": null,
+        "provisoria": true
+      },
+      {
+        "matchId": 9175557329,
+        "lado": "dire",
+        "tipo": "vitoria",
+        "inicio": 1798468397,
+        "comStack": false,
+        "ranqueada": true,
+        "heroi": 85,
+        "culpa": null,
+        "merito": null,
+        "provisoria": true
+      },
+      {
+        "matchId": 9175672993,
+        "lado": "radiant",
+        "tipo": "derrota",
+        "inicio": 1798471176,
+        "comStack": true,
+        "ranqueada": true,
+        "heroi": 14,
+        "culpa": null,
+        "merito": null,
+        "provisoria": true
       }
     ],
     "200957620": [
@@ -13707,26 +13767,24 @@
       {
         "matchId": 9175325148,
         "lado": "dire",
-        "tipo": "derrota",
+        "tipo": "culpado",
         "inicio": 1798462736,
         "comStack": false,
         "ranqueada": true,
         "heroi": 57,
-        "culpa": null,
-        "merito": null,
-        "provisoria": true
+        "culpa": 0.267,
+        "merito": 0.112
       },
       {
         "matchId": 9175463811,
         "lado": "radiant",
-        "tipo": "vitoria",
+        "tipo": "craque",
         "inicio": 1798466203,
         "comStack": false,
         "ranqueada": true,
         "heroi": 57,
-        "culpa": null,
-        "merito": null,
-        "provisoria": true
+        "culpa": 0.048,
+        "merito": 0.252
       }
     ]
   },
