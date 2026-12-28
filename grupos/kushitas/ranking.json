@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-27T23:26:49.940Z",
-  "semAnalise": 92,
+  "atualizadoEm": "2026-12-28T00:13:07.621Z",
+  "semAnalise": 90,
   "ranking": [
     {
       "accountId": "86736516",
@@ -29,12 +29,12 @@
     {
       "accountId": "85686824",
       "nome": "Rannis",
-      "culpados": 11,
+      "culpados": 12,
       "craques": 18,
       "partidas": 82,
       "vitorias": 38,
       "winRate": 46,
-      "streak": "craque",
+      "streak": null,
       "mmrGanho": 825,
       "mmrPerdido": 975
     }
@@ -925,14 +925,13 @@
       {
         "matchId": 9173991842,
         "lado": "dire",
-        "tipo": "derrota",
+        "tipo": "culpado",
         "inicio": 1798404460,
         "comStack": false,
         "ranqueada": true,
         "heroi": 32,
-        "culpa": null,
-        "merito": null,
-        "provisoria": true
+        "culpa": 0.275,
+        "merito": 0.064
       },
       {
         "matchId": 9174097115,
@@ -942,9 +941,8 @@
         "comStack": false,
         "ranqueada": true,
         "heroi": 6,
-        "culpa": null,
-        "merito": null,
-        "provisoria": true
+        "culpa": 0.189,
+        "merito": 0.105
       }
     ],
     "86736516": [
