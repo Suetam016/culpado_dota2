@@ -1,7 +1,7 @@
 {
- "atualizadoEm": "2026-12-28T04:51:09Z",
+ "atualizadoEm": "2026-12-28T06:11:29Z",
  "desde": "2026-03-07",
- "partidasLidas": 2297,
+ "partidasLidas": 2299,
  "jogadores": {
   "1000265186": {
    "nome": "gustavoDotinhaPro",
@@ -11,7 +11,7 @@
   },
   "1254464470": {
    "nome": "Conhecido do Baia",
-   "jogos": 197,
+   "jogos": 198,
    "vitorias": 93,
    "winRate": 47
   },
@@ -23,7 +23,7 @@
   },
   "241782761": {
    "nome": "[Pau]DeCamelo",
-   "jogos": 199,
+   "jogos": 200,
    "vitorias": 94,
    "winRate": 47
   },
@@ -4062,9 +4062,9 @@
    "b": "1254464470",
    "nomeA": "[Pau]DeCamelo",
    "nomeB": "Conhecido do Baia",
-   "jogos": 66,
+   "jogos": 67,
    "vitorias": 27,
-   "winRate": 41,
+   "winRate": 40,
    "rotas": [
     {
      "posA": 1,
@@ -4152,6 +4152,15 @@
    ],
    "partidas": [
     {
+     "matchId": 9174525673,
+     "inicio": 1798429255,
+     "venceu": false,
+     "heroiA": 15,
+     "heroiB": 123,
+     "posA": null,
+     "posB": null
+    },
+    {
      "matchId": 9174408118,
      "inicio": 1798423035,
      "venceu": false,
@@ -4213,15 +4222,6 @@
      "heroiB": 64,
      "posA": 5,
      "posB": 4
-    },
-    {
-     "matchId": 9072764219,
-     "inicio": 1793605980,
-     "venceu": false,
-     "heroiA": 49,
-     "heroiB": 85,
-     "posA": 1,
-     "posB": 3
     }
    ]
   },
@@ -17923,6 +17923,12 @@
     "vitorias": 1
    },
    {
+    "heroi": 21,
+    "pos": 0,
+    "jogos": 2,
+    "vitorias": 1
+   },
+   {
     "heroi": 119,
     "pos": 5,
     "jogos": 2,
@@ -18373,7 +18379,7 @@
     "vitorias": 0
    },
    {
-    "heroi": 21,
+    "heroi": 15,
     "pos": 0,
     "jogos": 1,
     "vitorias": 0
@@ -19723,6 +19729,12 @@
     "vitorias": 1
    },
    {
+    "heroi": 123,
+    "pos": 0,
+    "jogos": 3,
+    "vitorias": 1
+   },
+   {
     "heroi": 84,
     "pos": 4,
     "jogos": 2,
@@ -19730,12 +19742,6 @@
    },
    {
     "heroi": 45,
-    "pos": 0,
-    "jogos": 2,
-    "vitorias": 1
-   },
-   {
-    "heroi": 123,
     "pos": 0,
     "jogos": 2,
     "vitorias": 1
@@ -44637,6 +44643,43 @@
      2,
      2,
      0
+    ]
+   ]
+  },
+  {
+   "id": 9174471967,
+   "t": 1798426380,
+   "v": 1,
+   "r": 0,
+   "j": [
+    [
+     "241782761",
+     21,
+     0,
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "id": 9174525673,
+   "t": 1798429255,
+   "v": 0,
+   "r": 1,
+   "j": [
+    [
+     "1254464470",
+     123,
+     0,
+     null,
+     null
+    ],
+    [
+     "241782761",
+     15,
+     0,
+     null,
+     null
     ]
    ]
   }
