@@ -1,6 +1,6 @@
 {
-  "atualizadoEm": "2026-12-30T16:26:56.680Z",
-  "semAnalise": 93,
+  "atualizadoEm": "2026-12-30T17:03:51.255Z",
+  "semAnalise": 91,
   "ranking": [
     {
       "accountId": "86736516",
@@ -17,12 +17,12 @@
     {
       "accountId": "200957620",
       "nome": "Danylera",
-      "culpados": 58,
+      "culpados": 59,
       "craques": 83,
       "partidas": 397,
       "vitorias": 193,
       "winRate": 49,
-      "streak": null,
+      "streak": "culpado",
       "mmrGanho": 4125,
       "mmrPerdido": 4400
     },
@@ -31,9 +31,9 @@
       "nome": "Rannis",
       "culpados": 12,
       "craques": 18,
-      "partidas": 91,
-      "vitorias": 41,
-      "winRate": 45,
+      "partidas": 90,
+      "vitorias": 40,
+      "winRate": 44,
       "streak": null,
       "mmrGanho": 900,
       "mmrPerdido": 1125
@@ -854,18 +854,6 @@
         "heroi": 67,
         "culpa": 0.193,
         "merito": 0.315
-      },
-      {
-        "matchId": 9173270006,
-        "lado": "radiant",
-        "tipo": "vitoria",
-        "inicio": 1798385600,
-        "comStack": false,
-        "ranqueada": false,
-        "heroi": 150,
-        "culpa": null,
-        "merito": null,
-        "provisoria": true
       },
       {
         "matchId": 9173402649,
@@ -13944,14 +13932,13 @@
       {
         "matchId": 9180321577,
         "lado": "dire",
-        "tipo": "derrota",
+        "tipo": "culpado",
         "inicio": 1798636272,
         "comStack": false,
         "ranqueada": true,
         "heroi": 114,
-        "culpa": null,
-        "merito": null,
-        "provisoria": true
+        "culpa": 0.297,
+        "merito": 0.082
       },
       {
         "matchId": 9180695990,
@@ -13961,9 +13948,8 @@
         "comStack": false,
         "ranqueada": true,
         "heroi": 48,
-        "culpa": null,
-        "merito": null,
-        "provisoria": true
+        "culpa": 0.298,
+        "merito": 0.085
       }
     ]
   },
