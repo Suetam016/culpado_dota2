@@ -1,9 +1,9 @@
 {
- "atualizadoEm": "2026-12-29T17:38:23Z",
+ "atualizadoEm": "2026-12-30T17:22:44Z",
  "fonte": "OpenDota (/heroStats e /itemPopularity)",
  "patch": "7.42",
  "faixa": "Archon a Ancient",
- "partidas": 1777700,
+ "partidas": 1789632,
  "fortes": [
   {
    "id": 102,
@@ -14,12 +14,12 @@
     "Carry",
     "Durable"
    ],
-   "picks": 214047,
+   "picks": 215711,
    "winRate": 56.2,
-   "proPicks": 22,
-   "proWinRate": 36.4,
-   "pickRate": 12.0,
-   "variacao": 0.0
+   "proPicks": 16,
+   "proWinRate": 43.8,
+   "pickRate": 12.1,
+   "variacao": -0.1
   },
   {
    "id": 57,
@@ -30,12 +30,12 @@
     "Durable",
     "Nuker"
    ],
-   "picks": 155347,
-   "winRate": 55.0,
-   "proPicks": 15,
-   "proWinRate": 40.0,
-   "pickRate": 8.7,
-   "variacao": -0.2
+   "picks": 158548,
+   "winRate": 55.1,
+   "proPicks": 13,
+   "proWinRate": 46.2,
+   "pickRate": 8.9,
+   "variacao": 0.1
   },
   {
    "id": 42,
@@ -48,44 +48,12 @@
     "Disabler",
     "Initiator"
    ],
-   "picks": 237164,
+   "picks": 239246,
    "winRate": 54.8,
    "proPicks": 1,
    "proWinRate": 100.0,
-   "pickRate": 13.3,
+   "pickRate": 13.4,
    "variacao": 0.1
-  },
-  {
-   "id": 32,
-   "nome": "Riki",
-   "slug": "riki",
-   "funcoes": [
-    "Carry",
-    "Escape",
-    "Disabler"
-   ],
-   "picks": 165199,
-   "winRate": 54.0,
-   "proPicks": 3,
-   "proWinRate": 33.3,
-   "pickRate": 9.3,
-   "variacao": -0.5
-  },
-  {
-   "id": 50,
-   "nome": "Dazzle",
-   "slug": "dazzle",
-   "funcoes": [
-    "Support",
-    "Nuker",
-    "Disabler"
-   ],
-   "picks": 151227,
-   "winRate": 53.9,
-   "proPicks": 25,
-   "proWinRate": 56.0,
-   "pickRate": 8.5,
-   "variacao": -0.1
   },
   {
    "id": 67,
@@ -96,11 +64,43 @@
     "Durable",
     "Escape"
    ],
-   "picks": 152482,
-   "winRate": 53.9,
+   "picks": 153172,
+   "winRate": 54.1,
    "proPicks": 0,
    "proWinRate": null,
    "pickRate": 8.6,
+   "variacao": 0.2
+  },
+  {
+   "id": 32,
+   "nome": "Riki",
+   "slug": "riki",
+   "funcoes": [
+    "Carry",
+    "Escape",
+    "Disabler"
+   ],
+   "picks": 165014,
+   "winRate": 54.0,
+   "proPicks": 1,
+   "proWinRate": 0.0,
+   "pickRate": 9.2,
+   "variacao": -0.4
+  },
+  {
+   "id": 50,
+   "nome": "Dazzle",
+   "slug": "dazzle",
+   "funcoes": [
+    "Support",
+    "Nuker",
+    "Disabler"
+   ],
+   "picks": 151944,
+   "winRate": 54.0,
+   "proPicks": 22,
+   "proWinRate": 54.5,
+   "pickRate": 8.5,
    "variacao": 0.0
   },
   {
@@ -113,12 +113,12 @@
     "Disabler",
     "Durable"
    ],
-   "picks": 67611,
-   "winRate": 53.8,
+   "picks": 67450,
+   "winRate": 53.7,
    "proPicks": 0,
    "proWinRate": null,
    "pickRate": 3.8,
-   "variacao": 0.3
+   "variacao": 0.2
   },
   {
    "id": 27,
@@ -131,11 +131,11 @@
     "Nuker",
     "Initiator"
    ],
-   "picks": 267052,
+   "picks": 269787,
    "winRate": 53.2,
    "proPicks": 4,
    "proWinRate": 25.0,
-   "pickRate": 15.0,
+   "pickRate": 15.1,
    "variacao": -0.3
   },
   {
@@ -148,11 +148,11 @@
     "Durable",
     "Escape"
    ],
-   "picks": 73688,
+   "picks": 75515,
    "winRate": 53.2,
-   "proPicks": 9,
-   "proWinRate": 77.8,
-   "pickRate": 4.1,
+   "proPicks": 7,
+   "proWinRate": 71.4,
+   "pickRate": 4.2,
    "variacao": 0.4
   },
   {
@@ -166,46 +166,47 @@
     "Nuker",
     "Escape"
    ],
-   "picks": 154765,
+   "picks": 157111,
    "winRate": 53.1,
-   "proPicks": 6,
-   "proWinRate": 16.7,
-   "pickRate": 8.7,
-   "variacao": 0.4
+   "proPicks": 4,
+   "proWinRate": 0.0,
+   "pickRate": 8.8,
+   "variacao": 0.2
   },
   {
-   "id": 4,
-   "nome": "Bloodseeker",
-   "slug": "bloodseeker",
+   "id": 16,
+   "nome": "Sand King",
+   "slug": "sand_king",
    "funcoes": [
-    "Carry",
+    "Initiator",
     "Disabler",
-    "Nuker",
-    "Initiator"
-   ],
-   "picks": 76598,
-   "winRate": 52.9,
-   "proPicks": 2,
-   "proWinRate": 50.0,
-   "pickRate": 4.3,
-   "variacao": -0.4
-  },
-  {
-   "id": 121,
-   "nome": "Grimstroke",
-   "slug": "grimstroke",
-   "funcoes": [
     "Support",
     "Nuker",
-    "Disabler",
     "Escape"
    ],
-   "picks": 139909,
-   "winRate": 52.9,
-   "proPicks": 23,
-   "proWinRate": 30.4,
-   "pickRate": 7.9,
-   "variacao": 0.1
+   "picks": 215871,
+   "winRate": 52.8,
+   "proPicks": 38,
+   "proWinRate": 50.0,
+   "pickRate": 12.1,
+   "variacao": 0.2
+  },
+  {
+   "id": 88,
+   "nome": "Nyx Assassin",
+   "slug": "nyx_assassin",
+   "funcoes": [
+    "Disabler",
+    "Nuker",
+    "Initiator",
+    "Escape"
+   ],
+   "picks": 130894,
+   "winRate": 52.8,
+   "proPicks": 17,
+   "proWinRate": 52.9,
+   "pickRate": 7.3,
+   "variacao": 0.2
   }
  ],
  "fracos": [
@@ -219,12 +220,12 @@
     "Escape",
     "Nuker"
    ],
-   "picks": 110823,
+   "picks": 110868,
    "winRate": 40.8,
    "proPicks": 1,
    "proWinRate": 100.0,
    "pickRate": 6.2,
-   "variacao": 0.2
+   "variacao": -0.1
   },
   {
    "id": 98,
@@ -235,12 +236,12 @@
     "Durable",
     "Escape"
    ],
-   "picks": 67158,
-   "winRate": 44.1,
-   "proPicks": 15,
-   "proWinRate": 26.7,
+   "picks": 67336,
+   "winRate": 44.2,
+   "proPicks": 11,
+   "proWinRate": 36.4,
    "pickRate": 3.8,
-   "variacao": 0.1
+   "variacao": 0.0
   },
   {
    "id": 25,
@@ -252,12 +253,12 @@
     "Nuker",
     "Disabler"
    ],
-   "picks": 128141,
-   "winRate": 44.6,
+   "picks": 128720,
+   "winRate": 44.4,
    "proPicks": 1,
    "proWinRate": 100.0,
    "pickRate": 7.2,
-   "variacao": 0.2
+   "variacao": 0.0
   },
   {
    "id": 59,
@@ -268,12 +269,12 @@
     "Durable",
     "Initiator"
    ],
-   "picks": 61426,
-   "winRate": 44.9,
+   "picks": 61664,
+   "winRate": 44.7,
    "proPicks": 1,
    "proWinRate": 0.0,
-   "pickRate": 3.5,
-   "variacao": 0.4
+   "pickRate": 3.4,
+   "variacao": 0.0
   },
   {
    "id": 128,
@@ -285,28 +286,28 @@
     "Disabler",
     "Escape"
    ],
-   "picks": 89388,
+   "picks": 89689,
    "winRate": 44.9,
-   "proPicks": 1,
-   "proWinRate": 100.0,
+   "proPicks": 0,
+   "proWinRate": null,
    "pickRate": 5.0,
    "variacao": 0.1
   },
   {
-   "id": 145,
-   "nome": "Kez",
-   "slug": "kez",
+   "id": 109,
+   "nome": "Terrorblade",
+   "slug": "terrorblade",
    "funcoes": [
     "Carry",
-    "Escape",
-    "Disabler"
+    "Pusher",
+    "Nuker"
    ],
-   "picks": 102487,
-   "winRate": 45.3,
-   "proPicks": 31,
-   "proWinRate": 38.7,
-   "pickRate": 5.8,
-   "variacao": 0.5
+   "picks": 47032,
+   "winRate": 45.2,
+   "proPicks": 5,
+   "proWinRate": 20.0,
+   "pickRate": 2.6,
+   "variacao": -0.4
   }
  ],
  "populares": [
@@ -321,12 +322,12 @@
     "Pusher",
     "Durable"
    ],
-   "picks": 596437,
-   "winRate": 51.2,
-   "proPicks": 5,
-   "proWinRate": 40.0,
-   "pickRate": 33.6,
-   "variacao": 1.0
+   "picks": 590818,
+   "winRate": 51.3,
+   "proPicks": 3,
+   "proWinRate": 0.0,
+   "pickRate": 33.0,
+   "variacao": 0.8
   },
   {
    "id": 14,
@@ -338,12 +339,12 @@
     "Durable",
     "Nuker"
    ],
-   "picks": 507894,
+   "picks": 510690,
    "winRate": 48.5,
-   "proPicks": 10,
-   "proWinRate": 40.0,
-   "pickRate": 28.6,
-   "variacao": -0.1
+   "proPicks": 6,
+   "proWinRate": 50.0,
+   "pickRate": 28.5,
+   "variacao": 0.0
   },
   {
    "id": 26,
@@ -355,12 +356,12 @@
     "Nuker",
     "Initiator"
    ],
-   "picks": 403170,
+   "picks": 406678,
    "winRate": 49.0,
-   "proPicks": 7,
-   "proWinRate": 14.3,
+   "proPicks": 5,
+   "proWinRate": 20.0,
    "pickRate": 22.7,
-   "variacao": -0.2
+   "variacao": -0.1
   },
   {
    "id": 35,
@@ -370,10 +371,10 @@
     "Carry",
     "Nuker"
    ],
-   "picks": 346674,
-   "winRate": 49.6,
-   "proPicks": 5,
-   "proWinRate": 40.0,
+   "picks": 349369,
+   "winRate": 49.5,
+   "proPicks": 2,
+   "proWinRate": 50.0,
    "pickRate": 19.5,
    "variacao": -0.1
   },
@@ -387,12 +388,12 @@
     "Disabler",
     "Nuker"
    ],
-   "picks": 333677,
+   "picks": 337383,
    "winRate": 51.0,
-   "proPicks": 37,
-   "proWinRate": 62.2,
-   "pickRate": 18.8,
-   "variacao": -0.1
+   "proPicks": 33,
+   "proWinRate": 63.6,
+   "pickRate": 18.9,
+   "variacao": 0.0
   },
   {
    "id": 86,
@@ -403,10 +404,10 @@
     "Disabler",
     "Nuker"
    ],
-   "picks": 329112,
+   "picks": 331079,
    "winRate": 48.2,
-   "proPicks": 28,
-   "proWinRate": 46.4,
+   "proPicks": 25,
+   "proWinRate": 48.0,
    "pickRate": 18.5,
    "variacao": 0.1
   },
@@ -421,11 +422,11 @@
     "Escape",
     "Nuker"
    ],
-   "picks": 322595,
+   "picks": 325155,
    "winRate": 50.2,
-   "proPicks": 64,
-   "proWinRate": 42.2,
-   "pickRate": 18.1,
+   "proPicks": 55,
+   "proWinRate": 43.6,
+   "pickRate": 18.2,
    "variacao": -0.1
   },
   {
@@ -439,10 +440,10 @@
     "Escape",
     "Pusher"
    ],
-   "picks": 303928,
-   "winRate": 49.1,
-   "proPicks": 18,
-   "proWinRate": 83.3,
+   "picks": 305535,
+   "winRate": 49.0,
+   "proPicks": 16,
+   "proWinRate": 87.5,
    "pickRate": 17.1,
    "variacao": 0.0
   }
@@ -459,11 +460,11 @@
     "Escape",
     "Nuker"
    ],
-   "picks": 322595,
+   "picks": 325155,
    "winRate": 50.2,
-   "proPicks": 64,
-   "proWinRate": 42.2,
-   "pickRate": 18.1,
+   "proPicks": 55,
+   "proWinRate": 43.6,
+   "pickRate": 18.2,
    "variacao": -0.1
   },
   {
@@ -476,12 +477,12 @@
     "Nuker",
     "Disabler"
    ],
-   "picks": 257159,
-   "winRate": 51.0,
-   "proPicks": 57,
-   "proWinRate": 43.9,
-   "pickRate": 14.5,
-   "variacao": -0.3
+   "picks": 263692,
+   "winRate": 50.9,
+   "proPicks": 49,
+   "proWinRate": 49.0,
+   "pickRate": 14.7,
+   "variacao": -0.4
   },
   {
    "id": 131,
@@ -493,12 +494,12 @@
     "Escape",
     "Disabler"
    ],
-   "picks": 135002,
+   "picks": 133854,
    "winRate": 48.2,
-   "proPicks": 51,
-   "proWinRate": 56.9,
-   "pickRate": 7.6,
-   "variacao": 0.0
+   "proPicks": 41,
+   "proWinRate": 56.1,
+   "pickRate": 7.5,
+   "variacao": -0.1
   },
   {
    "id": 16,
@@ -511,11 +512,43 @@
     "Nuker",
     "Escape"
    ],
-   "picks": 212342,
-   "winRate": 52.7,
-   "proPicks": 45,
-   "proWinRate": 48.9,
-   "pickRate": 11.9,
+   "picks": 215871,
+   "winRate": 52.8,
+   "proPicks": 38,
+   "proWinRate": 50.0,
+   "pickRate": 12.1,
+   "variacao": 0.2
+  },
+  {
+   "id": 7,
+   "nome": "Earthshaker",
+   "slug": "earthshaker",
+   "funcoes": [
+    "Support",
+    "Initiator",
+    "Disabler",
+    "Nuker"
+   ],
+   "picks": 337383,
+   "winRate": 51.0,
+   "proPicks": 33,
+   "proWinRate": 63.6,
+   "pickRate": 18.9,
+   "variacao": 0.0
+  },
+  {
+   "id": 105,
+   "nome": "Techies",
+   "slug": "techies",
+   "funcoes": [
+    "Nuker",
+    "Disabler"
+   ],
+   "picks": 142541,
+   "winRate": 50.7,
+   "proPicks": 33,
+   "proWinRate": 51.5,
+   "pickRate": 8.0,
    "variacao": 0.1
   },
   {
@@ -530,44 +563,12 @@
     "Durable",
     "Disabler"
    ],
-   "picks": 157719,
-   "winRate": 47.9,
-   "proPicks": 44,
-   "proWinRate": 52.3,
-   "pickRate": 8.9,
-   "variacao": 0.7
-  },
-  {
-   "id": 7,
-   "nome": "Earthshaker",
-   "slug": "earthshaker",
-   "funcoes": [
-    "Support",
-    "Initiator",
-    "Disabler",
-    "Nuker"
-   ],
-   "picks": 333677,
-   "winRate": 51.0,
-   "proPicks": 37,
-   "proWinRate": 62.2,
-   "pickRate": 18.8,
-   "variacao": -0.1
-  },
-  {
-   "id": 105,
-   "nome": "Techies",
-   "slug": "techies",
-   "funcoes": [
-    "Nuker",
-    "Disabler"
-   ],
-   "picks": 141567,
-   "winRate": 50.7,
-   "proPicks": 37,
-   "proWinRate": 56.8,
-   "pickRate": 8.0,
-   "variacao": 0.2
+   "picks": 166574,
+   "winRate": 48.0,
+   "proPicks": 31,
+   "proWinRate": 45.2,
+   "pickRate": 9.3,
+   "variacao": 0.5
   },
   {
    "id": 30,
@@ -578,12 +579,12 @@
     "Nuker",
     "Disabler"
    ],
-   "picks": 289353,
+   "picks": 291294,
    "winRate": 51.5,
-   "proPicks": 36,
-   "proWinRate": 52.8,
+   "proPicks": 29,
+   "proWinRate": 51.7,
    "pickRate": 16.3,
-   "variacao": -0.2
+   "variacao": 0.0
   }
  ],
  "subindo": [
@@ -598,12 +599,46 @@
     "Pusher",
     "Durable"
    ],
-   "picks": 596437,
-   "winRate": 51.2,
-   "proPicks": 5,
-   "proWinRate": 40.0,
-   "pickRate": 33.6,
-   "variacao": 1.0
+   "picks": 590818,
+   "winRate": 51.3,
+   "proPicks": 3,
+   "proWinRate": 0.0,
+   "pickRate": 33.0,
+   "variacao": 0.8
+  },
+  {
+   "id": 18,
+   "nome": "Sven",
+   "slug": "sven",
+   "funcoes": [
+    "Carry",
+    "Disabler",
+    "Initiator",
+    "Durable",
+    "Nuker"
+   ],
+   "picks": 208223,
+   "winRate": 52.3,
+   "proPicks": 10,
+   "proWinRate": 60.0,
+   "pickRate": 11.6,
+   "variacao": 0.7
+  },
+  {
+   "id": 72,
+   "nome": "Gyrocopter",
+   "slug": "gyrocopter",
+   "funcoes": [
+    "Carry",
+    "Nuker",
+    "Disabler"
+   ],
+   "picks": 66419,
+   "winRate": 46.1,
+   "proPicks": 1,
+   "proWinRate": 0.0,
+   "pickRate": 3.7,
+   "variacao": 0.7
   },
   {
    "id": 38,
@@ -615,12 +650,30 @@
     "Durable",
     "Nuker"
    ],
-   "picks": 119062,
-   "winRate": 52.6,
-   "proPicks": 20,
+   "picks": 123804,
+   "winRate": 52.7,
+   "proPicks": 15,
    "proWinRate": 80.0,
-   "pickRate": 6.7,
-   "variacao": 0.8
+   "pickRate": 6.9,
+   "variacao": 0.6
+  },
+  {
+   "id": 96,
+   "nome": "Centaur Warrunner",
+   "slug": "centaur",
+   "funcoes": [
+    "Durable",
+    "Initiator",
+    "Disabler",
+    "Nuker",
+    "Escape"
+   ],
+   "picks": 59443,
+   "winRate": 46.1,
+   "proPicks": 4,
+   "proWinRate": 25.0,
+   "pickRate": 3.3,
+   "variacao": 0.6
   },
   {
    "id": 19,
@@ -634,60 +687,11 @@
     "Durable",
     "Disabler"
    ],
-   "picks": 157719,
-   "winRate": 47.9,
-   "proPicks": 44,
-   "proWinRate": 52.3,
-   "pickRate": 8.9,
-   "variacao": 0.7
-  },
-  {
-   "id": 81,
-   "nome": "Chaos Knight",
-   "slug": "chaos_knight",
-   "funcoes": [
-    "Carry",
-    "Disabler",
-    "Durable",
-    "Pusher",
-    "Initiator"
-   ],
-   "picks": 57359,
-   "winRate": 50.7,
-   "proPicks": 2,
-   "proWinRate": 100.0,
-   "pickRate": 3.2,
-   "variacao": 0.7
-  },
-  {
-   "id": 65,
-   "nome": "Batrider",
-   "slug": "batrider",
-   "funcoes": [
-    "Initiator",
-    "Disabler",
-    "Escape"
-   ],
-   "picks": 67852,
-   "winRate": 46.1,
-   "proPicks": 25,
-   "proWinRate": 44.0,
-   "pickRate": 3.8,
-   "variacao": 0.6
-  },
-  {
-   "id": 45,
-   "nome": "Pugna",
-   "slug": "pugna",
-   "funcoes": [
-    "Nuker",
-    "Pusher"
-   ],
-   "picks": 70312,
-   "winRate": 47.9,
-   "proPicks": 1,
-   "proWinRate": 100.0,
-   "pickRate": 4.0,
+   "picks": 166574,
+   "winRate": 48.0,
+   "proPicks": 31,
+   "proWinRate": 45.2,
+   "pickRate": 9.3,
    "variacao": 0.5
   }
  ],
@@ -769,6 +773,32 @@
     "demon_edge"
    ]
   },
+  "67": {
+   "inicio": [
+    "quelling_blade",
+    "magic_stick",
+    "circlet",
+    "slippers"
+   ],
+   "cedo": [
+    "power_treads",
+    "wraith_band",
+    "bracer",
+    "hand_of_midas"
+   ],
+   "meio": [
+    "radiance",
+    "manta",
+    "hand_of_midas",
+    "blade_mail"
+   ],
+   "tarde": [
+    "skadi",
+    "manta",
+    "black_king_bar",
+    "abyssal_blade"
+   ]
+  },
   "32": {
    "inicio": [
     "circlet",
@@ -818,32 +848,6 @@
     "holy_locket",
     "aeon_disk",
     "glimmer_cape"
-   ]
-  },
-  "67": {
-   "inicio": [
-    "quelling_blade",
-    "magic_stick",
-    "circlet",
-    "slippers"
-   ],
-   "cedo": [
-    "power_treads",
-    "wraith_band",
-    "bracer",
-    "hand_of_midas"
-   ],
-   "meio": [
-    "radiance",
-    "manta",
-    "hand_of_midas",
-    "blade_mail"
-   ],
-   "tarde": [
-    "skadi",
-    "manta",
-    "black_king_bar",
-    "abyssal_blade"
    ]
   },
   "95": {
@@ -946,51 +950,53 @@
     "black_king_bar"
    ]
   },
-  "4": {
+  "16": {
    "inicio": [
-    "quelling_blade",
     "circlet",
+    "gauntlets",
     "magic_stick",
-    "magic_wand"
+    "quelling_blade"
    ],
    "cedo": [
     "phase_boots",
-    "power_treads",
-    "wraith_band",
+    "bottle",
+    "bracer",
     "null_talisman"
    ],
    "meio": [
-    "mjollnir",
+    "cyclone",
+    "blink",
     "black_king_bar",
-    "aghanims_shard",
-    "manta"
+    "heart"
    ],
    "tarde": [
+    "heart",
+    "blink",
     "black_king_bar",
-    "ultimate_scepter",
-    "butterfly",
-    "ultimate_orb"
+    "armlet"
    ]
   },
-  "121": {
+  "88": {
    "inicio": [
-    "magic_stick",
+    "boots",
     "circlet",
-    "mantle",
-    "sobi_mask"
+    "wind_lace",
+    "magic_stick"
    ],
-   "cedo": [],
+   "cedo": [
+    "null_talisman"
+   ],
    "meio": [
-    "blink",
-    "glimmer_cape",
+    "consecrated_wraps",
+    "essence_distiller",
     "aghanims_shard",
-    "essence_distiller"
+    "blink"
    ],
    "tarde": [
     "blink",
-    "ultimate_scepter",
-    "glimmer_cape",
-    "aeon_disk"
+    "consecrated_wraps",
+    "aeon_disk",
+    "ultimate_scepter"
    ]
   }
  },
@@ -1011,6 +1017,8 @@
   "bracer": "Bracer",
   "butterfly": "Butterfly",
   "circlet": "Circlet",
+  "consecrated_wraps": "Consecrated Wraps",
+  "cyclone": "Eul's Scepter of Divinity",
   "demon_edge": "Demon Edge",
   "desolator": "Desolator",
   "disperser": "Disperser",
@@ -1028,7 +1036,6 @@
   "magic_wand": "Magic Wand",
   "manta": "Manta Style",
   "mantle": "Mantle of Intelligence",
-  "mjollnir": "Mjollnir",
   "monkey_king_bar": "Monkey King Bar",
   "null_talisman": "Null Talisman",
   "octarine_core": "Octarine Core",
@@ -1046,135 +1053,12 @@
   "slippers": "Slippers of Agility",
   "sobi_mask": "Sage's Mask",
   "soul_ring": "Soul Ring",
-  "ultimate_orb": "Ultimate Orb",
   "ultimate_scepter": "Aghanim's Scepter",
   "vladmir": "Vladmir's Offering",
   "wind_lace": "Wind Lace",
   "wraith_band": "Wraith Band"
  },
  "historico": [
-  {
-   "quando": 1796765769,
-   "wr": {
-    "1": 47.9,
-    "2": 49.3,
-    "3": 49.6,
-    "4": 53.0,
-    "5": 52.3,
-    "6": 48.5,
-    "7": 50.8,
-    "8": 50.1,
-    "9": 50.1,
-    "10": 47.5,
-    "11": 47.4,
-    "12": 51.4,
-    "13": 48.3,
-    "14": 49.0,
-    "15": 50.0,
-    "16": 52.0,
-    "17": 49.4,
-    "18": 51.6,
-    "19": 45.5,
-    "20": 53.3,
-    "21": 49.8,
-    "22": 49.5,
-    "23": 51.3,
-    "25": 44.8,
-    "26": 49.0,
-    "27": 53.1,
-    "28": 49.8,
-    "29": 49.7,
-    "30": 51.8,
-    "31": 53.0,
-    "32": 53.9,
-    "33": 48.1,
-    "34": 46.9,
-    "35": 50.5,
-    "36": 47.3,
-    "37": 50.1,
-    "38": 50.8,
-    "39": 48.4,
-    "40": 48.9,
-    "41": 50.7,
-    "42": 55.0,
-    "43": 46.2,
-    "44": 50.4,
-    "45": 47.6,
-    "46": 46.2,
-    "47": 48.7,
-    "48": 48.7,
-    "49": 49.7,
-    "50": 53.6,
-    "51": 48.6,
-    "53": 40.7,
-    "54": 50.4,
-    "55": 49.6,
-    "56": 51.9,
-    "57": 54.5,
-    "58": 48.7,
-    "59": 44.3,
-    "60": 51.8,
-    "61": 51.6,
-    "62": 49.3,
-    "63": 50.2,
-    "64": 49.0,
-    "65": 44.1,
-    "67": 54.7,
-    "68": 53.0,
-    "69": 46.7,
-    "70": 49.3,
-    "71": 47.9,
-    "72": 45.6,
-    "73": 47.5,
-    "74": 49.6,
-    "75": 52.7,
-    "76": 48.6,
-    "77": 51.9,
-    "79": 48.3,
-    "81": 49.7,
-    "84": 50.4,
-    "85": 50.1,
-    "86": 48.5,
-    "87": 51.4,
-    "88": 52.5,
-    "90": 47.6,
-    "91": 46.9,
-    "93": 48.9,
-    "94": 50.6,
-    "95": 53.6,
-    "96": 46.9,
-    "97": 50.5,
-    "98": 44.5,
-    "99": 48.6,
-    "100": 48.4,
-    "101": 49.8,
-    "102": 55.6,
-    "104": 51.8,
-    "105": 50.8,
-    "106": 47.9,
-    "107": 46.9,
-    "108": 49.0,
-    "109": 45.9,
-    "110": 48.7,
-    "111": 51.1,
-    "112": 49.5,
-    "113": 51.6,
-    "114": 51.0,
-    "119": 48.5,
-    "120": 45.3,
-    "121": 52.7,
-    "123": 47.3,
-    "126": 50.2,
-    "128": 45.1,
-    "129": 49.3,
-    "131": 48.8,
-    "135": 51.5,
-    "136": 51.5,
-    "137": 49.2,
-    "138": 51.0,
-    "145": 44.5
-   }
-  },
   {
    "quando": 1796862229,
    "wr": {
@@ -3600,6 +3484,126 @@
     "138": 50.9,
     "145": 45.3,
     "150": 51.2
+   }
+  },
+  {
+   "quando": 1798651212,
+   "wr": {
+    "1": 47.5,
+    "2": 49.0,
+    "3": 49.2,
+    "4": 52.7,
+    "5": 51.7,
+    "6": 47.4,
+    "7": 51.0,
+    "8": 50.7,
+    "9": 50.4,
+    "10": 48.5,
+    "11": 47.0,
+    "12": 51.7,
+    "13": 47.6,
+    "14": 48.5,
+    "15": 49.4,
+    "16": 52.8,
+    "17": 48.5,
+    "18": 52.3,
+    "19": 48.0,
+    "20": 53.1,
+    "21": 50.2,
+    "22": 48.9,
+    "23": 51.4,
+    "25": 44.4,
+    "26": 49.0,
+    "27": 53.2,
+    "28": 50.1,
+    "29": 50.0,
+    "30": 51.5,
+    "31": 52.2,
+    "32": 54.0,
+    "33": 48.2,
+    "34": 46.1,
+    "35": 49.5,
+    "36": 47.1,
+    "37": 50.4,
+    "38": 52.7,
+    "39": 48.3,
+    "40": 48.3,
+    "41": 50.2,
+    "42": 54.8,
+    "43": 47.0,
+    "44": 50.1,
+    "45": 47.8,
+    "46": 45.7,
+    "47": 48.3,
+    "48": 46.7,
+    "49": 49.6,
+    "50": 54.0,
+    "51": 49.0,
+    "53": 40.8,
+    "54": 50.9,
+    "56": 51.6,
+    "57": 55.1,
+    "58": 49.7,
+    "59": 44.7,
+    "60": 52.5,
+    "61": 50.4,
+    "62": 48.7,
+    "63": 50.3,
+    "64": 49.1,
+    "65": 45.8,
+    "67": 54.1,
+    "68": 52.6,
+    "69": 46.8,
+    "70": 48.8,
+    "71": 47.9,
+    "72": 46.1,
+    "73": 47.7,
+    "74": 49.0,
+    "75": 52.5,
+    "76": 48.5,
+    "77": 53.2,
+    "79": 48.8,
+    "81": 50.7,
+    "84": 49.7,
+    "85": 50.1,
+    "86": 48.2,
+    "87": 51.5,
+    "88": 52.8,
+    "90": 47.4,
+    "91": 47.4,
+    "93": 48.9,
+    "94": 50.1,
+    "95": 53.7,
+    "96": 46.1,
+    "97": 50.0,
+    "98": 44.2,
+    "99": 49.0,
+    "100": 48.7,
+    "101": 49.9,
+    "102": 56.2,
+    "104": 51.8,
+    "105": 50.7,
+    "106": 47.5,
+    "108": 48.7,
+    "109": 45.2,
+    "110": 49.9,
+    "111": 51.0,
+    "112": 50.2,
+    "113": 51.0,
+    "114": 51.5,
+    "119": 48.7,
+    "121": 52.8,
+    "123": 47.3,
+    "126": 50.9,
+    "128": 44.9,
+    "129": 48.1,
+    "131": 48.2,
+    "135": 51.3,
+    "136": 51.5,
+    "137": 49.8,
+    "138": 50.8,
+    "145": 45.3,
+    "150": 51.3
    }
   }
  ]
