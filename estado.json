@@ -4,10 +4,10 @@
    "X-Rate-Limit-Remaining-Day": "2999",
    "X-Rate-Limit-Remaining-Minute": "59"
   },
-  "quando": "2026-12-30T21:27:18Z",
+  "quando": "2026-12-30T22:02:33Z",
   "restante": {
-   "dia": 2923,
-   "minuto": 50
+   "dia": 2931,
+   "minuto": 49
   }
  },
  "desistencias": {
@@ -1248,7 +1248,7 @@
    "partidas": {}
   },
   "81918076": {
-   "em": "2026-12-30T21:25:03Z",
+   "em": "2026-12-30T22:01:17Z",
    "partidas": {
     "9146711443": 1797379689,
     "9149036045": 1797475215,
@@ -2399,75 +2399,46 @@
    "inicio": 1798414224,
    "pedido_em": null,
    "primeira_vez": "2026-12-28T01:28:35Z",
-   "proxima": "2026-12-30T21:55:04Z",
+   "proxima": "2026-12-30T22:31:19Z",
    "tentativas": 0
   },
   "9174315252": {
    "inicio": 1798417915,
    "pedido_em": null,
    "primeira_vez": "2026-12-28T03:35:37Z",
-   "proxima": "2026-12-30T21:55:07Z",
+   "proxima": "2026-12-30T22:31:22Z",
    "tentativas": 0
   },
   "9174378155": {
    "inicio": 1798421345,
    "pedido_em": null,
    "primeira_vez": "2026-12-28T03:37:43Z",
-   "proxima": "2026-12-30T21:55:09Z",
+   "proxima": "2026-12-30T22:31:24Z",
    "tentativas": 0
   },
   "9174471967": {
    "inicio": 1798426380,
    "pedido_em": null,
    "primeira_vez": "2026-12-28T06:08:24Z",
-   "proxima": "2026-12-30T21:55:11Z",
+   "proxima": "2026-12-30T22:31:26Z",
    "tentativas": 0
   },
   "9175842037": {
    "inicio": 1798475346,
    "pedido_em": null,
    "primeira_vez": "2026-12-28T18:27:23Z",
-   "proxima": "2026-12-30T21:55:13Z",
+   "proxima": "2026-12-30T22:31:29Z",
    "tentativas": 0
   },
   "9176138836": {
    "inicio": 1798483342,
    "pedido_em": null,
    "primeira_vez": "2026-12-28T20:28:22Z",
-   "proxima": "2026-12-30T21:55:15Z",
-   "tentativas": 0
-  },
-  "9181269291": {
-   "inicio": 1798660631,
-   "pedido_em": "2026-12-30T21:21:19Z",
-   "primeira_vez": "2026-12-30T21:21:18Z",
-   "proxima": "2026-12-30T21:51:18Z",
-   "tentativas": 0
-  },
-  "9181269907": {
-   "inicio": 1798660646,
-   "pedido_em": "2026-12-30T21:23:48Z",
-   "primeira_vez": "2026-12-30T21:23:47Z",
-   "proxima": "2026-12-30T21:53:47Z",
+   "proxima": "2026-12-30T22:31:31Z",
    "tentativas": 0
   }
  },
  "rodadas": [
-  {
-   "basicas": 0,
-   "chamadas": 28,
-   "descartadas": [],
-   "faltam": 16,
-   "fim": "OpenDota com erro em 5 chamadas seguidas (fora do ar?)",
-   "inicio": "2026-12-29T18:05:25Z",
-   "novas": 0,
-   "pedidos": 0,
-   "pendentes": 16,
-   "restante": {
-    "dia": 2914
-   },
-   "sobra_do_dia": 1273
-  },
   {
    "basicas": 1,
    "chamadas": 40,
@@ -3218,6 +3189,22 @@
     "minuto": 50
    },
    "sobra_do_dia": 1947
+  },
+  {
+   "basicas": 0,
+   "chamadas": 15,
+   "descartadas": [],
+   "faltam": 6,
+   "fim": "fila vazia",
+   "inicio": "2026-12-30T22:01:17Z",
+   "novas": 2,
+   "pedidos": 0,
+   "pendentes": 6,
+   "restante": {
+    "dia": 2931,
+    "minuto": 49
+   },
+   "sobra_do_dia": 1932
   }
  ],
  "uso": {
@@ -3234,6 +3221,6 @@
   "2026-12-27": 2353,
   "2026-12-28": 2192,
   "2026-12-29": 1833,
-  "2026-12-30": 853
+  "2026-12-30": 868
  }
 }
