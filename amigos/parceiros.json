@@ -1,7 +1,7 @@
 {
- "atualizadoEm": "2026-12-30T20:43:34Z",
+ "atualizadoEm": "2026-12-30T21:24:42Z",
  "desde": "2026-03-07",
- "partidasLidas": 2337,
+ "partidasLidas": 2339,
  "jogadores": {
   "1000265186": {
    "nome": "gustavoDotinhaPro",
@@ -11,14 +11,14 @@
   },
   "1254464470": {
    "nome": "Conhecido do Baia",
-   "jogos": 200,
-   "vitorias": 94,
+   "jogos": 201,
+   "vitorias": 95,
    "winRate": 47
   },
   "81918076": {
    "nome": "Suéter",
-   "jogos": 349,
-   "vitorias": 177,
+   "jogos": 350,
+   "vitorias": 178,
    "winRate": 51
   },
   "241782761": {
@@ -1517,8 +1517,8 @@
    "b": "1254464470",
    "nomeA": "Suéter",
    "nomeB": "Conhecido do Baia",
-   "jogos": 158,
-   "vitorias": 77,
+   "jogos": 159,
+   "vitorias": 78,
    "winRate": 49,
    "rotas": [
     {
@@ -1601,6 +1601,13 @@
      "jogos": 19,
      "vitorias": 11,
      "winRate": 58
+    },
+    {
+     "heroiA": 107,
+     "heroiB": 31,
+     "jogos": 11,
+     "vitorias": 6,
+     "winRate": 55
     }
    ],
    "heroisPiores": [
@@ -1627,6 +1634,15 @@
     }
    ],
    "partidas": [
+    {
+     "matchId": 9181269291,
+     "inicio": 1798660631,
+     "venceu": true,
+     "heroiA": 107,
+     "heroiB": 31,
+     "posA": null,
+     "posB": null
+    },
     {
      "matchId": 9181158444,
      "inicio": 1798657450,
@@ -1689,15 +1705,6 @@
      "heroiB": 31,
      "posA": 3,
      "posB": 5
-    },
-    {
-     "matchId": 9169084531,
-     "inicio": 1798247108,
-     "venceu": false,
-     "heroiA": 107,
-     "heroiB": 45,
-     "posA": 3,
-     "posB": 4
     }
    ]
   },
@@ -19801,6 +19808,12 @@
     "vitorias": 1
    },
    {
+    "heroi": 31,
+    "pos": 0,
+    "jogos": 1,
+    "vitorias": 1
+   },
+   {
     "heroi": 16,
     "pos": 5,
     "jogos": 1,
@@ -19947,14 +19960,14 @@
     "vitorias": 5
    },
    {
-    "heroi": 44,
-    "pos": 1,
-    "jogos": 4,
-    "vitorias": 3
-   },
-   {
     "heroi": 107,
     "pos": 0,
+    "jogos": 5,
+    "vitorias": 4
+   },
+   {
+    "heroi": 44,
+    "pos": 1,
     "jogos": 4,
     "vitorias": 3
    },
@@ -44733,6 +44746,28 @@
      3,
      3,
      0
+    ]
+   ]
+  },
+  {
+   "id": 9181269291,
+   "t": 1798660631,
+   "v": 1,
+   "r": 1,
+   "j": [
+    [
+     "1254464470",
+     31,
+     0,
+     null,
+     null
+    ],
+    [
+     "81918076",
+     107,
+     0,
+     null,
+     null
     ]
    ]
   }
