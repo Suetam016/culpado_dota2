@@ -1,13 +1,13 @@
 {
  "cota": {
   "cabecalhos_primeira_resposta": {
-   "X-Rate-Limit-Remaining-Day": "2999",
+   "X-Rate-Limit-Remaining-Day": "2819",
    "X-Rate-Limit-Remaining-Minute": "59"
   },
-  "quando": "2026-12-31T20:01:19Z",
+  "quando": "2026-12-31T20:41:32Z",
   "restante": {
-   "dia": 2988,
-   "minuto": 48
+   "dia": 2817,
+   "minuto": 57
   }
  },
  "desistencias": {
@@ -964,6 +964,12 @@
    "motivo": "o OpenDota não analisou em 3 dias",
    "quando": "2026-12-31T18:46:23Z",
    "salva": true
+  },
+  "9176138836": {
+   "inicio": 1798483342,
+   "motivo": "o OpenDota não analisou em 3 dias",
+   "quando": "2026-12-31T20:41:32Z",
+   "salva": true
   }
  },
  "falhas": {},
@@ -1243,7 +1249,7 @@
    }
   },
   "26668150": {
-   "em": "2026-12-31T18:21:13Z",
+   "em": "2026-12-31T20:41:31Z",
    "partidas": {}
   },
   "77621319": {
@@ -1251,7 +1257,7 @@
    "partidas": {}
   },
   "81918076": {
-   "em": "2026-12-31T20:01:17Z",
+   "em": "2026-12-31T20:41:30Z",
    "partidas": {
     "9149036045": 1797475215,
     "9155074871": 1797699367,
@@ -2336,32 +2342,8 @@
   "99281845": "G4laxy",
   "99404093": "Lelouch"
  },
- "pendentes": {
-  "9176138836": {
-   "inicio": 1798483342,
-   "pedido_em": null,
-   "primeira_vez": "2026-12-28T20:28:22Z",
-   "proxima": "2026-12-31T20:31:18Z",
-   "tentativas": 0
-  }
- },
+ "pendentes": {},
  "rodadas": [
-  {
-   "basicas": 1,
-   "chamadas": 20,
-   "descartadas": [],
-   "faltam": 8,
-   "fim": "fila vazia",
-   "inicio": "2026-12-30T17:01:17Z",
-   "novas": 2,
-   "pedidos": 0,
-   "pendentes": 8,
-   "restante": {
-    "dia": 2908,
-    "minuto": 26
-   },
-   "sobra_do_dia": 2102
-  },
   {
    "basicas": 1,
    "chamadas": 17,
@@ -3113,6 +3095,22 @@
     "minuto": 48
    },
    "sobra_do_dia": 2440
+  },
+  {
+   "basicas": 1,
+   "chamadas": 3,
+   "descartadas": [],
+   "faltam": 0,
+   "fim": "fila vazia",
+   "inicio": "2026-12-31T20:41:30Z",
+   "novas": 0,
+   "pedidos": 0,
+   "pendentes": 0,
+   "restante": {
+    "dia": 2817,
+    "minuto": 57
+   },
+   "sobra_do_dia": 2437
   }
  ],
  "uso": {
@@ -3129,6 +3127,6 @@
   "2026-12-28": 2192,
   "2026-12-29": 1833,
   "2026-12-30": 896,
-  "2026-12-31": 360
+  "2026-12-31": 363
  }
 }
