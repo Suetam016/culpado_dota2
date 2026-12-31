@@ -4,10 +4,10 @@
    "X-Rate-Limit-Remaining-Day": "2999",
    "X-Rate-Limit-Remaining-Minute": "59"
   },
-  "quando": "2026-12-31T18:21:17Z",
+  "quando": "2026-12-31T18:46:25Z",
   "restante": {
-   "dia": 2976,
-   "minuto": 36
+   "dia": 2987,
+   "minuto": 47
   }
  },
  "desistencias": {
@@ -958,6 +958,12 @@
    "motivo": "o OpenDota não analisou em 3 dias",
    "quando": "2026-12-31T06:41:19Z",
    "salva": true
+  },
+  "9175842037": {
+   "inicio": 1798475346,
+   "motivo": "o OpenDota não analisou em 3 dias",
+   "quando": "2026-12-31T18:46:23Z",
+   "salva": true
   }
  },
  "falhas": {},
@@ -1245,7 +1251,7 @@
    "partidas": {}
   },
   "81918076": {
-   "em": "2026-12-31T18:21:12Z",
+   "em": "2026-12-31T18:46:21Z",
    "partidas": {
     "9149036045": 1797475215,
     "9155074871": 1797699367,
@@ -2332,38 +2338,15 @@
   "99404093": "Lelouch"
  },
  "pendentes": {
-  "9175842037": {
-   "inicio": 1798475346,
-   "pedido_em": null,
-   "primeira_vez": "2026-12-28T18:27:23Z",
-   "proxima": "2026-12-31T18:51:14Z",
-   "tentativas": 0
-  },
   "9176138836": {
    "inicio": 1798483342,
    "pedido_em": null,
    "primeira_vez": "2026-12-28T20:28:22Z",
-   "proxima": "2026-12-31T18:51:17Z",
+   "proxima": "2026-12-31T19:16:24Z",
    "tentativas": 0
   }
  },
  "rodadas": [
-  {
-   "basicas": 0,
-   "chamadas": 20,
-   "descartadas": [],
-   "faltam": 9,
-   "fim": "fila vazia",
-   "inicio": "2026-12-30T15:11:24Z",
-   "novas": 0,
-   "pedidos": 0,
-   "pendentes": 9,
-   "restante": {
-    "dia": 2899,
-    "minuto": 17
-   },
-   "sobra_do_dia": 2177
-  },
   {
    "basicas": 0,
    "chamadas": 20,
@@ -3115,6 +3098,22 @@
     "minuto": 36
    },
    "sobra_do_dia": 2460
+  },
+  {
+   "basicas": 1,
+   "chamadas": 4,
+   "descartadas": [],
+   "faltam": 1,
+   "fim": "fila vazia",
+   "inicio": "2026-12-31T18:46:21Z",
+   "novas": 0,
+   "pedidos": 0,
+   "pendentes": 1,
+   "restante": {
+    "dia": 2987,
+    "minuto": 47
+   },
+   "sobra_do_dia": 2456
   }
  ],
  "uso": {
@@ -3131,6 +3130,6 @@
   "2026-12-28": 2192,
   "2026-12-29": 1833,
   "2026-12-30": 896,
-  "2026-12-31": 340
+  "2026-12-31": 344
  }
 }
