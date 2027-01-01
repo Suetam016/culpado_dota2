@@ -4,10 +4,10 @@
    "X-Rate-Limit-Remaining-Day": "2999",
    "X-Rate-Limit-Remaining-Minute": "59"
   },
-  "quando": "2027-01-01T14:41:35Z",
+  "quando": "2027-01-01T15:21:14Z",
   "restante": {
-   "dia": 2955,
-   "minuto": 15
+   "dia": 2996,
+   "minuto": 56
   }
  },
  "desistencias": {
@@ -1238,7 +1238,7 @@
    "partidas": {}
   },
   "81918076": {
-   "em": "2027-01-01T14:41:17Z",
+   "em": "2027-01-01T15:21:11Z",
    "partidas": {
     "9155074871": 1797699367,
     "9155490327": 1797709881,
@@ -2296,46 +2296,8 @@
   "99281845": "G4laxy",
   "99404093": "Lelouch"
  },
- "pendentes": {
-  "9184764312": {
-   "inicio": 1798804651,
-   "pedido_em": "2027-01-01T14:41:31Z",
-   "primeira_vez": "2027-01-01T14:41:30Z",
-   "proxima": "2027-01-01T15:11:30Z",
-   "tentativas": 0
-  },
-  "9184893770": {
-   "inicio": 1798808303,
-   "pedido_em": "2027-01-01T14:41:33Z",
-   "primeira_vez": "2027-01-01T14:41:32Z",
-   "proxima": "2027-01-01T15:11:32Z",
-   "tentativas": 0
-  },
-  "9185011021": {
-   "inicio": 1798811335,
-   "pedido_em": "2027-01-01T14:41:35Z",
-   "primeira_vez": "2027-01-01T14:41:34Z",
-   "proxima": "2027-01-01T15:11:34Z",
-   "tentativas": 0
-  }
- },
+ "pendentes": {},
  "rodadas": [
-  {
-   "basicas": 0,
-   "chamadas": 14,
-   "descartadas": [],
-   "faltam": 6,
-   "fim": "fila vazia",
-   "inicio": "2026-12-30T23:21:20Z",
-   "novas": 0,
-   "pedidos": 0,
-   "pendentes": 6,
-   "restante": {
-    "dia": 2932,
-    "minuto": 50
-   },
-   "sobra_do_dia": 1904
-  },
   {
    "basicas": 0,
    "chamadas": 25,
@@ -3087,6 +3049,22 @@
     "minuto": 15
    },
    "sobra_do_dia": 2708
+  },
+  {
+   "basicas": 0,
+   "chamadas": 4,
+   "descartadas": [],
+   "faltam": 0,
+   "fim": "fila vazia",
+   "inicio": "2027-01-01T15:21:11Z",
+   "novas": 3,
+   "pedidos": 0,
+   "pendentes": 0,
+   "restante": {
+    "dia": 2996,
+    "minuto": 56
+   },
+   "sobra_do_dia": 2704
   }
  ],
  "uso": {
@@ -3103,6 +3081,6 @@
   "2026-12-29": 1833,
   "2026-12-30": 896,
   "2026-12-31": 386,
-  "2027-01-01": 92
+  "2027-01-01": 96
  }
 }
