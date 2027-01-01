@@ -1,13 +1,13 @@
 {
  "cota": {
   "cabecalhos_primeira_resposta": {
-   "X-Rate-Limit-Remaining-Day": "2999",
+   "X-Rate-Limit-Remaining-Day": "-27",
    "X-Rate-Limit-Remaining-Minute": "59"
   },
-  "quando": "2027-01-01T21:21:17Z",
+  "quando": "2027-01-01T23:38:52Z",
   "restante": {
-   "dia": 2996,
-   "minuto": 56
+   "dia": -27,
+   "minuto": 59
   }
  },
  "desistencias": {
@@ -2288,24 +2288,13 @@
   "99281845": "G4laxy",
   "99404093": "Lelouch"
  },
+ "parada_reserva": {
+  "dia": "2027-01-01",
+  "quando": "2027-01-01T23:38:52Z",
+  "restante": -27
+ },
  "pendentes": {},
  "rodadas": [
-  {
-   "basicas": 1,
-   "chamadas": 13,
-   "descartadas": [],
-   "faltam": 5,
-   "fim": "fila vazia",
-   "inicio": "2026-12-31T02:01:17Z",
-   "novas": 0,
-   "pedidos": 0,
-   "pendentes": 5,
-   "restante": {
-    "dia": 2942,
-    "minuto": 2
-   },
-   "sobra_do_dia": 2719
-  },
   {
    "basicas": 0,
    "chamadas": 21,
@@ -3057,6 +3046,22 @@
     "minuto": 56
    },
    "sobra_do_dia": 2669
+  },
+  {
+   "basicas": 0,
+   "chamadas": 1,
+   "descartadas": [],
+   "faltam": 0,
+   "fim": "429 do OpenDota (limite estourado)",
+   "inicio": "2027-01-01T23:38:52Z",
+   "novas": 0,
+   "pedidos": 0,
+   "pendentes": 0,
+   "restante": {
+    "dia": -27,
+    "minuto": 59
+   },
+   "sobra_do_dia": 0
   }
  ],
  "uso": {
@@ -3073,6 +3078,6 @@
   "2026-12-29": 1833,
   "2026-12-30": 896,
   "2026-12-31": 386,
-  "2027-01-01": 131
+  "2027-01-01": 132
  }
 }
