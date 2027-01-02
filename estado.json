@@ -4,10 +4,10 @@
    "X-Rate-Limit-Remaining-Day": "2999",
    "X-Rate-Limit-Remaining-Minute": "59"
   },
-  "quando": "2027-01-02T00:41:13Z",
+  "quando": "2027-01-02T01:21:14Z",
   "restante": {
-   "dia": 2999,
-   "minuto": 59
+   "dia": 2998,
+   "minuto": 58
   }
  },
  "desistencias": {
@@ -1236,7 +1236,7 @@
    "partidas": {}
   },
   "81918076": {
-   "em": "2027-01-02T00:41:13Z",
+   "em": "2027-01-02T01:21:13Z",
    "partidas": {
     "9155074871": 1797699367,
     "9155490327": 1797709881,
@@ -2287,32 +2287,8 @@
   "99281845": "G4laxy",
   "99404093": "Lelouch"
  },
- "pendentes": {
-  "9186089373": {
-   "inicio": 1798838911,
-   "pedido_em": "2027-01-02T00:13:10Z",
-   "primeira_vez": "2027-01-02T00:13:09Z",
-   "proxima": "2027-01-02T00:43:09Z",
-   "tentativas": 0
-  }
- },
+ "pendentes": {},
  "rodadas": [
-  {
-   "basicas": 0,
-   "chamadas": 11,
-   "descartadas": [],
-   "faltam": 5,
-   "fim": "fila vazia",
-   "inicio": "2026-12-31T03:21:19Z",
-   "novas": 0,
-   "pedidos": 0,
-   "pendentes": 5,
-   "restante": {
-    "dia": 2944,
-    "minuto": 4
-   },
-   "sobra_do_dia": 2675
-  },
   {
    "basicas": 2,
    "chamadas": 10,
@@ -3064,6 +3040,22 @@
     "minuto": 59
    },
    "sobra_do_dia": 2785
+  },
+  {
+   "basicas": 0,
+   "chamadas": 2,
+   "descartadas": [],
+   "faltam": 0,
+   "fim": "fila vazia",
+   "inicio": "2027-01-02T01:21:12Z",
+   "novas": 1,
+   "pedidos": 0,
+   "pendentes": 0,
+   "restante": {
+    "dia": 2998,
+    "minuto": 58
+   },
+   "sobra_do_dia": 2783
   }
  ],
  "uso": {
@@ -3080,6 +3072,6 @@
   "2026-12-30": 896,
   "2026-12-31": 386,
   "2027-01-01": 132,
-  "2027-01-02": 15
+  "2027-01-02": 17
  }
 }
